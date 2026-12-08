@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <linearGradient id="fjordSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B1936"/>
+      <stop offset="65%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#DBEAFE"/>
+    </linearGradient>
+    <linearGradient id="fjordWater" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E40AF"/>
+      <stop offset="100%" stop-color="#050B18"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="470" fill="url(#fjordSky)"/>
+  <rect y="470" width="1200" height="330" fill="url(#fjordWater)"/>
+
+  <!-- Distant Snow Peaks -->
+  <polygon points="320,470 560,210 810,470" fill="#FFFFFF"/>
+  <polygon points="560,210 660,345 585,375 510,330" fill="#DBEAFE"/>
+
+  <!-- Left & Right Granite Cliffs -->
+  <polygon points="0,120 430,470 0,470" fill="#0F172A"/>
+  <polygon points="0,120 220,295 140,340 0,250" fill="#FFFFFF" opacity="0.9"/>
+  <polygon points="1200,90 730,470 1200,470" fill="#090D16"/>
+  <polygon points="1200,90 950,292 1030,330 1200,220" fill="#E2E8F0" opacity="0.88"/>
+
+  <!-- Mirror Reflections -->
+  <polygon points="0,470 430,470 0,740" fill="#060A12" opacity="0.65"/>
+  <polygon points="1200,470 730,470 1200,760" fill="#04070E" opacity="0.72"/>
+  <path d="M440 560 L 740 560" stroke="#93C5FD" stroke-width="2" opacity="0.45"/>
+  <path d="M380 630 L 820 630" stroke="#FFFFFF" stroke-width="2" opacity="0.25"/>
+</svg>

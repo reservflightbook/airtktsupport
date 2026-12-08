@@ -1,0 +1,529 @@
+/* =========================================================
+   Airtkt Support LLC (airtktsupport.com) — Flights-Only Landing Page Styles
+   (White, Obsidian Black & Cobalt Blue)
+   ========================================================= */
+
+.promo-topbar {
+  background: var(--bg-black);
+  color: #e2e8f0;
+  font-size: 0.8rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 8px 0;
+  position: relative;
+  z-index: 85;
+}
+
+.promo-topbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.promo-topbar a {
+  color: var(--blue-sky);
+  font-weight: 700;
+}
+
+.flights-header {
+  top: 37px;
+}
+
+.flights-header.is-scrolled {
+  top: 0;
+}
+
+.flights-hero {
+  position: relative;
+  padding: 132px 0 64px;
+  background: var(--bg-black);
+  color: var(--text-light);
+  overflow: hidden;
+}
+
+.flights-hero-grid {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 36px;
+  align-items: center;
+}
+
+.flights-service-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 22px 0 0;
+}
+
+.flights-service-tag {
+  padding: 7px 13px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.flight-desk-card {
+  background: #ffffff;
+  color: var(--text-dark);
+  border-radius: var(--radius-lg);
+  padding: 32px 28px;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+}
+
+.desk-live-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--blue-tint);
+  color: var(--blue-primary);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  margin-bottom: 14px;
+}
+
+.flight-desk-card h2 {
+  font-size: 1.65rem;
+  line-height: 1.18;
+  margin-bottom: 10px;
+}
+
+.flight-desk-card p {
+  margin: 0 0 18px;
+  color: var(--text-muted);
+  font-size: 0.94rem;
+}
+
+.desk-speed-line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--bg-black);
+  margin-bottom: 16px;
+}
+
+.desk-trust-footnote {
+  margin-top: 14px;
+  text-align: center;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.trust-strip-4 {
+  position: relative;
+  z-index: 2;
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.trust-strip-item {
+  padding: 16px 18px;
+  border-radius: var(--radius-md);
+  background: rgba(16, 23, 38, 0.84);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(8px);
+}
+
+.trust-strip-item span {
+  display: block;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--blue-sky);
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.trust-strip-item strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  color: #ffffff;
+}
+
+.trust-strip-item small {
+  color: #cbd5e1;
+  font-size: 0.8rem;
+}
+
+/* White / Ice Alternating Sections */
+.flights-section {
+  padding: 84px 0;
+  background: var(--bg-white);
+  border-bottom: 1px solid var(--border-light);
+}
+
+.flights-section-ice {
+  background: var(--bg-ice);
+}
+
+.flights-section-dark {
+  background: var(--bg-black);
+  color: #ffffff;
+}
+
+.why-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.why-card {
+  padding: 26px 22px;
+  border-radius: var(--radius-md);
+  background: var(--bg-ice);
+  border: 1px solid var(--border-light);
+}
+
+.why-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  background: var(--blue-primary);
+  color: #ffffff;
+  display: grid;
+  place-items: center;
+  margin-bottom: 14px;
+}
+
+.why-card h3 {
+  font-size: 1.14rem;
+  margin-bottom: 8px;
+}
+
+.why-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+/* Routes Grid */
+.routes-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.route-card {
+  border-radius: var(--radius-md);
+  background: #ffffff;
+  border: 1px solid var(--border-light);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.28s ease, box-shadow 0.28s ease;
+}
+
+.route-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+}
+
+.route-thumb {
+  height: 176px;
+  position: relative;
+  overflow: hidden;
+  background: var(--bg-black);
+}
+
+.route-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.route-card:hover .route-thumb img {
+  transform: scale(1.06);
+}
+
+.route-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background: rgba(8, 12, 20, 0.85);
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.route-body {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.route-body h3 {
+  font-size: 1.2rem;
+}
+
+.route-meta {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+.route-footer {
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid var(--border-light);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.route-price small {
+  display: block;
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+}
+
+.route-price strong {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  color: var(--text-dark);
+}
+
+/* 3 Steps */
+.steps-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.step-box {
+  padding: 30px 26px;
+  border-radius: var(--radius-lg);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.step-num {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--blue-primary);
+  color: #ffffff;
+  font-family: var(--font-display);
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+  margin-bottom: 16px;
+}
+
+.step-box h3 {
+  font-size: 1.28rem;
+  margin-bottom: 8px;
+}
+
+.step-box p {
+  margin: 0;
+  color: #cbd5e1;
+  font-size: 0.94rem;
+}
+
+/* Deals Grid */
+.deals-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.deal-card {
+  padding: 26px;
+  border-radius: var(--radius-md);
+  background: #ffffff;
+  border: 1px solid var(--border-light);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: var(--shadow-sm);
+}
+
+.deal-kicker {
+  align-self: flex-start;
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: var(--blue-tint);
+  color: var(--blue-primary);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.deal-discount {
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  font-weight: 800;
+  color: var(--blue-primary);
+}
+
+.deal-card h3 {
+  font-size: 1.12rem;
+}
+
+.deal-card p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.deal-footer {
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px dashed var(--border-light);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.promo-code-chip {
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: var(--bg-ice);
+  border: 1px dashed var(--blue-primary);
+  color: var(--bg-black);
+}
+
+/* 10-Step Process Grid */
+.process-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.process-step-card {
+  padding: 22px 24px;
+  border-radius: var(--radius-md);
+  background: #ffffff;
+  border: 1px solid var(--border-light);
+}
+
+.process-step-card span {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  color: var(--blue-primary);
+  margin-bottom: 6px;
+}
+
+.process-step-card h3 {
+  font-size: 1.08rem;
+  margin-bottom: 6px;
+}
+
+.process-step-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+/* FAQ Accordion */
+.faq-list {
+  display: grid;
+  gap: 12px;
+}
+
+.faq-item {
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-light);
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.faq-item summary {
+  padding: 18px 22px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::after {
+  content: '+';
+  font-size: 1.25rem;
+  color: var(--blue-primary);
+  font-weight: 700;
+}
+
+.faq-item[open] summary::after {
+  content: '−';
+}
+
+.faq-answer {
+  padding: 0 22px 18px;
+  color: var(--text-muted);
+  font-size: 0.94rem;
+  border-top: 1px solid var(--border-light);
+  padding-top: 14px;
+}
+
+@media (max-width: 1080px) {
+  .flights-hero-grid {
+    grid-template-columns: 1fr;
+  }
+  .trust-strip-4,
+  .why-grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .routes-grid-3,
+  .deals-grid-3,
+  .steps-grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .promo-topbar {
+    display: none;
+  }
+  .flights-header {
+    top: 0;
+  }
+  .flights-hero {
+    padding: 86px 0 48px;
+  }
+  .trust-strip-4,
+  .why-grid-4,
+  .routes-grid-3,
+  .deals-grid-3,
+  .steps-grid-3,
+  .process-grid-2 {
+    grid-template-columns: 1fr;
+  }
+}

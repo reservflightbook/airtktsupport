@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="medSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0C2461"/>
+      <stop offset="60%" stop-color="#1D63ED"/>
+      <stop offset="100%" stop-color="#BFDBFE"/>
+    </linearGradient>
+    <linearGradient id="medSea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E40AF"/>
+      <stop offset="100%" stop-color="#081229"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="480" fill="url(#medSky)"/>
+  <rect y="450" width="1200" height="450" fill="url(#medSea)"/>
+
+  <!-- Distant Island Silhouette -->
+  <path d="M680 450 Q 860 390 1080 430 L 1200 438 L 1200 455 L 680 455 Z" fill="#0F172A" opacity="0.55"/>
+
+  <!-- Sea Shimmer -->
+  <path d="M720 520 L 1060 520" stroke="#93C5FD" stroke-width="3" opacity="0.4"/>
+  <path d="M640 580 L 1140 580" stroke="#FFFFFF" stroke-width="2" opacity="0.28"/>
+
+  <!-- Santorini White Cliffside Architecture -->
+  <path d="M0 290 L 540 380 L 660 560 L 420 900 L 0 900 Z" fill="#0F172A"/>
+  <rect x="60" y="340" width="180" height="130" rx="8" fill="#FFFFFF"/>
+  <rect x="210" y="380" width="210" height="150" rx="8" fill="#F1F5F9"/>
+  <rect x="95" y="460" width="240" height="145" rx="8" fill="#FFFFFF"/>
+  <rect x="335" y="490" width="185" height="135" rx="8" fill="#E2E8F0"/>
+
+  <!-- Iconic Cobalt Blue Domes -->
+  <path d="M105 340 C 105 275, 195 275, 195 340 Z" fill="#1D63ED"/>
+  <path d="M265 380 C 265 305, 375 305, 375 380 Z" fill="#2563EB"/>
+  <circle cx="150" cy="286" r="5" fill="#FFFFFF"/>
+  <circle cx="320" cy="318" r="6" fill="#FFFFFF"/>
+
+  <!-- Windows & Terraces -->
+  <rect x="135" y="385" width="28" height="42" rx="14" fill="#0F172A"/>
+  <rect x="290" y="425" width="32" height="46" rx="16" fill="#1D63ED"/>
+  <rect x="175" y="510" width="44" height="34" rx="4" fill="#0F172A"/>
+  <rect x="380" y="535" width="40" height="36" rx="4" fill="#1E3A8A"/>
+</svg>

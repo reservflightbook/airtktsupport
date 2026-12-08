@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <linearGradient id="coastSky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A1328"/>
+      <stop offset="55%" stop-color="#1D63ED"/>
+      <stop offset="100%" stop-color="#DBEAFE"/>
+    </linearGradient>
+    <linearGradient id="roadGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#060A12"/>
+    </linearGradient>
+    <linearGradient id="carBody" x1="0" y1="0" x2="1" y2="0.6">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="48%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#coastSky)"/>
+  <!-- Ocean Horizon -->
+  <rect y="360" width="1200" height="190" fill="#1E40AF"/>
+  <!-- White Coastal Cliffs -->
+  <path d="M0 240 L 180 280 L 340 355 L 0 385 Z" fill="#F8FAFC"/>
+  <path d="M880 360 L 1060 280 L 1200 250 L 1200 390 L 840 390 Z" fill="#E2E8F0"/>
+  <!-- Coastal Highway -->
+  <path d="M0 510 L 1200 470 L 1200 800 L 0 800 Z" fill="url(#roadGrad)"/>
+  <path d="M0 518 L 1200 478" stroke="#FFFFFF" stroke-width="5" opacity="0.85"/>
+  <path d="M0 645 L 1200 585" stroke="#3B82F6" stroke-width="4" stroke-dasharray="48 34" opacity="0.65"/>
+
+  <!-- Sleek Obsidian Black Grand Tourer Sedan -->
+  <g transform="translate(215, 395)">
+    <!-- Ground Shadow -->
+    <ellipse cx="385" cy="222" rx="355" ry="30" fill="#000000" opacity="0.72"/>
+    <!-- Lower Body -->
+    <path d="M45 155 C 55 110, 125 90, 215 84 L 560 80 C 660 82, 728 112, 745 148 L 748 184 C 748 196, 732 204, 712 204 L 78 204 C 52 204, 42 186, 45 155 Z" fill="url(#carBody)"/>
+    <!-- Cabin Roofline -->
+    <path d="M185 88 C 245 30, 335 18, 455 20 C 535 22, 605 56, 645 86 Z" fill="#0F172A"/>
+    <!-- Windows -->
+    <path d="M210 84 C 260 40, 340 30, 445 32 C 510 34, 566 60, 598 84 Z" fill="#3B82F6" opacity="0.48"/>
+    <path d="M398 32 L 410 84" stroke="#090D16" stroke-width="8"/>
+    <!-- Body Crease Highlight -->
+    <path d="M90 130 C 260 118, 520 116, 705 130" fill="none" stroke="#60A5FA" stroke-width="3" opacity="0.8"/>
+    <!-- LED Headlight & Tail Light -->
+    <path d="M675 130 L 736 136 L 732 146 L 680 144 Z" fill="#FFFFFF"/>
+    <path d="M54 128 L 106 124 L 102 134 L 52 136 Z" fill="#3B82F6"/>
+    <!-- Wheels -->
+    <g transform="translate(175, 195)">
+      <circle r="56" fill="#050811" stroke="#334155" stroke-width="4"/>
+      <circle r="36" fill="#0F172A" stroke="#94A3B8" stroke-width="3"/>
+      <circle r="10" fill="#1D63ED"/>
+    </g>
+    <g transform="translate(605, 195)">
+      <circle r="56" fill="#050811" stroke="#334155" stroke-width="4"/>
+      <circle r="36" fill="#0F172A" stroke="#94A3B8" stroke-width="3"/>
+      <circle r="10" fill="#1D63ED"/>
+    </g>
+  </g>
+</svg>

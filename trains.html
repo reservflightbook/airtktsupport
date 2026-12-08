@@ -1,0 +1,1259 @@
+<!DOCTYPE html>
+<html class="h-full antialiased" lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KTBMKM9D"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <title>airtktsupport.com | Simple Train Ticket Booking, Routes &amp; 24/7 Help</title>
+  <meta name="description" content="Book city-to-city, coastal, and overnight train tickets with clear fares and 24/7 phone support at 1 (833) 484-1616 on airtktsupport.com." />
+  <meta name="author" content="Airtkt Support LLC" />
+  <meta name="theme-color" content="#EF2312" />
+  <link rel="icon" type="image/png" href="assets/images/airtkt-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+    .rounded-4xl { border-radius: 2rem; }
+    .hide-scrollbar::-webkit-scrollbar { display: none; }
+    .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .line-clamp-2 {
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    @keyframes ctaImagePulse {
+      0%, 100% { transform: scale(1) rotate(0deg); }
+      25% { transform: scale(1.06) rotate(-8deg); }
+      50% { transform: scale(1) rotate(0deg); }
+      75% { transform: scale(1.06) rotate(8deg); }
+    }
+    .cta-image-pulse { animation: ctaImagePulse 2s ease-in-out infinite; transform-origin: center; }
+
+    @keyframes ctaDotPulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.5; transform: scale(1.3); }
+    }
+    .cta-dot-pulse { animation: ctaDotPulse 1.4s ease-in-out infinite; }
+
+    @keyframes trainGlide {
+      0%, 100% { transform: translateX(0); }
+      50% { transform: translateX(5px); }
+    }
+    .train-glide { animation: trainGlide 2.8s ease-in-out infinite; }
+
+    @keyframes heroFadeUp {
+      0% { opacity: 0; transform: translateY(20px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    .hero-fade-2 { animation: heroFadeUp 0.75s cubic-bezier(0.16, 1, 0.3, 1) 0.15s both; }
+    .hero-fade-3 { animation: heroFadeUp 0.75s cubic-bezier(0.16, 1, 0.3, 1) 0.30s both; }
+
+    @keyframes serviceIn {
+      0% { opacity: 0; transform: translateY(14px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    .service-item { animation: serviceIn 0.55s cubic-bezier(0.16, 1, 0.3, 1) both; }
+    .service-item:nth-child(1) { animation-delay: 0.15s; }
+    .service-item:nth-child(2) { animation-delay: 0.25s; }
+    .service-item:nth-child(3) { animation-delay: 0.35s; }
+    .service-item:nth-child(4) { animation-delay: 0.45s; }
+
+    @keyframes ctaRingRing {
+      0%, 100% { transform: rotate(0deg); }
+      10% { transform: rotate(-20deg); }
+      20% { transform: rotate(16deg); }
+      30% { transform: rotate(-12deg); }
+      40% { transform: rotate(10deg); }
+      50% { transform: rotate(-7deg); }
+      60% { transform: rotate(5deg); }
+      70% { transform: rotate(-3deg); }
+      80% { transform: rotate(2deg); }
+    }
+    .cta-ring, .hero-phone, .header-phone-wiggle {
+      animation: ctaRingRing 1.5s ease-in-out infinite;
+      transform-origin: center;
+    }
+
+    @keyframes heroRingRipple {
+      0% { transform: scale(1); opacity: 0.9; }
+      70% { opacity: 0.15; }
+      100% { transform: scale(1.6); opacity: 0; }
+    }
+    .hero-ring {
+      animation: heroRingRipple 1.8s cubic-bezier(0.25, 0.46, 0.45, 0.94) infinite;
+      border: 2.5px solid #ffffff;
+      border-radius: 9999px;
+    }
+    .hero-ring-2 { animation-delay: 0.6s; }
+
+    @keyframes shimmer {
+      0% { transform: translateX(-100%); }
+      100% { transform: translateX(200%); }
+    }
+    .shimmer { animation: shimmer 2.5s ease-in-out infinite; }
+
+    @keyframes ribbonShine {
+      0% { transform: translateX(-120%); }
+      60% { transform: translateX(120%); }
+      100% { transform: translateX(120%); }
+    }
+    .ribbon { position: relative; overflow: hidden; }
+    .ribbon-shine { animation: ribbonShine 3.2s ease-in-out infinite; }
+    .ribbon:nth-child(2) .ribbon-shine { animation-delay: 0.4s; }
+    .ribbon:nth-child(3) .ribbon-shine { animation-delay: 0.8s; }
+    .ribbon:nth-child(4) .ribbon-shine { animation-delay: 1.2s; }
+
+    @keyframes arrowSlide {
+      0%, 100% { transform: translateX(0); opacity: 0.8; }
+      50% { transform: translateX(3px); opacity: 1; }
+    }
+    .arrow-slide { animation: arrowSlide 1.6s ease-in-out infinite; }
+
+    .faq-chevron { transition: transform 0.3s ease; }
+    .faq-chevron.open { transform: rotate(180deg); }
+
+    .policy-content h2 { font-size: 1.2rem; font-weight: 800; color: #EF2312; margin: 1.4rem 0 0.6rem; }
+    .policy-content h3 { font-size: 1rem; font-weight: 700; color: #18181B; margin: 1rem 0 0.4rem; }
+    .policy-content p { margin-bottom: 0.75rem; }
+    .policy-content ul, .policy-content ol { padding-left: 1.25rem; margin-bottom: 0.9rem; list-style: disc; }
+    .policy-content li { margin-bottom: 0.3rem; }
+    .callout-box { background: #FAFAFA; border: 1px solid #D4D4D8; border-left: 4px solid #EF2312; border-radius: 0.75rem; padding: 1rem 1.2rem; margin-bottom: 1.25rem; }
+
+    .policy-content-scroll::-webkit-scrollbar { width: 8px; }
+    .policy-content-scroll::-webkit-scrollbar-track { background: #F4F4F5; }
+    .policy-content-scroll::-webkit-scrollbar-thumb { background: #D4D4D8; border-radius: 4px; }
+    .policy-content-scroll::-webkit-scrollbar-thumb:hover { background: #A1A1AA; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hero-fade-2, .hero-fade-3, .service-item, .cta-ring, .hero-phone, .header-phone-wiggle, .hero-ring, .shimmer, .ribbon-shine, .arrow-slide, .cta-image-pulse, .cta-dot-pulse, .train-glide {
+        animation: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-full bg-white text-[#18181B] flex flex-col pb-20 min-[550px]:pb-0 cursor-pointer">
+
+  <!-- DESKTOP HEADER (>= 550px) -->
+  <div class="hidden min-[550px]:block">
+    <header class="fixed top-0 left-0 w-full z-50">
+      <div class="w-full flex items-center justify-center gap-3 overflow-hidden h-11 px-4" style="background:#18181B">
+        <svg class="train-glide w-5 h-5 text-[#FCA5A5] flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="4" y="3" width="16" height="14" rx="3"/>
+          <path d="M4 11h16M12 3v8M8 17l-2 4M16 17l2 4M8 14h.01M16 14h.01"/>
+        </svg>
+        <span class="text-white tracking-tight text-[13px] md:text-[15px] font-bold truncate">airtktsupport.com — Simple Train Ticket Booking &amp; Live Support (Save Up to 30%)</span>
+      </div>
+
+      <div class="w-full bg-white shadow-sm border-b border-zinc-200/80">
+        <div class="relative flex items-center justify-between px-4 sm:px-6 md:px-8 lg:px-12 py-2.5 max-w-[1440px] mx-auto">
+          <a aria-label="Airtkt Support LLC Home" class="flex items-center group cursor-pointer flex-shrink-0 z-10" href="index.html">
+            <img alt="Airtkt Support LLC" class="object-contain transition-transform duration-300 group-hover:scale-105 w-auto" src="assets/images/airtkt-logo.png" style="height:46px;width:auto" />
+          </a>
+
+          <nav aria-label="Train Page Navigation" class="hidden md:flex items-center gap-6 lg:gap-8 xl:gap-10">
+            <a class="relative flex items-center text-[13px] lg:text-[14px] tracking-wide py-1 text-[#EF2312] font-extrabold" href="#routes">
+              TRAIN ROUTES
+              <span class="absolute -bottom-0.5 left-0 right-0 h-0.5 rounded-full" style="background:#EF2312"></span>
+            </a>
+            <a class="relative flex items-center text-[13px] lg:text-[14px] tracking-wide py-1 text-[#18181B] hover:text-[#EF2312] font-bold transition-colors" href="#estimator">PRICE CHECK</a>
+            <a class="relative flex items-center text-[13px] lg:text-[14px] tracking-wide py-1 text-[#18181B] hover:text-[#EF2312] font-bold transition-colors" href="#deals">DEALS</a>
+            <a class="relative flex items-center text-[13px] lg:text-[14px] tracking-wide py-1 text-[#18181B] hover:text-[#EF2312] font-bold transition-colors" href="#faqs">FAQS</a>
+            <a class="relative flex items-center text-[13px] lg:text-[14px] tracking-wide py-1 text-[#18181B] hover:text-[#EF2312] font-bold transition-colors" href="contact.html">CONTACT US</a>
+          </nav>
+
+          <div class="flex items-center flex-shrink-0 z-10">
+            <a aria-label="Call 1 (833) 484-1616" class="group relative flex items-center gap-3 rounded-xl px-3.5 py-1.5 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_10px_24px_-8px_rgba(239,35,18,0.3)]" href="tel:+18334841616" style="border:1.5px solid #D4D4D8;background:#FFFFFF">
+              <span class="relative flex items-center justify-center flex-shrink-0 w-9 h-9 rounded-full" style="background:#EF2312">
+                <svg class="cta-image-pulse w-4 h-4 text-white" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                <span class="cta-dot-pulse absolute -top-0.5 -right-0.5 w-2.5 h-2.5 rounded-full bg-green-400 border-2 border-white"></span>
+              </span>
+              <span class="relative flex flex-col leading-none text-left">
+                <span class="tracking-tight text-[17px] lg:text-[18px]" style="color:#EF2312;font-weight:900">1 (833) 484-1616</span>
+                <span class="mt-1 tracking-wide text-[11px]" style="color:#18181B;font-weight:700">Talk to our train agent</span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+  </div>
+
+  <!-- MOBILE HEADER (< 550px) -->
+  <div class="block min-[550px]:hidden">
+    <header class="fixed top-0 left-0 w-full z-[200] bg-white border-b border-zinc-200 shadow-sm">
+      <div class="flex items-center justify-between gap-2 px-3.5 py-2 max-w-7xl mx-auto w-full">
+        <a aria-label="Airtkt Support LLC Home" class="flex items-center cursor-pointer flex-shrink-0" href="index.html">
+          <img alt="Airtkt Support LLC" class="object-contain" src="assets/images/airtkt-logo.png" style="height:34px;width:auto" />
+        </a>
+        <a aria-label="Call 1 (833) 484-1616" class="flex items-center gap-2 px-3 py-1.5 rounded-lg text-white active:scale-[0.97] transition-transform flex-shrink-0" href="tel:+18334841616" style="background:#EF2312">
+          <svg aria-hidden="true" class="header-phone-wiggle flex-shrink-0" height="17" viewBox="0 0 24 24" width="17" fill="none" stroke="#ffffff" stroke-width="2.2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span class="flex flex-col leading-none text-left">
+            <span class="text-[13px] font-black tracking-tight text-white">1 (833) 484-1616</span>
+            <span class="text-[9.5px] font-bold text-red-100 mt-0.5">Call 24/7 Toll Free</span>
+          </span>
+        </a>
+      </div>
+    </header>
+  </div>
+
+  <main>
+    <!-- DESKTOP HERO (>= 550px) -->
+    <div class="hidden min-[550px]:block">
+      <section class="relative w-full overflow-hidden bg-white" id="hero">
+        <div class="absolute inset-0 z-0">
+          <img alt="Modern High-Speed Passenger Train Crossing Viaduct" class="object-cover object-center w-full h-full" src="assets/images/hero-train.jpg" onerror="this.onerror=null;this.src='assets/images/service-train.svg'" style="opacity:0.20;filter:contrast(1.04)" />
+          <div aria-hidden="true" class="absolute inset-0" style="background:linear-gradient(95deg, rgba(255,255,255,0.98) 0%, rgba(255,255,255,0.90) 48%, rgba(255,255,255,0.28) 100%)"></div>
+          <div aria-hidden="true" class="absolute inset-x-0 bottom-0 h-32 pointer-events-none" style="background:linear-gradient(180deg, rgba(255,255,255,0) 0%, #ffffff 100%)"></div>
+        </div>
+
+        <div class="relative z-10 max-w-[1440px] mx-auto w-full">
+          <div class="grid lg:grid-cols-[1.05fr_1.05fr] items-center gap-8">
+            <div class="flex flex-col justify-center pl-8 sm:pl-12 lg:pl-14 xl:pl-20 pr-6 pt-36 lg:pt-40 pb-8">
+              <span class="inline-flex items-center gap-2 self-start px-3 py-1 rounded-full text-xs font-extrabold tracking-wide mb-4 bg-red-50 text-[#EF2312] border border-red-200">
+                <span class="w-2 h-2 rounded-full bg-[#EF2312]"></span>
+                24/7 TRAIN TICKET SUPPORT
+              </span>
+              <h1 class="leading-[1.08] tracking-tight mb-4 sm:mb-5 font-black">
+                <span class="block text-[34px] sm:text-[40px] md:text-[46px] lg:text-[52px] text-[#18181B]">
+                  Simple Train
+                </span>
+                <span class="block text-[34px] sm:text-[40px] md:text-[46px] lg:text-[52px] text-[#EF2312]">
+                  Tickets &amp; Seat
+                </span>
+                <span class="block text-[34px] sm:text-[40px] md:text-[46px] lg:text-[52px] text-[#18181B]">
+                  Booking Help
+                </span>
+              </h1>
+              <p class="hero-fade-2 text-base sm:text-lg md:text-xl mb-7 leading-relaxed text-zinc-700 font-semibold max-w-xl">
+                Book city-to-city, coastal, and overnight train rides with clear prices, easy seat options, and real human help anytime.
+              </p>
+
+              <div class="hero-fade-3 flex flex-wrap items-center gap-4">
+                <a aria-label="Call 1 (833) 484-1616" class="group inline-block w-full max-w-[330px] transition-transform duration-300 hover:-translate-y-0.5 active:scale-[0.98]" href="tel:+18334841616">
+                  <div class="relative overflow-hidden flex items-center justify-start gap-3 px-6 py-3.5 rounded-xl transition-all duration-300 group-hover:shadow-[0_18px_36px_-10px_rgba(239,35,18,0.45)]" style="background:#EF2312;box-shadow:0 12px 28px -10px rgba(239, 35, 18, 0.40);border:2px solid #F4F4F5">
+                    <span class="relative flex items-center justify-center w-9 h-9 flex-shrink-0 rounded-full bg-white/15">
+                      <svg class="cta-ring w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                      </svg>
+                    </span>
+                    <span class="relative text-white tracking-tight text-xl md:text-[22px] font-black">1 (833) 484-1616</span>
+                  </div>
+                </a>
+
+                <a href="#estimator" class="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl text-sm font-extrabold text-[#18181B] bg-white border border-zinc-300 hover:border-[#EF2312] hover:text-[#EF2312] transition-colors shadow-sm">
+                  <span>Check Fare Estimate</span>
+                  <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+              </div>
+
+              <div class="mt-3 px-1">
+                <span class="text-[12px] tracking-[0.12em] uppercase text-zinc-600 font-extrabold">24/7 Friendly Help • No Long Hold Times</span>
+              </div>
+            </div>
+
+            <div class="hidden lg:flex items-center justify-center pr-12 pt-32 pb-6">
+              <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-zinc-200 max-w-[620px] w-full bg-white">
+                <img alt="Unbranded Silver High-Speed Passenger Train" class="w-full h-[360px] object-cover" src="assets/images/hero-train.jpg" onerror="this.onerror=null;this.src='assets/images/service-train.svg'" />
+                <div class="absolute top-4 left-4 bg-[#18181B]/90 text-white px-3.5 py-1.5 rounded-full text-[11px] font-extrabold tracking-wider">
+                  EXPRESS &amp; SCENIC RAIL • RESERVED SEATING
+                </div>
+                <div class="absolute bottom-4 left-4 right-4 bg-white/95 backdrop-blur-sm rounded-2xl p-4 flex items-center justify-between border border-zinc-200 shadow-lg">
+                  <div>
+                    <span class="text-[10px] font-black uppercase tracking-widest text-[#EF2312]">LIVE TRAIN DESK</span>
+                    <p class="text-sm font-extrabold text-[#18181B]">New Tickets • Date Changes • Seat Upgrades</p>
+                  </div>
+                  <a href="tel:+18334841616" class="px-4 py-2 rounded-lg text-xs font-black text-white hover:opacity-95 transition-opacity" style="background:#EF2312">Call Now</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 Quick-Call Service Tiles -->
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 md:px-8 lg:px-10 pt-4 pb-10">
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4">
+            <a aria-label="Call for New Train Tickets" class="service-item group flex items-center justify-center gap-3 px-4 py-4 rounded-xl transition-all duration-200 hover:shadow-md hover:-translate-y-0.5 hover:border-[#EF2312]" href="tel:+18334841616" style="border:1.5px solid #E4E4E7;background:#ffffff">
+              <span class="w-10 h-10 rounded-full flex items-center justify-center bg-[#EF2312]/10 text-[#EF2312] flex-shrink-0">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.1" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="14" rx="3"/><path d="M4 11h16M12 3v8M8 17l-2 4M16 17l2 4"/></svg>
+              </span>
+              <span class="text-[13px] md:text-[14px] tracking-wide uppercase font-extrabold text-[#18181B]">New Tickets</span>
+            </a>
+
+            <a aria-label="Call for Date Changes" class="service-item group flex items-center justify-center gap-3 px-4 py-4 rounded-xl transition-all duration-200 hover:shadow-md hover:-translate-y-0.5 hover:border-[#EF2312]" href="tel:+18334841616" style="border:1.5px solid #E4E4E7;background:#ffffff">
+              <span class="w-10 h-10 rounded-full flex items-center justify-center bg-[#EF2312]/10 text-[#EF2312] flex-shrink-0">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.1" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </span>
+              <span class="text-[13px] md:text-[14px] tracking-wide uppercase font-extrabold text-[#18181B]">Date Changes</span>
+            </a>
+
+            <a aria-label="Call for Seat Upgrades" class="service-item group flex items-center justify-center gap-3 px-4 py-4 rounded-xl transition-all duration-200 hover:shadow-md hover:-translate-y-0.5 hover:border-[#EF2312]" href="tel:+18334841616" style="border:1.5px solid #E4E4E7;background:#ffffff">
+              <span class="w-10 h-10 rounded-full flex items-center justify-center bg-[#EF2312]/10 text-[#EF2312] flex-shrink-0">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.1" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18v-6a5 5 0 0 1 10 0v6"/><path d="M5 18h14"/><path d="M9 12h6"/></svg>
+              </span>
+              <span class="text-[13px] md:text-[14px] tracking-wide uppercase font-extrabold text-[#18181B]">Seat Upgrades</span>
+            </a>
+
+            <a aria-label="Call for Cancellations and Refunds" class="service-item group flex items-center justify-center gap-3 px-4 py-4 rounded-xl transition-all duration-200 hover:shadow-md hover:-translate-y-0.5 hover:border-[#EF2312]" href="tel:+18334841616" style="border:1.5px solid #E4E4E7;background:#ffffff">
+              <span class="w-10 h-10 rounded-full flex items-center justify-center bg-[#EF2312]/10 text-[#EF2312] flex-shrink-0">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.1" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+              </span>
+              <span class="text-[13px] md:text-[14px] tracking-wide uppercase font-extrabold text-[#18181B]">Cancel &amp; Refund</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- MOBILE HERO (< 550px) -->
+    <div class="block min-[550px]:hidden">
+      <section class="relative w-full bg-white pt-[52px] overflow-x-hidden">
+        <div class="w-full py-2 px-3 flex items-center justify-center" style="background:#18181B">
+          <p class="text-white text-[12px] tracking-wide text-center font-bold">Book Your Train Ticket Today - Easy Book</p>
+        </div>
+        <div class="relative w-full">
+          <img alt="Unbranded Modern Passenger Train" class="w-full h-48 object-cover block" src="assets/images/hero-train.jpg" onerror="this.onerror=null;this.src='assets/images/service-train.svg'" />
+        </div>
+        <div class="w-full py-2.5 px-3 text-center" style="background:#18181B">
+          <p class="text-white text-[14px] tracking-wide font-extrabold">City-to-City, Coastal &amp; Sleeper Trains</p>
+        </div>
+        <div class="w-full pt-3 pb-1 px-3 text-center bg-white">
+          <p class="text-[#18181B] text-[13px] tracking-wide font-extrabold">Friendly Train Agent Ready in Seconds</p>
+        </div>
+        <div class="w-full px-3 pb-4 pt-2 bg-white">
+          <a aria-label="Call 1 (833) 484-1616" class="relative flex items-center justify-center gap-3 w-full rounded-xl py-2.5 px-5 text-white active:scale-[0.98] transition-transform overflow-hidden" href="tel:+18334841616" style="background:#EF2312;box-shadow:0 12px 28px -10px rgba(239, 35, 18, 0.45);border:2px solid #F4F4F5">
+            <span class="shimmer pointer-events-none absolute inset-0 rounded-lg overflow-hidden"><span class="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent"></span></span>
+            <span class="relative z-10 flex items-center justify-center flex-shrink-0 w-9 h-9">
+              <span class="hero-ring absolute inset-0"></span>
+              <span class="hero-ring hero-ring-2 absolute inset-0"></span>
+              <span class="absolute inset-0 rounded-full border-2 border-white"></span>
+              <svg aria-hidden="true" class="hero-phone relative z-10" fill="#ffffff" height="17" viewBox="0 0 24 24" width="17"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path></svg>
+            </span>
+            <span class="relative z-10 tracking-tight leading-none truncate text-[16px] font-black text-white">Call Now: 1 (833) 484-1616</span>
+          </a>
+        </div>
+        <div class="w-full px-3 pb-4 bg-white">
+          <div class="overflow-hidden rounded-2xl border border-zinc-200 shadow-sm">
+            <img alt="Bright Modern Train Cabin Seats" class="w-full h-40 object-cover object-center block" src="assets/images/train-cabin.jpg" onerror="this.onerror=null;this.src='assets/images/service-train.svg'" />
+          </div>
+        </div>
+      </section>
+
+      <!-- MOBILE SUPPORT RIBBONS -->
+      <section class="w-full bg-white px-4 pt-1 pb-6">
+        <a aria-label="Call for 24/7 support, clear fares" class="block w-full rounded-xl px-4 py-3 mb-4 active:scale-[0.98] transition-transform" href="tel:+18334841616" style="background:#18181B">
+          <div class="flex items-center justify-center gap-3">
+            <svg aria-hidden="true" class="hero-phone flex-shrink-0" fill="none" height="18" stroke="#FCA5A5" stroke-width="2" viewBox="0 0 24 24" width="18"><path d="M13 2a9 9 0 0 1 9 9"/><path d="M13 6a5 5 0 0 1 5 5"/><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <p class="text-white text-[13px] tracking-tight uppercase leading-none font-black">24/7 Live Help</p>
+            <span class="w-px h-4 mx-1 bg-[#FCA5A5]/60"></span>
+            <p class="text-white text-[13px] tracking-tight uppercase leading-none font-black">Clear Prices</p>
+          </div>
+        </a>
+        <div class="flex flex-col gap-2.5">
+          <a aria-label="Call for New Train Tickets" class="ribbon flex items-center gap-3 rounded-2xl px-3.5 py-3 active:scale-[0.98] transition-transform" href="tel:+18334841616" style="background:#ffffff;border:1.5px solid #EF2312">
+            <span aria-hidden="true" class="ribbon-shine pointer-events-none absolute inset-y-0 -left-1/3 w-1/3" style="background:linear-gradient(90deg, transparent, #EF231226, transparent)"></span>
+            <span class="w-8 h-8 rounded-full bg-[#EF2312]/10 text-[#EF2312] flex items-center justify-center font-black text-xs">01</span>
+            <span class="flex-1 text-[14px] tracking-tight uppercase leading-none font-extrabold text-[#18181B]">New Train Tickets</span>
+            <svg class="arrow-slide text-[#EF2312]" fill="none" height="19" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" width="19"><path d="m9 18 6-6-6-6"/></svg>
+          </a>
+          <a aria-label="Call for Date Changes" class="ribbon flex items-center gap-3 rounded-2xl px-3.5 py-3 active:scale-[0.98] transition-transform" href="tel:+18334841616" style="background:#ffffff;border:1.5px solid #EF2312">
+            <span aria-hidden="true" class="ribbon-shine pointer-events-none absolute inset-y-0 -left-1/3 w-1/3" style="background:linear-gradient(90deg, transparent, #EF231226, transparent)"></span>
+            <span class="w-8 h-8 rounded-full bg-[#EF2312]/10 text-[#EF2312] flex items-center justify-center font-black text-xs">02</span>
+            <span class="flex-1 text-[14px] tracking-tight uppercase leading-none font-extrabold text-[#18181B]">Date &amp; Time Changes</span>
+            <svg class="arrow-slide text-[#EF2312]" fill="none" height="19" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" width="19"><path d="m9 18 6-6-6-6"/></svg>
+          </a>
+          <a aria-label="Call for Seat Upgrades" class="ribbon flex items-center gap-3 rounded-2xl px-3.5 py-3 active:scale-[0.98] transition-transform" href="tel:+18334841616" style="background:#ffffff;border:1.5px solid #EF2312">
+            <span aria-hidden="true" class="ribbon-shine pointer-events-none absolute inset-y-0 -left-1/3 w-1/3" style="background:linear-gradient(90deg, transparent, #EF231226, transparent)"></span>
+            <span class="w-8 h-8 rounded-full bg-[#EF2312]/10 text-[#EF2312] flex items-center justify-center font-black text-xs">03</span>
+            <span class="flex-1 text-[14px] tracking-tight uppercase leading-none font-extrabold text-[#18181B]">Coach &amp; Sleeper Seats</span>
+            <svg class="arrow-slide text-[#EF2312]" fill="none" height="19" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" width="19"><path d="m9 18 6-6-6-6"/></svg>
+          </a>
+          <a aria-label="Call for Refunds and Cancellations" class="ribbon flex items-center gap-3 rounded-2xl px-3.5 py-3 active:scale-[0.98] transition-transform" href="tel:+18334841616" style="background:#ffffff;border:1.5px solid #EF2312">
+            <span aria-hidden="true" class="ribbon-shine pointer-events-none absolute inset-y-0 -left-1/3 w-1/3" style="background:linear-gradient(90deg, transparent, #EF231226, transparent)"></span>
+            <span class="w-8 h-8 rounded-full bg-[#EF2312]/10 text-[#EF2312] flex items-center justify-center font-black text-xs">04</span>
+            <span class="flex-1 text-[14px] tracking-tight uppercase leading-none font-extrabold text-[#18181B]">Cancel &amp; Refunds</span>
+            <svg class="arrow-slide text-[#EF2312]" fill="none" height="19" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" width="19"><path d="m9 18 6-6-6-6"/></svg>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <!-- TRUST HIGHLIGHTS & WHY BOOK WITH US -->
+    <section class="py-10 sm:py-12 bg-white w-full" id="features">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4 mb-10 sm:mb-14">
+          <div class="group flex flex-col items-center text-center rounded-2xl p-4 sm:p-5 bg-white border border-zinc-200 hover:border-zinc-300 transition-colors">
+            <div class="w-11 h-11 rounded-full flex items-center justify-center mb-3 bg-[#EF2312]/10 text-[#EF2312] transition-transform duration-300 group-hover:scale-110">
+              <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3 class="text-[11px] sm:text-xs mb-1 uppercase tracking-wider font-extrabold text-[#EF2312]">Official Website</h3>
+            <p class="text-[13px] sm:text-sm mb-0.5 font-extrabold text-[#18181B]">airtktsupport.com</p>
+            <p class="text-[11px] sm:text-xs text-zinc-500 font-medium">24/7 Train Ticket Desk</p>
+          </div>
+
+          <div class="group flex flex-col items-center text-center rounded-2xl p-4 sm:p-5 bg-white border border-zinc-200 hover:border-zinc-300 transition-colors">
+            <div class="w-11 h-11 rounded-full flex items-center justify-center mb-3 bg-[#EF2312]/10 text-[#EF2312] transition-transform duration-300 group-hover:scale-110">
+              <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <h3 class="text-[11px] sm:text-xs mb-1 uppercase tracking-wider font-extrabold text-[#EF2312]">300+ Stations</h3>
+            <p class="text-[13px] sm:text-sm mb-0.5 font-extrabold text-[#18181B]">City &amp; Coastal Lines</p>
+            <p class="text-[11px] sm:text-xs text-zinc-500 font-medium">Major stops across cities</p>
+          </div>
+
+          <div class="group flex flex-col items-center text-center rounded-2xl p-4 sm:p-5 bg-white border border-zinc-200 hover:border-zinc-300 transition-colors">
+            <div class="w-11 h-11 rounded-full flex items-center justify-center mb-3 bg-[#EF2312]/10 text-[#EF2312] transition-transform duration-300 group-hover:scale-110">
+              <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg>
+            </div>
+            <h3 class="text-[11px] sm:text-xs mb-1 uppercase tracking-wider font-extrabold text-[#EF2312]">Clear Prices</h3>
+            <p class="text-[13px] sm:text-sm mb-0.5 font-extrabold text-[#18181B]">No Hidden Fees</p>
+            <p class="text-[11px] sm:text-xs text-zinc-500 font-medium">Full total shared first</p>
+          </div>
+
+          <div class="group flex flex-col items-center text-center rounded-2xl p-4 sm:p-5 bg-white border border-zinc-200 hover:border-zinc-300 transition-colors">
+            <div class="w-11 h-11 rounded-full flex items-center justify-center mb-3 bg-[#EF2312]/10 text-[#EF2312] transition-transform duration-300 group-hover:scale-110">
+              <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="14" rx="3"/><path d="M4 11h16M8 17l-2 4M16 17l2 4"/></svg>
+            </div>
+            <h3 class="text-[11px] sm:text-xs mb-1 uppercase tracking-wider font-extrabold text-[#EF2312]">Independent Desk</h3>
+            <p class="text-[13px] sm:text-sm mb-0.5 font-extrabold text-[#18181B]">Travel Agency</p>
+            <p class="text-[11px] sm:text-xs text-zinc-500 font-medium">Not a rail company</p>
+          </div>
+        </div>
+
+        <div class="text-center mb-8 sm:mb-10">
+          <h2 class="text-xl sm:text-2xl md:text-3xl lg:text-4xl leading-tight font-black text-[#18181B]">Why Book Train Trips With <span style="color:#EF2312">airtktsupport.com</span>?</h2>
+          <div class="w-12 h-1 rounded-full mt-3 mx-auto" style="background:#EF2312"></div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="flex flex-col items-center text-center rounded-2xl p-5 bg-[#FAFAFA] border border-zinc-200">
+            <div class="w-11 h-11 rounded-full flex items-center justify-center mb-3 bg-[#18181B] text-white">
+              <svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </div>
+            <h3 class="text-sm mb-1.5 font-extrabold text-[#18181B]">Clear Ticket Prices</h3>
+            <p class="text-xs leading-relaxed text-zinc-600 font-medium">See your seat cost, taxes, and bag rules clearly before you confirm anything.</p>
+          </div>
+
+          <div class="flex flex-col items-center text-center rounded-2xl p-5 bg-[#FAFAFA] border border-zinc-200">
+            <div class="w-11 h-11 rounded-full flex items-center justify-center mb-3 bg-[#EF2312] text-white">
+              <svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <h3 class="text-sm mb-1.5 font-extrabold text-[#18181B]">Friendly 24/7 Phone Help</h3>
+            <p class="text-xs leading-relaxed text-zinc-600 font-medium">Talk directly to a live person anytime for ticket bookings, time changes, or refunds.</p>
+          </div>
+
+          <div class="flex flex-col items-center text-center rounded-2xl p-5 bg-[#FAFAFA] border border-zinc-200">
+            <div class="w-11 h-11 rounded-full flex items-center justify-center mb-3 bg-[#18181B] text-white">
+              <svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 18v-6a5 5 0 0 1 10 0v6"/><path d="M5 18h14"/></svg>
+            </div>
+            <h3 class="text-sm mb-1.5 font-extrabold text-[#18181B]">Comfortable Seat Choices</h3>
+            <p class="text-xs leading-relaxed text-zinc-600 font-medium">Pick from Standard Coach, Quiet Business Seats, or Private Sleeper Cabins.</p>
+          </div>
+
+          <div class="flex flex-col items-center text-center rounded-2xl p-5 bg-[#FAFAFA] border border-zinc-200">
+            <div class="w-11 h-11 rounded-full flex items-center justify-center mb-3 bg-[#EF2312] text-white">
+              <svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </div>
+            <h3 class="text-sm mb-1.5 font-extrabold text-[#EF2312]">City Center to City Center</h3>
+            <p class="text-xs leading-relaxed text-zinc-600 font-medium">Skip long airport security lines and step right off at central downtown stations.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- POPULAR GENERIC TRAIN OPTIONS CAROUSEL -->
+    <section class="relative py-8 sm:py-10 bg-white w-full overflow-hidden" id="routes">
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+        <div class="text-center mb-8">
+          <h2 class="text-2xl sm:text-3xl md:text-4xl font-black text-[#18181B] leading-tight tracking-tight">Popular Train Options</h2>
+          <p class="text-sm text-zinc-600 font-medium mt-2">Clean, comfortable rail trips across major city and scenic lines</p>
+          <div class="w-14 h-1 bg-[#EF2312] rounded-full mt-3 mx-auto"></div>
+        </div>
+
+        <div class="relative">
+          <button id="routesScrollLeft" aria-label="Scroll train options left" class="hidden sm:flex absolute left-0 top-1/3 -translate-y-1/2 -translate-x-2 lg:-translate-x-4 z-20 w-10 h-10 rounded-full bg-white shadow-md border border-zinc-200 items-center justify-center hover:bg-red-50 hover:border-[#EF2312] transition-all">
+            <svg fill="none" height="18" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" width="18"><path d="m15 18-6-6 6-6"/></svg>
+          </button>
+          <button id="routesScrollRight" aria-label="Scroll train options right" class="hidden sm:flex absolute right-0 top-1/3 -translate-y-1/2 translate-x-2 lg:translate-x-4 z-20 w-10 h-10 rounded-full bg-white shadow-md border border-zinc-200 items-center justify-center hover:bg-red-50 hover:border-[#EF2312] transition-all">
+            <svg fill="none" height="18" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" width="18"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+
+          <div id="routesCarousel" class="flex gap-4 sm:gap-5 overflow-x-auto scroll-smooth pb-6 px-1 hide-scrollbar" style="scroll-snap-type:x mandatory">
+            <div class="group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-zinc-200 flex flex-col flex-shrink-0 w-[265px] lg:w-[285px] p-3" style="scroll-snap-align:start">
+              <div class="relative h-40 overflow-hidden flex-shrink-0 rounded-2xl">
+                <img alt="High-Speed Express Passenger Train" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy" src="assets/images/hero-train.jpg" onerror="this.onerror=null;this.src='assets/images/service-train.svg'" />
+              </div>
+              <div class="pt-3 flex-1 flex flex-col">
+                <h3 class="text-lg font-extrabold text-[#18181B] mb-1.5 tracking-tight">High-Speed Express Train</h3>
+                <div class="space-y-1 mb-4">
+                  <p class="text-xs sm:text-sm text-zinc-600 font-medium">Fast City-to-City · ~2h 15m</p>
+                  <p class="text-xs sm:text-sm text-zinc-600 font-medium">Reserved Seat · 2 Free Carry-Ons</p>
+                </div>
+                <div class="mt-auto flex items-end justify-between gap-2 pt-2 border-t border-zinc-100">
+                  <div>
+                    <p class="text-[10px] uppercase tracking-wider text-zinc-400 font-bold">from</p>
+                    <p class="text-xl font-black text-[#18181B] tracking-tight">$49<span class="text-xs font-semibold text-zinc-500">/trip</span></p>
+                  </div>
+                  <a href="tel:+18334841616" class="bg-[#EF2312] hover:bg-[#C2180A] text-white text-xs font-bold px-4 py-2 rounded-full transition-all shadow-sm whitespace-nowrap">Book Now</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-zinc-200 flex flex-col flex-shrink-0 w-[265px] lg:w-[285px] p-3" style="scroll-snap-align:start">
+              <div class="relative h-40 overflow-hidden flex-shrink-0 rounded-2xl">
+                <img alt="Coastal Scenic Passenger Train" class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105" loading="lazy" src="assets/images/train-coastal.jpg" onerror="this.onerror=null;this.src='assets/images/service-train.svg'" />
+              </div>
+              <div class="pt-3 flex-1 flex flex-col">
+                <h3 class="text-lg font-extrabold text-[#18181B] mb-1.5 tracking-tight">Coastal Scenic Rail</h3>
+                <div class="space-y-1 mb-4">
+                  <p class="text-xs sm:text-sm text-zinc-600 font-medium">Ocean View Line · Daily Rides</p>
+                  <p class="text-xs sm:text-sm text-zinc-600 font-medium">Wide Windows · Café Car Access</p>
+                </div>
+                <div class="mt-auto flex items-end justify-between gap-2 pt-2 border-t border-zinc-100">
+                  <div>
+                    <p class="text-[10px] uppercase tracking-wider text-zinc-400 font-bold">from</p>
+                    <p class="text-xl font-black text-[#18181B] tracking-tight">$39<span class="text-xs font-semibold text-zinc-500">/trip</span></p>
+                  </div>
+                  <a href="tel:+18334841616" class="bg-[#EF2312] hover:bg-[#C2180A] text-white text-xs font-bold px-4 py-2 rounded-full transition-all shadow-sm whitespace-nowrap">Book Now</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-zinc-200 flex flex-col flex-shrink-0 w-[265px] lg:w-[285px] p-3" style="scroll-snap-align:start">
+              <div class="relative h-40 overflow-hidden flex-shrink-0 rounded-2xl">
+                <img alt="Modern Quiet Business Train Seats" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy" src="assets/images/train-cabin.jpg" onerror="this.onerror=null;this.src='assets/images/service-train.svg'" />
+              </div>
+              <div class="pt-3 flex-1 flex flex-col">
+                <h3 class="text-lg font-extrabold text-[#18181B] mb-1.5 tracking-tight">Quiet Business Coach</h3>
+                <div class="space-y-1 mb-4">
+                  <p class="text-xs sm:text-sm text-zinc-600 font-medium">Extra Legroom · Power &amp; Wi-Fi</p>
+                  <p class="text-xs sm:text-sm text-zinc-600 font-medium">Work Tables · Easy Time Change</p>
+                </div>
+                <div class="mt-auto flex items-end justify-between gap-2 pt-2 border-t border-zinc-100">
+                  <div>
+                    <p class="text-[10px] uppercase tracking-wider text-zinc-400 font-bold">from</p>
+                    <p class="text-xl font-black text-[#18181B] tracking-tight">$79<span class="text-xs font-semibold text-zinc-500">/trip</span></p>
+                  </div>
+                  <a href="tel:+18334841616" class="bg-[#EF2312] hover:bg-[#C2180A] text-white text-xs font-bold px-4 py-2 rounded-full transition-all shadow-sm whitespace-nowrap">Book Now</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-zinc-200 flex flex-col flex-shrink-0 w-[265px] lg:w-[285px] p-3" style="scroll-snap-align:start">
+              <div class="relative h-40 overflow-hidden flex-shrink-0 rounded-2xl">
+                <img alt="Private Overnight Train Sleeper Cabin" class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105" loading="lazy" src="assets/images/train-sleeper.jpg" onerror="this.onerror=null;this.src='assets/images/service-train.svg'" />
+              </div>
+              <div class="pt-3 flex-1 flex flex-col">
+                <h3 class="text-lg font-extrabold text-[#18181B] mb-1.5 tracking-tight">Overnight Sleeper Cabin</h3>
+                <div class="space-y-1 mb-4">
+                  <p class="text-xs sm:text-sm text-zinc-600 font-medium">Private Bed · Evening Ride</p>
+                  <p class="text-xs sm:text-sm text-zinc-600 font-medium">Clean Bedding · Quiet Night Room</p>
+                </div>
+                <div class="mt-auto flex items-end justify-between gap-2 pt-2 border-t border-zinc-100">
+                  <div>
+                    <p class="text-[10px] uppercase tracking-wider text-zinc-400 font-bold">from</p>
+                    <p class="text-xl font-black text-[#18181B] tracking-tight">$139<span class="text-xs font-semibold text-zinc-500">/trip</span></p>
+                  </div>
+                  <a href="tel:+18334841616" class="bg-[#EF2312] hover:bg-[#C2180A] text-white text-xs font-bold px-4 py-2 rounded-full transition-all shadow-sm whitespace-nowrap">Book Now</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-zinc-200 flex flex-col flex-shrink-0 w-[265px] lg:w-[285px] p-3" style="scroll-snap-align:start">
+              <div class="relative h-40 overflow-hidden flex-shrink-0 rounded-2xl">
+                <img alt="Modern City Station Express Train" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy" src="assets/images/train-station.jpg" onerror="this.onerror=null;this.src='assets/images/service-train.svg'" />
+              </div>
+              <div class="pt-3 flex-1 flex flex-col">
+                <h3 class="text-lg font-extrabold text-[#18181B] mb-1.5 tracking-tight">Regional City Express</h3>
+                <div class="space-y-1 mb-4">
+                  <p class="text-xs sm:text-sm text-zinc-600 font-medium">Central Station · Hourly Trips</p>
+                  <p class="text-xs sm:text-sm text-zinc-600 font-medium">Easy Boarding · Great Daily Value</p>
+                </div>
+                <div class="mt-auto flex items-end justify-between gap-2 pt-2 border-t border-zinc-100">
+                  <div>
+                    <p class="text-[10px] uppercase tracking-wider text-zinc-400 font-bold">from</p>
+                    <p class="text-xl font-black text-[#18181B] tracking-tight">$29<span class="text-xs font-semibold text-zinc-500">/trip</span></p>
+                  </div>
+                  <a href="tel:+18334841616" class="bg-[#EF2312] hover:bg-[#C2180A] text-white text-xs font-bold px-4 py-2 rounded-full transition-all shadow-sm whitespace-nowrap">Book Now</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SIMPLE INTERACTIVE TRAIN FARE PREVIEW (ZERO FORMS) -->
+    <section class="w-full bg-[#FAFAFA] py-10 sm:py-12 px-4 sm:px-8 lg:px-12 border-y border-zinc-200" id="estimator">
+      <div class="max-w-5xl mx-auto bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-zinc-200 grid grid-cols-1 lg:grid-cols-[1.15fr_0.85fr] gap-8 items-center">
+        <div>
+          <span class="inline-block text-[11px] uppercase tracking-wider px-3 py-1 rounded-full mb-2 font-extrabold" style="color:#EF2312;background:#EF231214">Quick Price Check</span>
+          <h2 class="text-2xl sm:text-3xl font-black mb-2 text-[#18181B]">Preview Your Train Fare Estimate</h2>
+          <p class="text-sm font-medium text-zinc-600 mb-6">Tap your seat type, trip type, and group size below to see a sample price — then call our train desk for live train times.</p>
+
+          <div class="space-y-5">
+            <div>
+              <p class="text-xs font-extrabold uppercase tracking-wider text-zinc-500 mb-2">1. Pick Seat Type</p>
+              <div class="flex flex-wrap gap-2">
+                <button type="button" data-seat="Standard Coach" data-rate="49" class="seat-btn px-4 py-2 rounded-full text-xs font-bold border transition-all" style="background:#ffffff;border-color:#D4D4D8;color:#18181B">Standard Coach ($49)</button>
+                <button type="button" data-seat="Business Seat" data-rate="79" class="seat-btn px-4 py-2 rounded-full text-xs font-bold border transition-all" style="background:#EF2312;border-color:#EF2312;color:#ffffff">Business Seat ($79)</button>
+                <button type="button" data-seat="Sleeper Cabin" data-rate="139" class="seat-btn px-4 py-2 rounded-full text-xs font-bold border transition-all" style="background:#ffffff;border-color:#D4D4D8;color:#18181B">Sleeper Cabin ($139)</button>
+              </div>
+            </div>
+
+            <div>
+              <p class="text-xs font-extrabold uppercase tracking-wider text-zinc-500 mb-2">2. Pick Trip Type</p>
+              <div class="flex flex-wrap gap-2">
+                <button type="button" data-legs="1" data-disc="0.05" data-triptext="One-Way" class="trip-btn px-4 py-2 rounded-full text-xs font-bold border transition-all" style="background:#ffffff;border-color:#D4D4D8;color:#18181B">One-Way (5% Off)</button>
+                <button type="button" data-legs="2" data-disc="0.15" data-triptext="Round-Trip" class="trip-btn px-4 py-2 rounded-full text-xs font-bold border transition-all" style="background:#EF2312;border-color:#EF2312;color:#ffffff">Round-Trip (15% Off)</button>
+                <button type="button" data-legs="3" data-disc="0.22" data-triptext="Multi-Stop Pass" class="trip-btn px-4 py-2 rounded-full text-xs font-bold border transition-all" style="background:#ffffff;border-color:#D4D4D8;color:#18181B">Multi-Stop Pass (22% Off)</button>
+              </div>
+            </div>
+
+            <div>
+              <p class="text-xs font-extrabold uppercase tracking-wider text-zinc-500 mb-2">3. How Many Travelers?</p>
+              <div class="flex flex-wrap gap-2">
+                <button type="button" data-pax="1" data-pdisc="0" class="pax-btn px-4 py-2 rounded-full text-xs font-bold border transition-all" style="background:#EF2312;border-color:#EF2312;color:#ffffff">1 Traveler</button>
+                <button type="button" data-pax="2" data-pdisc="0.04" class="pax-btn px-4 py-2 rounded-full text-xs font-bold border transition-all" style="background:#ffffff;border-color:#D4D4D8;color:#18181B">2 Travelers (Extra 4% Off)</button>
+                <button type="button" data-pax="4" data-pdisc="0.10" class="pax-btn px-4 py-2 rounded-full text-xs font-bold border transition-all" style="background:#ffffff;border-color:#D4D4D8;color:#18181B">4+ Group (Extra 10% Off)</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="rounded-2xl p-6 sm:p-7 text-white" style="background:#18181B">
+          <span class="inline-block px-3 py-1 rounded-full text-[11px] font-extrabold tracking-wider mb-3" style="background:#EF2312;color:#FFFFFF" id="estBadge">ROUND-TRIP • 15% OFF</span>
+          <div class="flex items-baseline gap-3 mb-1.5">
+            <span class="text-lg text-zinc-400 line-through font-bold" id="estOriginal">$158</span>
+            <span class="text-4xl font-black text-white" id="estFinal">$134</span>
+          </div>
+          <p class="text-xs font-semibold text-red-200 mb-4" id="estNote">Sample Round-Trip • Business Seat for 1 Traveler • Saves $24</p>
+          <ul class="space-y-2 text-xs font-medium text-zinc-200 mb-6">
+            <li class="flex items-center gap-2"><span class="text-green-400 font-black">✓</span><span>Reserved seat included on your train</span></li>
+            <li class="flex items-center gap-2"><span class="text-green-400 font-black">✓</span><span>2 free carry-on bags per traveler</span></li>
+            <li class="flex items-center gap-2"><span class="text-green-400 font-black">✓</span><span>Sample guide only — call for live train times</span></li>
+          </ul>
+          <a href="tel:+18334841616" class="flex items-center justify-center gap-2 w-full py-3.5 rounded-xl font-black text-sm text-white transition-all hover:opacity-95 shadow-lg" style="background:#EF2312">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>Call to Book: 1 (833) 484-1616</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 EASY STEPS TO BOOK -->
+    <section class="w-full bg-white px-4 sm:px-8 lg:px-12 py-10" id="how-it-works">
+      <div class="text-center mb-7">
+        <span class="inline-block text-[11px] uppercase tracking-wider px-3 py-1 rounded-full mb-2 font-extrabold" style="color:#EF2312;background:#EF231214">3 Easy Steps</span>
+        <h2 class="text-2xl sm:text-3xl font-black text-[#18181B]">How Train Booking Works</h2>
+      </div>
+      <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-4">
+        <a aria-label="Call Our Train Desk" class="flex items-start gap-3.5 rounded-2xl p-5 bg-white transition-all hover:shadow-md border border-zinc-200 hover:border-[#EF2312]" href="tel:+18334841616">
+          <span class="w-9 h-9 rounded-full flex items-center justify-center flex-shrink-0 text-white font-black" style="background:#EF2312">1</span>
+          <div>
+            <h3 class="text-[15px] font-extrabold mb-1 text-[#18181B]">Call Our Train Desk</h3>
+            <p class="text-xs leading-relaxed font-medium text-zinc-600">Tell our friendly agent your starting city, where you are going, and your travel date.</p>
+          </div>
+        </a>
+        <a aria-label="Pick Your Time and Seat" class="flex items-start gap-3.5 rounded-2xl p-5 bg-white transition-all hover:shadow-md border border-zinc-200 hover:border-[#EF2312]" href="tel:+18334841616">
+          <span class="w-9 h-9 rounded-full flex items-center justify-center flex-shrink-0 text-white font-black" style="background:#EF2312">2</span>
+          <div>
+            <h3 class="text-[15px] font-extrabold mb-1 text-[#18181B]">Pick Your Time &amp; Seat</h3>
+            <p class="text-xs leading-relaxed font-medium text-zinc-600">Compare simple train times and pick Standard Coach, Business Seat, or a Sleeper Cabin.</p>
+          </div>
+        </a>
+        <a aria-label="Get Your Train Ticket" class="flex items-start gap-3.5 rounded-2xl p-5 bg-white transition-all hover:shadow-md border border-zinc-200 hover:border-[#EF2312]" href="tel:+18334841616">
+          <span class="w-9 h-9 rounded-full flex items-center justify-center flex-shrink-0 text-white font-black" style="background:#EF2312">3</span>
+          <div>
+            <h3 class="text-[15px] font-extrabold mb-1 text-[#18181B]">Get Your E-Ticket</h3>
+            <p class="text-xs leading-relaxed font-medium text-zinc-600">Your full price is shared upfront. Get your e-ticket and station details straight by email.</p>
+          </div>
+        </a>
+      </div>
+      <div class="max-w-sm mx-auto mt-6">
+        <a aria-label="Call 1 (833) 484-1616" class="relative flex items-center justify-center gap-3 w-full rounded-xl py-3 px-5 text-white overflow-hidden shadow-md hover:opacity-95 transition-opacity" href="tel:+18334841616" style="background:#EF2312">
+          <svg class="cta-ring w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span class="font-black text-[16px]">Call Now: 1 (833) 484-1616</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- TRAIN TRAVEL DEALS CAROUSEL -->
+    <section class="w-full bg-white py-6" id="deals">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+        <div class="relative rounded-3xl overflow-hidden w-full bg-white border border-zinc-200 shadow-sm">
+          <div class="px-5 sm:px-8 pt-6 pb-4">
+            <div class="flex items-center justify-between mb-4 gap-3">
+              <h2 class="text-xl sm:text-3xl tracking-tight font-black text-[#18181B]">Train Ticket Savings &amp; Deals</h2>
+              <div class="flex items-center gap-2">
+                <button id="dealsScrollLeft" aria-label="Scroll deals left" class="w-9 h-9 rounded-full flex items-center justify-center bg-white border border-zinc-300 hover:border-[#EF2312] transition-colors">
+                  <svg fill="none" height="17" stroke="currentColor" stroke-width="2.5" style="color:#EF2312" viewBox="0 0 24 24" width="17"><path d="m15 18-6-6 6-6"/></svg>
+                </button>
+                <button id="dealsScrollRight" aria-label="Scroll deals right" class="w-9 h-9 rounded-full flex items-center justify-center bg-white border border-zinc-300 hover:border-[#EF2312] transition-colors">
+                  <svg fill="none" height="17" stroke="currentColor" stroke-width="2.5" style="color:#EF2312" viewBox="0 0 24 24" width="17"><path d="m9 18 6-6-6-6"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="flex items-center gap-2 overflow-x-auto hide-scrollbar pb-1">
+              <button class="deal-tab px-4 py-1.5 rounded-full whitespace-nowrap font-bold text-xs transition-all" data-deal-filter="all" style="background:#EF2312;border:1.5px solid #EF2312;color:#ffffff">All Deals</button>
+              <button class="deal-tab px-4 py-1.5 rounded-full whitespace-nowrap font-bold text-xs transition-all" data-deal-filter="express" style="background:#ffffff;border:1.5px solid #D4D4D8;color:#18181B">Express Trains</button>
+              <button class="deal-tab px-4 py-1.5 rounded-full whitespace-nowrap font-bold text-xs transition-all" data-deal-filter="roundtrip" style="background:#ffffff;border:1.5px solid #D4D4D8;color:#18181B">Round-Trip</button>
+              <button class="deal-tab px-4 py-1.5 rounded-full whitespace-nowrap font-bold text-xs transition-all" data-deal-filter="group" style="background:#ffffff;border:1.5px solid #D4D4D8;color:#18181B">Family &amp; Group</button>
+              <button class="deal-tab px-4 py-1.5 rounded-full whitespace-nowrap font-bold text-xs transition-all" data-deal-filter="sleeper" style="background:#ffffff;border:1.5px solid #D4D4D8;color:#18181B">Sleeper Cabins</button>
+              <button class="deal-tab px-4 py-1.5 rounded-full whitespace-nowrap font-bold text-xs transition-all" data-deal-filter="weekend" style="background:#ffffff;border:1.5px solid #D4D4D8;color:#18181B">Weekend Trips</button>
+            </div>
+          </div>
+
+          <div id="dealsCarousel" class="flex gap-5 overflow-x-auto scroll-smooth px-5 sm:px-8 pb-6 hide-scrollbar" style="scroll-snap-type:x mandatory">
+            <div class="deal-card group rounded-2xl overflow-hidden flex flex-shrink-0 w-[330px] sm:w-[480px] h-[196px] bg-white border border-zinc-200 hover:shadow-md transition-all duration-300" data-deal-cat="express" style="scroll-snap-align:start">
+              <div class="relative w-[130px] sm:w-[185px] h-full flex-shrink-0 overflow-hidden">
+                <img alt="Early Train Ticket Booking" class="absolute inset-0 w-full h-full object-cover" loading="lazy" src="assets/images/hero-train.jpg" onerror="this.onerror=null;this.src='assets/images/service-train.svg'" />
+                <div class="absolute top-0 right-0 h-full w-9 rounded-l-full bg-white"></div>
+              </div>
+              <div class="flex-1 p-4 sm:p-5 flex flex-col justify-between min-w-0">
+                <div>
+                  <span class="inline-block px-2.5 py-0.5 rounded-md text-[10px] uppercase tracking-wider font-extrabold text-white mb-2" style="background:#EF2312">EARLY SAVER</span>
+                  <h3 class="text-lg sm:text-xl font-black tracking-tight truncate text-[#18181B]">Up to 30% OFF*</h3>
+                  <p class="text-xs sm:text-sm font-bold truncate text-[#18181B]">Advance Express Train Tickets</p>
+                </div>
+                <p class="text-[11px] leading-snug line-clamp-2 font-medium text-zinc-500">*Save when you book your city-to-city train seats ahead of time.</p>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2.5 py-1 rounded-md font-extrabold text-[11px]" style="background:#FFF9DB;color:#B45309;border:1px solid #FDE047">TRAIN30</span>
+                  <a href="tel:+18334841616" class="text-xs underline font-extrabold text-[#EF2312]">Call to Use</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="deal-card group rounded-2xl overflow-hidden flex flex-shrink-0 w-[330px] sm:w-[480px] h-[196px] bg-white border border-zinc-200 hover:shadow-md transition-all duration-300" data-deal-cat="roundtrip" style="scroll-snap-align:start">
+              <div class="relative w-[130px] sm:w-[185px] h-full flex-shrink-0 overflow-hidden">
+                <img alt="Round-Trip Train Savings" class="absolute inset-0 w-full h-full object-cover" loading="lazy" src="assets/images/train-station.jpg" onerror="this.onerror=null;this.src='assets/images/service-train.svg'" />
+                <div class="absolute top-0 right-0 h-full w-9 rounded-l-full bg-white"></div>
+              </div>
+              <div class="flex-1 p-4 sm:p-5 flex flex-col justify-between min-w-0">
+                <div>
+                  <span class="inline-block px-2.5 py-0.5 rounded-md text-[10px] uppercase tracking-wider font-extrabold text-white mb-2" style="background:#EF2312">ROUND-TRIP</span>
+                  <h3 class="text-lg sm:text-xl font-black tracking-tight truncate text-[#18181B]">Save 15% Back*</h3>
+                  <p class="text-xs sm:text-sm font-bold truncate text-[#18181B]">Go &amp; Return Train Trips</p>
+                </div>
+                <p class="text-[11px] leading-snug line-clamp-2 font-medium text-zinc-500">*Book both ways together for lower fares and easier schedule changes.</p>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2.5 py-1 rounded-md font-extrabold text-[11px]" style="background:#FFF9DB;color:#B45309;border:1px solid #FDE047">RETURN15</span>
+                  <a href="tel:+18334841616" class="text-xs underline font-extrabold text-[#EF2312]">Call to Use</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="deal-card group rounded-2xl overflow-hidden flex flex-shrink-0 w-[330px] sm:w-[480px] h-[196px] bg-white border border-zinc-200 hover:shadow-md transition-all duration-300" data-deal-cat="group" style="scroll-snap-align:start">
+              <div class="relative w-[130px] sm:w-[185px] h-full flex-shrink-0 overflow-hidden">
+                <img alt="Family and Group Train Seats" class="absolute inset-0 w-full h-full object-cover" loading="lazy" src="assets/images/train-cabin.jpg" onerror="this.onerror=null;this.src='assets/images/service-train.svg'" />
+                <div class="absolute top-0 right-0 h-full w-9 rounded-l-full bg-white"></div>
+              </div>
+              <div class="flex-1 p-4 sm:p-5 flex flex-col justify-between min-w-0">
+                <div>
+                  <span class="inline-block px-2.5 py-0.5 rounded-md text-[10px] uppercase tracking-wider font-extrabold text-white mb-2" style="background:#EF2312">FAMILY &amp; GROUP</span>
+                  <h3 class="text-lg sm:text-xl font-black tracking-tight truncate text-[#18181B]">Save Up to 20%*</h3>
+                  <p class="text-xs sm:text-sm font-bold truncate text-[#18181B]">Group Seating (4+ Riders)</p>
+                </div>
+                <p class="text-[11px] leading-snug line-clamp-2 font-medium text-zinc-500">*Sit together around shared tables for families, students, or small groups.</p>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2.5 py-1 rounded-md font-extrabold text-[11px]" style="background:#FFF9DB;color:#B45309;border:1px solid #FDE047">GROUP20</span>
+                  <a href="tel:+18334841616" class="text-xs underline font-extrabold text-[#EF2312]">Call to Use</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="deal-card group rounded-2xl overflow-hidden flex flex-shrink-0 w-[330px] sm:w-[480px] h-[196px] bg-white border border-zinc-200 hover:shadow-md transition-all duration-300" data-deal-cat="sleeper" style="scroll-snap-align:start">
+              <div class="relative w-[130px] sm:w-[185px] h-full flex-shrink-0 overflow-hidden">
+                <img alt="Overnight Train Sleeper Room" class="absolute inset-0 w-full h-full object-cover object-center" loading="lazy" src="assets/images/train-sleeper.jpg" onerror="this.onerror=null;this.src='assets/images/service-train.svg'" />
+                <div class="absolute top-0 right-0 h-full w-9 rounded-l-full bg-white"></div>
+              </div>
+              <div class="flex-1 p-4 sm:p-5 flex flex-col justify-between min-w-0">
+                <div>
+                  <span class="inline-block px-2.5 py-0.5 rounded-md text-[10px] uppercase tracking-wider font-extrabold text-white mb-2" style="background:#EF2312">SLEEPER SPECIAL</span>
+                  <h3 class="text-lg sm:text-xl font-black tracking-tight truncate text-[#18181B]">Save $35/Cabin*</h3>
+                  <p class="text-xs sm:text-sm font-bold truncate text-[#18181B]">Private Overnight Sleeper Trips</p>
+                </div>
+                <p class="text-[11px] leading-snug line-clamp-2 font-medium text-zinc-500">*Rest comfortably overnight and arrive fresh right in the city center.</p>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2.5 py-1 rounded-md font-extrabold text-[11px]" style="background:#FFF9DB;color:#B45309;border:1px solid #FDE047">SLEEP35</span>
+                  <a href="tel:+18334841616" class="text-xs underline font-extrabold text-[#EF2312]">Call to Use</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="deal-card group rounded-2xl overflow-hidden flex flex-shrink-0 w-[330px] sm:w-[480px] h-[196px] bg-white border border-zinc-200 hover:shadow-md transition-all duration-300" data-deal-cat="weekend" style="scroll-snap-align:start">
+              <div class="relative w-[130px] sm:w-[185px] h-full flex-shrink-0 overflow-hidden">
+                <img alt="Weekend Coastal Train Trip" class="absolute inset-0 w-full h-full object-cover" loading="lazy" src="assets/images/train-coastal.jpg" onerror="this.onerror=null;this.src='assets/images/service-train.svg'" />
+                <div class="absolute top-0 right-0 h-full w-9 rounded-l-full bg-white"></div>
+              </div>
+              <div class="flex-1 p-4 sm:p-5 flex flex-col justify-between min-w-0">
+                <div>
+                  <span class="inline-block px-2.5 py-0.5 rounded-md text-[10px] uppercase tracking-wider font-extrabold text-white mb-2" style="background:#EF2312">WEEKEND GETAWAY</span>
+                  <h3 class="text-lg sm:text-xl font-black tracking-tight truncate text-[#18181B]">Save Up to $25*</h3>
+                  <p class="text-xs sm:text-sm font-bold truncate text-[#18181B]">Coastal &amp; Scenic Weekend Rides</p>
+                </div>
+                <p class="text-[11px] leading-snug line-clamp-2 font-medium text-zinc-500">*Great weekend departure times with free carry-on bags included.</p>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2.5 py-1 rounded-md font-extrabold text-[11px]" style="background:#FFF9DB;color:#B45309;border:1px solid #FDE047">WEEKEND25</span>
+                  <a href="tel:+18334841616" class="text-xs underline font-extrabold text-[#EF2312]">Call to Use</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHO WE ARE -->
+    <section class="py-10 sm:py-12 w-full bg-white" id="about">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-7">
+          <h2 class="text-2xl sm:text-3xl font-black text-[#18181B]">About Our Train Desk</h2>
+          <div class="w-12 h-1 rounded-full mt-2 mx-auto" style="background:#EF2312"></div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+          <div class="p-5 rounded-2xl bg-[#FAFAFA] border border-zinc-200">
+            <h3 class="text-base font-extrabold mb-1.5 text-[#18181B]">Simple &amp; Clear Booking</h3>
+            <p class="text-sm leading-relaxed text-zinc-600 font-medium"><strong>airtktsupport.com</strong> helps travelers plan city-to-city, coastal, and overnight train rides without confusing websites or guesswork.</p>
+          </div>
+          <div class="p-5 rounded-2xl bg-[#FAFAFA] border border-zinc-200">
+            <h3 class="text-base font-extrabold mb-1.5 text-[#18181B]">Why People Call Us</h3>
+            <p class="text-sm leading-relaxed text-zinc-600 font-medium">Sorting out train times, seat classes, baggage limits, and connecting stops can take too much time. We explain it in plain words.</p>
+          </div>
+          <div class="p-5 rounded-2xl bg-[#FAFAFA] border border-zinc-200">
+            <h3 class="text-base font-extrabold mb-1.5 text-[#18181B]">Real People Anytime</h3>
+            <p class="text-sm leading-relaxed text-zinc-600 font-medium">Our live phone team is ready 24/7 to check seat availability, compare prices, and help you update or cancel a ticket.</p>
+          </div>
+          <div class="p-5 rounded-2xl bg-[#FAFAFA] border border-zinc-200">
+            <h3 class="text-base font-extrabold mb-1.5 text-[#18181B]">Independent Travel Desk</h3>
+            <p class="text-sm leading-relaxed text-zinc-600 font-medium"><strong>Airtkt Support LLC</strong> (<strong>airtktsupport.com</strong>) is an independent travel agency. We are not a railway company or train operator.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SIMPLE BOOKING STEPS + GOOD TO KNOW -->
+    <section class="w-full bg-[#FAFAFA] px-4 sm:px-8 lg:px-12 py-10 border-t border-zinc-200" id="process">
+      <div class="max-w-5xl mx-auto">
+        <div class="text-center mb-8">
+          <h2 class="text-2xl sm:text-3xl font-black text-[#18181B]">What Happens When You Book</h2>
+          <div class="w-12 h-1 rounded-full mt-2 mx-auto" style="background:#EF2312"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="p-5 rounded-xl bg-white border border-zinc-200"><h3 class="text-sm font-extrabold mb-1 text-[#EF2312]">1. Share Your Trip Plan</h3><p class="text-xs sm:text-sm text-zinc-600 font-medium">Call 1 (833) 484-1616 and share your cities, travel dates, and how many people are riding.</p></div>
+          <div class="p-5 rounded-xl bg-white border border-zinc-200"><h3 class="text-sm font-extrabold mb-1 text-[#EF2312]">2. Compare Train Times &amp; Seats</h3><p class="text-xs sm:text-sm text-zinc-600 font-medium">Review morning, afternoon, or overnight rides across Standard Coach, Business Seat, and Sleeper Cabins.</p></div>
+          <div class="p-5 rounded-xl bg-white border border-zinc-200"><h3 class="text-sm font-extrabold mb-1 text-[#EF2312]">3. See Full Cost Upfront</h3><p class="text-xs sm:text-sm text-zinc-600 font-medium">Ticket price, taxes, bag rules, and any service fees are shared clearly before you decide.</p></div>
+          <div class="p-5 rounded-xl bg-white border border-zinc-200"><h3 class="text-sm font-extrabold mb-1 text-[#EF2312]">4. Safe Payment</h3><p class="text-xs sm:text-sm text-zinc-600 font-medium">Once you approve the trip details, your reservation is processed safely through trusted systems.</p></div>
+          <div class="p-5 rounded-xl bg-white border border-zinc-200"><h3 class="text-sm font-extrabold mb-1 text-[#EF2312]">5. Instant Email E-Ticket</h3><p class="text-xs sm:text-sm text-zinc-600 font-medium">Receive your ticket code, station address, and departure time directly in your email inbox.</p></div>
+          <div class="p-5 rounded-xl bg-white border border-zinc-200"><h3 class="text-sm font-extrabold mb-1 text-[#EF2312]">6. Support After Booking</h3><p class="text-xs sm:text-sm text-zinc-600 font-medium">Need to change your travel time, upgrade a seat, or check refund rules? Call us 24/7.</p></div>
+        </div>
+
+        <div class="my-8 border-t border-zinc-200"></div>
+
+        <div class="bg-white rounded-2xl p-6 border border-zinc-200">
+          <div class="text-center mb-5">
+            <h2 class="text-xl sm:text-2xl font-black text-[#18181B]">Important Things to Know</h2>
+            <div class="w-12 h-1 rounded-full mt-2 mx-auto" style="background:#EF2312"></div>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5 text-sm font-semibold text-[#18181B]">
+            <p class="flex items-start gap-2.5"><span class="text-green-600 font-black">✓</span><span>airtktsupport.com is an independent travel agency and does not own or operate any trains or stations.</span></p>
+            <p class="flex items-start gap-2.5"><span class="text-green-600 font-black">✓</span><span>Bring a valid photo ID and your ticket code when you arrive at the train station for boarding.</span></p>
+            <p class="flex items-start gap-2.5"><span class="text-green-600 font-black">✓</span><span>Seat prices and train times depend on live seat space and the rail provider's ticket rules.</span></p>
+            <p class="flex items-start gap-2.5"><span class="text-green-600 font-black">✓</span><span>All taxes, seat options, and any booking service fees are clearly explained before payment.</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQS SECTION -->
+    <section class="w-full bg-white px-4 sm:px-8 lg:px-12 py-10" id="faqs">
+      <div class="max-w-4xl mx-auto">
+        <div class="text-center mb-7">
+          <h2 class="text-2xl sm:text-3xl font-black text-[#EF2312]">Common Train Questions</h2>
+          <div class="w-12 h-1 rounded-full mt-2 mx-auto" style="background:#EF2312"></div>
+        </div>
+        <div class="flex flex-col gap-3">
+          <div class="faq-card relative rounded-xl overflow-hidden bg-white border border-zinc-300">
+            <button aria-controls="faq-answer-1" aria-expanded="false" class="w-full flex items-center gap-3 px-4 py-3.5 text-left">
+              <span class="flex items-center justify-center w-7 h-7 rounded-full flex-shrink-0 text-white text-[11px] font-black" style="background:#EF2312">01</span>
+              <span class="flex-1 text-sm font-extrabold text-[#18181B]">Do you run your own trains?</span>
+              <span class="flex items-center justify-center w-7 h-7 rounded-full flex-shrink-0 bg-[#FFF9DB] text-[#EF2312]"><svg class="faq-chevron" fill="none" height="16" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" width="16"><path d="m6 9 6 6 6-6"/></svg></span>
+            </button>
+            <div class="overflow-hidden transition-all duration-300 max-h-0 opacity-0" id="faq-answer-1">
+              <div class="pl-14 pr-4 pb-4"><p class="text-xs sm:text-sm leading-relaxed font-medium text-zinc-600">No. airtktsupport.com is an independent travel booking desk. We help travelers compare rail schedules, pick comfortable seats, and book train tickets easily — we are not a train company.</p></div>
+            </div>
+          </div>
+
+          <div class="faq-card relative rounded-xl overflow-hidden bg-white border border-zinc-300">
+            <button aria-controls="faq-answer-2" aria-expanded="false" class="w-full flex items-center gap-3 px-4 py-3.5 text-left">
+              <span class="flex items-center justify-center w-7 h-7 rounded-full flex-shrink-0 text-white text-[11px] font-black" style="background:#EF2312">02</span>
+              <span class="flex-1 text-sm font-extrabold text-[#18181B]">What kinds of train seats can I book?</span>
+              <span class="flex items-center justify-center w-7 h-7 rounded-full flex-shrink-0 bg-[#FFF9DB] text-[#EF2312]"><svg class="faq-chevron" fill="none" height="16" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" width="16"><path d="m6 9 6 6 6-6"/></svg></span>
+            </button>
+            <div class="overflow-hidden transition-all duration-300 max-h-0 opacity-0" id="faq-answer-2">
+              <div class="pl-14 pr-4 pb-4"><p class="text-xs sm:text-sm leading-relaxed font-medium text-zinc-600">You can book Standard Coach seats, Quiet Business seats with extra legroom and power outlets, or Private Sleeper Cabins for overnight trips, for one-way, round-trip, or group travel.</p></div>
+            </div>
+          </div>
+
+          <div class="faq-card relative rounded-xl overflow-hidden bg-white border border-zinc-300">
+            <button aria-controls="faq-answer-3" aria-expanded="false" class="w-full flex items-center gap-3 px-4 py-3.5 text-left">
+              <span class="flex items-center justify-center w-7 h-7 rounded-full flex-shrink-0 text-white text-[11px] font-black" style="background:#EF2312">03</span>
+              <span class="flex-1 text-sm font-extrabold text-[#18181B]">How will I receive my train ticket?</span>
+              <span class="flex items-center justify-center w-7 h-7 rounded-full flex-shrink-0 bg-[#FFF9DB] text-[#EF2312]"><svg class="faq-chevron" fill="none" height="16" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" width="16"><path d="m6 9 6 6 6-6"/></svg></span>
+            </button>
+            <div class="overflow-hidden transition-all duration-300 max-h-0 opacity-0" id="faq-answer-3">
+              <div class="pl-14 pr-4 pb-4"><p class="text-xs sm:text-sm leading-relaxed font-medium text-zinc-600">After your booking is confirmed, your e-ticket code, boarding station address, and departure time are sent directly to your email so you can show them on your phone or print them.</p></div>
+            </div>
+          </div>
+
+          <div class="faq-card relative rounded-xl overflow-hidden bg-white border border-zinc-300">
+            <button aria-controls="faq-answer-4" aria-expanded="false" class="w-full flex items-center gap-3 px-4 py-3.5 text-left">
+              <span class="flex items-center justify-center w-7 h-7 rounded-full flex-shrink-0 text-white text-[11px] font-black" style="background:#EF2312">04</span>
+              <span class="flex-1 text-sm font-extrabold text-[#18181B]">Are bags and taxes included in the price?</span>
+              <span class="flex items-center justify-center w-7 h-7 rounded-full flex-shrink-0 bg-[#FFF9DB] text-[#EF2312]"><svg class="faq-chevron" fill="none" height="16" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" width="16"><path d="m6 9 6 6 6-6"/></svg></span>
+            </button>
+            <div class="overflow-hidden transition-all duration-300 max-h-0 opacity-0" id="faq-answer-4">
+              <div class="pl-14 pr-4 pb-4"><p class="text-xs sm:text-sm leading-relaxed font-medium text-zinc-600">Most train trips include 2 free carry-on bags, and we show all taxes, seat prices, and any applicable service charges upfront before you pay.</p></div>
+            </div>
+          </div>
+
+          <div class="faq-card relative rounded-xl overflow-hidden bg-white border border-zinc-300">
+            <button aria-controls="faq-answer-5" aria-expanded="false" class="w-full flex items-center gap-3 px-4 py-3.5 text-left">
+              <span class="flex items-center justify-center w-7 h-7 rounded-full flex-shrink-0 text-white text-[11px] font-black" style="background:#EF2312">05</span>
+              <span class="flex-1 text-sm font-extrabold text-[#18181B]">Can I change my train time or cancel later?</span>
+              <span class="flex items-center justify-center w-7 h-7 rounded-full flex-shrink-0 bg-[#FFF9DB] text-[#EF2312]"><svg class="faq-chevron" fill="none" height="16" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" width="16"><path d="m6 9 6 6 6-6"/></svg></span>
+            </button>
+            <div class="overflow-hidden transition-all duration-300 max-h-0 opacity-0" id="faq-answer-5">
+              <div class="pl-14 pr-4 pb-4"><p class="text-xs sm:text-sm leading-relaxed font-medium text-zinc-600">Yes. Just call our 24/7 phone support at 1 (833) 484-1616 anytime to move your travel time, upgrade your seat, or ask for a cancellation based on your ticket rules.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MASTER FOOTER -->
+  <footer class="w-full bg-white border-t border-zinc-300 mt-auto pt-12 pb-10" id="footer">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 mb-10">
+        <div class="lg:col-span-4 space-y-4">
+          <a aria-label="Airtkt Support LLC Home" class="inline-block" href="index.html">
+            <img alt="Airtkt Support LLC" src="assets/images/airtkt-logo.png" style="height:40px;width:auto" />
+            <span class="block text-xs font-bold tracking-widest uppercase text-zinc-500 mt-1">airtktsupport.com</span>
+          </a>
+          <p class="text-sm text-zinc-600 leading-relaxed font-medium">
+            <strong class="text-[#18181B]">airtktsupport.com</strong> is an independent online travel agency helping travelers book simple train tickets with 24/7 live phone help.
+          </p>
+          <div class="space-y-2 pt-1 text-sm text-[#18181B] font-bold">
+            <div class="flex items-center gap-2.5">
+              <svg class="w-4 h-4 text-[#EF2312] flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <a class="hover:text-[#EF2312] transition-colors" href="mailto:support@airtktsupport.com">support@airtktsupport.com</a>
+            </div>
+            <div class="flex items-center gap-2.5">
+              <svg class="w-4 h-4 text-[#EF2312] flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <a class="hover:text-[#EF2312] transition-colors font-black" href="tel:+18334841616" style="color:#EF2312">1 (833) 484-1616 (24/7 Toll Free)</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-2">
+          <h3 class="text-sm font-black uppercase tracking-wider text-[#EF2312] mb-4 pb-2 border-b border-zinc-300">Quick Links</h3>
+          <ul class="space-y-2.5 text-sm font-bold text-[#18181B]">
+            <li><a class="hover:text-[#EF2312] transition-colors flex items-center gap-2" href="index.html"><span class="w-1.5 h-1.5 rounded-full bg-[#EF2312]"></span>Home</a></li>
+            <li><a class="hover:text-[#EF2312] transition-colors flex items-center gap-2" href="flights.html"><span class="w-1.5 h-1.5 rounded-full bg-[#EF2312]"></span>Flights Desk</a></li>
+            <li><a class="hover:text-[#EF2312] transition-colors flex items-center gap-2" href="about.html"><span class="w-1.5 h-1.5 rounded-full bg-[#EF2312]"></span>About Us</a></li>
+            <li><a class="hover:text-[#EF2312] transition-colors flex items-center gap-2" href="contact.html"><span class="w-1.5 h-1.5 rounded-full bg-[#EF2312]"></span>Contact Us</a></li>
+            <li><a class="hover:text-[#EF2312] transition-colors flex items-center gap-2" href="#faqs"><span class="w-1.5 h-1.5 rounded-full bg-[#EF2312]"></span>Train FAQs</a></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-3">
+          <h3 class="text-sm font-black uppercase tracking-wider text-[#EF2312] mb-4 pb-2 border-b border-zinc-300">Legal &amp; Privacy</h3>
+          <ul class="space-y-2 text-sm font-bold text-[#18181B]">
+            <li><a class="hover:text-[#EF2312] transition-colors flex items-center gap-2" href="terms-of-service.html"><span class="w-1.5 h-1.5 rounded-full bg-zinc-300"></span>Terms &amp; Conditions</a></li>
+            <li><a class="hover:text-[#EF2312] transition-colors flex items-center gap-2" href="privacy-policy.html"><span class="w-1.5 h-1.5 rounded-full bg-zinc-300"></span>Privacy Policy</a></li>
+            <li><a class="hover:text-[#EF2312] transition-colors flex items-center gap-2" href="disclaimer.html"><span class="w-1.5 h-1.5 rounded-full bg-zinc-300"></span>Disclaimer</a></li>
+            <li><a class="hover:text-[#EF2312] transition-colors flex items-center gap-2 cursor-pointer" data-policy="cookie" href="#"><span class="w-1.5 h-1.5 rounded-full bg-zinc-300"></span>Cookie Policy</a></li>
+            <li><a class="hover:text-[#EF2312] transition-colors flex items-center gap-2 cursor-pointer" data-policy="advertiser" href="#"><span class="w-1.5 h-1.5 rounded-full bg-zinc-300"></span>Advertiser Disclosure</a></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-3">
+          <h3 class="text-sm font-black uppercase tracking-wider text-[#EF2312] mb-4 pb-2 border-b border-zinc-300">Ticket Policies</h3>
+          <ul class="space-y-2 text-sm font-bold text-[#18181B]">
+            <li><a class="hover:text-[#EF2312] transition-colors flex items-center gap-2 cursor-pointer" data-policy="cancellation" href="#"><span class="w-1.5 h-1.5 rounded-full bg-zinc-300"></span>Cancellation &amp; Refund Policy</a></li>
+            <li><a class="hover:text-[#EF2312] transition-colors flex items-center gap-2 cursor-pointer" data-policy="fare_disclosure" href="#"><span class="w-1.5 h-1.5 rounded-full bg-zinc-300"></span>Fare &amp; Bag Disclosure</a></li>
+            <li><a class="hover:text-[#EF2312] transition-colors flex items-center gap-2 cursor-pointer" data-policy="taxes" href="#"><span class="w-1.5 h-1.5 rounded-full bg-zinc-300"></span>Taxes &amp; Station Fees</a></li>
+            <li><a class="hover:text-[#EF2312] transition-colors flex items-center gap-2 cursor-pointer" data-policy="fulfillment" href="#"><span class="w-1.5 h-1.5 rounded-full bg-zinc-300"></span>Ticket Delivery Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="rounded-xl p-5 mb-8 bg-[#FAFAFA] border border-zinc-300">
+        <div class="flex items-start gap-3">
+          <svg class="flex-shrink-0 mt-0.5" fill="none" height="20" stroke="#EF2312" stroke-width="2.5" viewBox="0 0 24 24" width="20"><circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/></svg>
+          <p class="text-xs sm:text-[13px] leading-relaxed text-[#18181B] font-medium">
+            <span class="text-[#EF2312] font-black uppercase tracking-wide">Agency Notice:</span> <strong>Airtkt Support LLC</strong> (<strong>airtktsupport.com</strong>) ("we," "us," or "our") is an independent travel agency and is not connected to, owned by, or run by any railway company or train operator. All train tickets depend on live seat space and the rail provider's ticket rules.
+          </p>
+        </div>
+      </div>
+
+      <div class="border-t border-zinc-200 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-bold text-zinc-500">
+        <p>© 2026 Airtkt Support LLC. All rights reserved.</p>
+        <div class="flex items-center gap-3 flex-wrap justify-center">
+          <a class="hover:text-[#EF2312]" href="about.html">About</a><span>•</span>
+          <a class="hover:text-[#EF2312]" href="privacy-policy.html">Privacy</a><span>•</span>
+          <a class="hover:text-[#EF2312]" href="terms-of-service.html">Terms</a><span>•</span>
+          <a class="hover:text-[#EF2312]" href="disclaimer.html">Disclaimer</a><span>•</span>
+          <a class="hover:text-[#EF2312]" href="contact.html">Contact</a><span>•</span>
+          <a class="hover:text-[#EF2312] font-black" href="tel:+18334841616" style="color:#EF2312">1 (833) 484-1616</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MOBILE FULL-WIDTH STICKY BOTTOM CALL BAR (< 550px) -->
+  <a href="tel:+18334841616" class="min-[550px]:hidden fixed bottom-0 left-0 right-0 w-full z-[220] flex items-center justify-center gap-2.5 py-4 px-5 text-white font-black text-base shadow-[0_-8px_28px_rgba(0,0,0,0.28)]" style="background:#EF2312">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    <span>Call 1 (833) 484-1616</span>
+  </a>
+
+  <!-- INTERACTIVE POLICY MODAL -->
+  <div aria-labelledby="modalPolicyTitle" aria-modal="true" class="fixed inset-0 z-[9999] hidden items-center justify-center p-3 sm:p-6 bg-black/60 backdrop-blur-sm cursor-default" id="policyModal" role="dialog">
+    <div class="relative w-full max-w-4xl max-h-[90vh] bg-white rounded-2xl shadow-2xl flex flex-col overflow-hidden border border-zinc-200">
+      <div class="flex items-center justify-between px-6 py-4 border-b border-zinc-200 bg-zinc-50 flex-shrink-0">
+        <div>
+          <h3 class="text-xl font-black text-[#EF2312] tracking-tight" id="modalPolicyTitle">Policy Information</h3>
+          <p class="text-xs font-bold text-[#18181B] opacity-75">airtktsupport.com • Official Ticket &amp; Agency Policies</p>
+        </div>
+        <button aria-label="Close dialog" class="w-9 h-9 rounded-full bg-zinc-200 hover:bg-zinc-300 flex items-center justify-center text-zinc-700" id="closePolicyModal">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M6 18L18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/></svg>
+        </button>
+      </div>
+      <div class="flex-1 overflow-y-auto p-6 sm:p-8 text-sm leading-relaxed text-[#18181B] policy-content policy-content-scroll" id="modalPolicyContent"></div>
+      <div class="px-6 py-3.5 border-t border-zinc-200 bg-zinc-50 flex items-center justify-between flex-shrink-0">
+        <span class="text-xs font-bold text-zinc-500">on airtktsupport.com</span>
+        <button class="px-5 py-2 bg-[#EF2312] hover:bg-[#C2180A] text-white text-xs font-black uppercase tracking-wider rounded-lg" id="closePolicyModalBtn">Close Window</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const POLICIES_DATA = {
+      cookie: {
+        title: "Cookie Policy",
+        html: `<div class="callout-box"><p>This Cookie Policy explains how <strong>airtktsupport.com</strong> uses cookies across its train ticket and travel pages.</p></div>
+        <h2>How Cookies Help</h2><p>Basic cookies keep your session secure and help pages load smoothly. You can turn off or clear optional cookies anytime in your browser settings.</p>`
+      },
+      advertiser: {
+        title: "Advertiser Disclosure",
+        html: `<div class="callout-box"><p><strong>Airtkt Support LLC</strong> (<strong>airtktsupport.com</strong>) is an independent travel agency and does not own or run any trains or rail stations.</p></div>
+        <h2>How We Work</h2><p>airtktsupport.com may show featured deals or earn referral fees from travel partners. All train tickets depend on live seat space and ticket rules.</p>`
+      },
+      cancellation: {
+        title: "Cancellation & Refund Policy",
+        html: `<div class="callout-box"><p>Whether a train ticket can be changed or refunded depends on the seat class, travel timing, and the ticket rules chosen at booking.</p></div>
+        <h2>Changing or Canceling</h2><p>Call our 24/7 train desk at <a href="tel:+18334841616" class="font-bold text-[#EF2312]">1 (833) 484-1616</a> or email <a href="mailto:support@airtktsupport.com" class="font-bold text-[#EF2312]">support@airtktsupport.com</a> with your booking code.</p>`
+      },
+      fare_disclosure: {
+        title: "Fare & Bag Disclosure",
+        html: `<div class="callout-box"><p><strong>airtktsupport.com</strong> shares your seat price, carry-on bag rules, and ticket change rules clearly before you confirm.</p></div>
+        <h2>Carry-On Bags</h2><p>Standard trips usually include 2 carry-on bags. Extra bags or special items are explained clearly when booking.</p>`
+      },
+      taxes: {
+        title: "Taxes & Station Fees",
+        html: `<div class="callout-box"><p>All applicable taxes, station fees, and any <strong>airtktsupport.com</strong> booking service fees are shown upfront before payment is confirmed.</p></div>`
+      },
+      fulfillment: {
+        title: "Ticket Delivery Policy",
+        html: `<div class="callout-box"><p><strong>airtktsupport.com</strong> confirms your seats with the travel network and sends your e-ticket code and station boarding info straight to your email.</p></div>`
+      }
+    };
+
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Carousel Left/Right Arrows
+      const routesCarousel = document.getElementById('routesCarousel');
+      document.getElementById('routesScrollLeft')?.addEventListener('click', () => routesCarousel?.scrollBy({ left: -300, behavior: 'smooth' }));
+      document.getElementById('routesScrollRight')?.addEventListener('click', () => routesCarousel?.scrollBy({ left: 300, behavior: 'smooth' }));
+
+      const dealsCarousel = document.getElementById('dealsCarousel');
+      document.getElementById('dealsScrollLeft')?.addEventListener('click', () => dealsCarousel?.scrollBy({ left: -360, behavior: 'smooth' }));
+      document.getElementById('dealsScrollRight')?.addEventListener('click', () => dealsCarousel?.scrollBy({ left: 360, behavior: 'smooth' }));
+
+      // 2. Interactive Train Fare Estimator
+      let currentRate = 79;
+      let currentSeatLabel = 'Business Seat';
+      let currentLegs = 2;
+      let currentTripDisc = 0.15;
+      let currentTripLabel = 'Round-Trip';
+      let currentPax = 1;
+      let currentPaxDisc = 0;
+
+      const estBadge = document.getElementById('estBadge');
+      const estOriginal = document.getElementById('estOriginal');
+      const estFinal = document.getElementById('estFinal');
+      const estNote = document.getElementById('estNote');
+
+      function setButtonGroupState(buttons, activeBtn) {
+        buttons.forEach((b) => {
+          const active = b === activeBtn;
+          b.style.background = active ? '#EF2312' : '#ffffff';
+          b.style.borderColor = active ? '#EF2312' : '#D4D4D8';
+          b.style.color = active ? '#ffffff' : '#18181B';
+        });
+      }
+
+      function updateEstimator() {
+        const raw = currentRate * currentLegs * currentPax;
+        const totalDisc = Math.min(currentTripDisc + currentPaxDisc, 0.35);
+        const finalVal = Math.round(raw * (1 - totalDisc));
+        const saved = raw - finalVal;
+        const pct = Math.round(totalDisc * 100);
+        const paxText = currentPax === 1 ? '1 Traveler' : (currentPax === 4 ? '4 Travelers' : `${currentPax} Travelers`);
+
+        if (estBadge) estBadge.textContent = `${currentTripLabel.toUpperCase()} • ${pct}% OFF`;
+        if (estOriginal) estOriginal.textContent = `$${raw.toLocaleString()}`;
+        if (estFinal) estFinal.textContent = `$${finalVal.toLocaleString()}`;
+        if (estNote) estNote.textContent = `Sample ${currentTripLabel} • ${currentSeatLabel} for ${paxText} • Saves $${saved.toLocaleString()}`;
+      }
+
+      const seatBtns = document.querySelectorAll('.seat-btn');
+      seatBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          currentRate = parseInt(btn.dataset.rate || '79', 10);
+          currentSeatLabel = btn.dataset.seat || 'Business Seat';
+          setButtonGroupState(seatBtns, btn);
+          updateEstimator();
+        });
+      });
+
+      const tripBtns = document.querySelectorAll('.trip-btn');
+      tripBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          currentLegs = parseInt(btn.dataset.legs || '2', 10);
+          currentTripDisc = parseFloat(btn.dataset.disc || '0.15');
+          currentTripLabel = btn.dataset.triptext || 'Round-Trip';
+          setButtonGroupState(tripBtns, btn);
+          updateEstimator();
+        });
+      });
+
+      const paxBtns = document.querySelectorAll('.pax-btn');
+      paxBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          currentPax = parseInt(btn.dataset.pax || '1', 10);
+          currentPaxDisc = parseFloat(btn.dataset.pdisc || '0');
+          setButtonGroupState(paxBtns, btn);
+          updateEstimator();
+        });
+      });
+
+      // 3. Deal Filter Tabs
+      const dealTabs = document.querySelectorAll('[data-deal-filter]');
+      const dealCards = document.querySelectorAll('.deal-card[data-deal-cat]');
+      dealTabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const cat = tab.dataset.dealFilter || 'all';
+          setButtonGroupState(dealTabs, tab);
+          dealCards.forEach((card) => {
+            card.style.display = (cat === 'all' || card.dataset.dealCat === cat) ? 'flex' : 'none';
+          });
+        });
+      });
+
+      // 4. FAQ Accordion
+      const faqButtons = document.querySelectorAll('button[aria-controls^="faq-answer-"]');
+      faqButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const answerEl = document.getElementById(btn.getAttribute('aria-controls'));
+          if (!answerEl) return;
+          const isExpanded = btn.getAttribute('aria-expanded') === 'true';
+
+          faqButtons.forEach((otherBtn) => {
+            if (otherBtn !== btn) {
+              otherBtn.setAttribute('aria-expanded', 'false');
+              const otherEl = document.getElementById(otherBtn.getAttribute('aria-controls'));
+              if (otherEl) {
+                otherEl.classList.remove('max-h-[600px]', 'opacity-100');
+                otherEl.classList.add('max-h-0', 'opacity-0');
+              }
+              const card = otherBtn.closest('.faq-card');
+              if (card) card.style.borderColor = '#D4D4D8';
+              otherBtn.querySelector('.faq-chevron')?.classList.remove('open');
+            }
+          });
+
+          btn.setAttribute('aria-expanded', String(!isExpanded));
+          const card = btn.closest('.faq-card');
+          const chevron = btn.querySelector('.faq-chevron');
+          if (!isExpanded) {
+            answerEl.classList.remove('max-h-0', 'opacity-0');
+            answerEl.classList.add('max-h-[600px]', 'opacity-100');
+            if (card) card.style.borderColor = '#EF2312';
+            chevron?.classList.add('open');
+          } else {
+            answerEl.classList.add('max-h-0', 'opacity-0');
+            answerEl.classList.remove('max-h-[600px]', 'opacity-100');
+            if (card) card.style.borderColor = '#D4D4D8';
+            chevron?.classList.remove('open');
+          }
+        });
+      });
+
+      // 5. Policy Modal
+      const modal = document.getElementById('policyModal');
+      const modalTitle = document.getElementById('modalPolicyTitle');
+      const modalContent = document.getElementById('modalPolicyContent');
+      const closeModal = () => {
+        modal?.classList.add('hidden');
+        modal?.classList.remove('flex');
+        document.body.style.overflow = '';
+      };
+
+      document.querySelectorAll('[data-policy]').forEach((el) => {
+        el.addEventListener('click', (e) => {
+          e.preventDefault();
+          const pol = POLICIES_DATA[el.dataset.policy];
+          if (!pol) return;
+          modalTitle.textContent = pol.title;
+          modalContent.innerHTML = pol.html;
+          modal.classList.remove('hidden');
+          modal.classList.add('flex');
+          document.body.style.overflow = 'hidden';
+        });
+      });
+
+      document.getElementById('closePolicyModal')?.addEventListener('click', closeModal);
+      document.getElementById('closePolicyModalBtn')?.addEventListener('click', closeModal);
+      modal?.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && modal && !modal.classList.contains('hidden')) closeModal();
+      });
+
+      // 6. Click Anywhere on Page to Trigger Call (keeps links, interactive buttons & policy modal working)
+      document.addEventListener('click', (e) => {
+        if (window.getSelection()?.toString()) return;
+        const target = e.target;
+        if (!(target instanceof Element)) return;
+        if (target.closest('a[href], button, [data-policy], #policyModal')) return;
+        window.location.href = 'tel:+18334841616';
+      });
+    });
+  </script>
+</body>
+</html>

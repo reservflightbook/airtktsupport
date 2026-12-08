@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#18181B"/>
+      <stop offset="55%" stop-color="#3F3F46"/>
+      <stop offset="100%" stop-color="#F4F4F5"/>
+    </linearGradient>
+    <linearGradient id="trainBody" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#F4F4F5"/>
+      <stop offset="55%" stop-color="#E4E4E7"/>
+      <stop offset="100%" stop-color="#A1A1AA"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#skyGrad)"/>
+  <path d="M0 490 Q 320 410, 680 460 T 1200 430 L 1200 800 L 0 800 Z" fill="#27272A"/>
+  <rect y="550" width="1200" height="250" fill="#18181B"/>
+  <path d="M0 570 L 1200 540" stroke="#71717A" stroke-width="6"/>
+  <path d="M0 610 L 1200 575" stroke="#52525B" stroke-width="4"/>
+  <!-- Unbranded Sleek Express Train -->
+  <g transform="translate(110, 390)">
+    <path d="M40 165 L 860 140 C 940 138, 1020 112, 1045 86 C 1020 55, 935 30, 845 30 L 40 50 Z" fill="url(#trainBody)"/>
+    <path d="M40 82 L 965 62 C 995 62, 1018 76, 1028 92 L 40 116 Z" fill="#18181B"/>
+    <rect x="85" y="88" width="95" height="22" rx="4" fill="#3F3F46"/>
+    <rect x="200" y="85" width="95" height="22" rx="4" fill="#3F3F46"/>
+    <rect x="315" y="82" width="95" height="22" rx="4" fill="#3F3F46"/>
+    <rect x="430" y="79" width="95" height="22" rx="4" fill="#3F3F46"/>
+    <rect x="545" y="76" width="95" height="22" rx="4" fill="#3F3F46"/>
+    <rect x="660" y="73" width="95" height="22" rx="4" fill="#3F3F46"/>
+    <rect x="775" y="70" width="95" height="22" rx="4" fill="#3F3F46"/>
+    <path d="M40 140 L 965 116" stroke="#EF2312" stroke-width="5"/>
+  </g>
+</svg>

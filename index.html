@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KTBMKM9D"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <title>airtktsupport.com — Flights, Cruises & Car Rentals</title>
+  <meta name="description" content="airtktsupport.com: All-in-one modern travel platform for global flights, luxury ocean cruises, and executive car rentals." />
+  <link rel="icon" type="image/png" href="assets/images/airtkt-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Scroll Progress Line -->
+  <div class="scroll-progress-track" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="Airtkt Support LLC Home">
+        <img src="assets/images/airtkt-logo.png" alt="Airtkt Support LLC" class="brand-logo-img" />
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#searchResultsSection" data-nav-service="flight">Flights</a>
+        <a href="#searchResultsSection" data-nav-service="cruise">Cruises</a>
+        <a href="#searchResultsSection" data-nav-service="car">Car Rentals</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+18334841616" class="btn btn-primary btn-sm call-cta-btn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>1 (833) 484-1616</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION WITH PARALLAX -->
+    <section class="hero" id="hero">
+      <div class="hero-media" id="heroMedia" aria-hidden="true">
+        <img src="assets/images/hero-flight.jpg" alt="" class="hero-bg-img" id="heroBgImg" />
+        <div class="hero-overlay"></div>
+        <div class="hero-grid-lines"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-copy" data-parallax="-0.14">
+          <div class="eyebrow-pill">
+            <span class="pulse-dot"></span>
+            ALL-IN-ONE GLOBAL MOBILITY
+          </div>
+          <h1>
+            Sky, Sea &amp; Road.<br />
+            <span class="text-gradient-blue">One Seamless Journey.</span>
+          </h1>
+          <p class="hero-subtitle">
+            Discover international flights, ocean-view cruise voyages, and executive car rentals—curated together in one modern travel showcase.
+          </p>
+
+          <div class="hero-telemetry-row">
+            <div class="telemetry-chip">
+              <span class="chip-value">420+</span>
+              <span class="chip-label">Air Routes</span>
+            </div>
+            <div class="telemetry-chip">
+              <span class="chip-value">185+</span>
+              <span class="chip-label">Cruise Ports</span>
+            </div>
+            <div class="telemetry-chip">
+              <span class="chip-value">95+</span>
+              <span class="chip-label">Countries</span>
+            </div>
+          </div>
+
+          <div class="hero-cta-row">
+            <a href="tel:+18334841616" class="btn btn-primary call-cta-btn">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <span>Call Direct: 1 (833) 484-1616</span>
+            </a>
+            <a href="#searchResultsSection" class="btn btn-outline-light">Explore All Trips</a>
+            <a href="#scrolly-showcase" class="btn btn-outline-light">See How It Moves</a>
+          </div>
+        </div>
+
+        <!-- Floating Live Preview Cards that drift on scroll -->
+        <div class="hero-floating-cards" aria-hidden="true">
+          <div class="float-card float-card-top" id="heroFloatCard1">
+            <img src="https://images.unsplash.com/photo-1712965006565-b464fc0357d0?auto=format&fit=crop&w=600&q=80" onerror="this.style.display='none'" alt="" class="float-card-thumb" />
+            <span class="float-badge">FLIGHT</span>
+            <strong>NYC → ATH</strong>
+            <span>Nonstop • 9h 40m • Business</span>
+          </div>
+          <div class="float-card float-card-bottom" id="heroFloatCard2">
+            <img src="https://images.unsplash.com/photo-1614095672281-10a2496fd69a?auto=format&fit=crop&w=600&q=80" onerror="this.style.display='none'" alt="" class="float-card-thumb" />
+            <span class="float-badge float-badge-dark">CRUISE + CAR</span>
+            <strong>Ocean Cruise + Sedan</strong>
+            <span>Synchronized sea &amp; road arrival</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-scroll-cue" aria-hidden="true">
+        <span>Scroll to explore in motion</span>
+        <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+      </div>
+    </section>
+
+    <!-- FEATURED SERVICES SHOWCASE (Filterable by Flights, Cruises, Car Rentals) -->
+    <section class="results-section" id="searchResultsSection">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="section-kicker">CURATED COLLECTION</span>
+            <h2 id="resultsHeading">Featured Flights, Cruises &amp; Car Rentals</h2>
+          </div>
+          <div class="results-controls">
+            <div class="filter-pills" id="resultsFilterPills">
+              <button type="button" class="filter-pill active" data-filter="all">All Services</button>
+              <button type="button" class="filter-pill" data-filter="flight">Flights</button>
+              <button type="button" class="filter-pill" data-filter="cruise">Cruises</button>
+              <button type="button" class="filter-pill" data-filter="car">Car Rentals</button>
+            </div>
+            <select id="sortResults" class="sort-select" aria-label="Sort featured services">
+              <option value="featured">Sort: Recommended</option>
+              <option value="price-asc">Rate: Low to High</option>
+              <option value="price-desc">Rate: High to Low</option>
+              <option value="rating">Top Rated</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="results-grid" id="resultsGrid"></div>
+      </div>
+    </section>
+
+    <!-- SCROLL-LINKED KINETIC GALLERY (Horizontal image tracks driven by vertical scroll) -->
+    <section class="kinetic-section" id="kineticGallery" aria-label="Scroll-driven travel showcase">
+      <div class="container kinetic-header">
+        <span class="section-kicker">IN CONTINUOUS MOTION</span>
+        <h2>Every Leg of the Journey, Synchronized.</h2>
+        <p>As you scroll, explore how airtktsupport.com bridges aviation, ocean passages, and ground transport without friction.</p>
+      </div>
+
+      <div class="kinetic-tracks-wrapper">
+        <!-- Row 1 moves LEFT as you scroll down -->
+        <div class="kinetic-track" id="kineticTrackTop">
+          <article class="kinetic-card">
+            <img src="assets/images/hero-flight.jpg" alt="International Flight" loading="lazy" />
+            <div class="kinetic-card-meta">
+              <span class="tag-blue">AIR</span>
+              <h3>Nonstop International Flights</h3>
+              <p>Priority boarding &amp; lie-flat cabins</p>
+            </div>
+          </article>
+          <article class="kinetic-card">
+            <img src="https://images.unsplash.com/photo-1614095672281-10a2496fd69a?auto=format&fit=crop&w=900&q=80" onerror="this.onerror=null;this.src='assets/images/service-cruise.svg'" alt="Ocean Cruise Ship" loading="lazy" />
+            <div class="kinetic-card-meta">
+              <span class="tag-blue">SEA</span>
+              <h3>Ocean &amp; Coastal Cruises</h3>
+              <p>Private balcony &amp; shore excursions</p>
+            </div>
+          </article>
+          <article class="kinetic-card">
+            <img src="https://images.unsplash.com/photo-1759002369921-ba54006bff01?auto=format&fit=crop&w=900&q=80" onerror="this.onerror=null;this.src='assets/images/service-car.svg'" alt="Executive Black Sedan" loading="lazy" />
+            <div class="kinetic-card-meta">
+              <span class="tag-blue">ROAD</span>
+              <h3>Tarmac-Ready Fleet</h3>
+              <p>Zero-wait pickup at 350+ terminals</p>
+            </div>
+          </article>
+          <article class="kinetic-card">
+            <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=900&q=80" onerror="this.onerror=null;this.src='assets/images/dest-coast.svg'" alt="Mediterranean Coastline" loading="lazy" />
+            <div class="kinetic-card-meta">
+              <span class="tag-blue">ROUTE</span>
+              <h3>Santorini &amp; Amalfi</h3>
+              <p>Flight + Cruise + Coastal SUV</p>
+            </div>
+          </article>
+          <article class="kinetic-card">
+            <img src="https://images.unsplash.com/photo-1757445060456-c2194994d381?auto=format&fit=crop&w=900&q=80" onerror="this.onerror=null;this.src='assets/images/dest-city.svg'" alt="Blue Hour City Skyline" loading="lazy" />
+            <div class="kinetic-card-meta">
+              <span class="tag-blue">HUB</span>
+              <h3>Global Metropolis Access</h3>
+              <p>London, Tokyo, Dubai, New York</p>
+            </div>
+          </article>
+          <article class="kinetic-card">
+            <img src="https://images.unsplash.com/photo-1712965006565-b464fc0357d0?auto=format&fit=crop&w=900&q=80" onerror="this.onerror=null;this.src='assets/images/hero-flight.svg'" alt="High Altitude Cloud View" loading="lazy" />
+            <div class="kinetic-card-meta">
+              <span class="tag-blue">CABIN</span>
+              <h3>Window-Seat Departures</h3>
+              <p>Multi-city routing with zero friction</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Row 2 moves RIGHT as you scroll down -->
+        <div class="kinetic-track kinetic-track-reverse" id="kineticTrackBottom">
+          <article class="kinetic-card">
+            <img src="assets/images/dest-fjord.jpg" alt="Nordic Blue Fjord" loading="lazy" />
+            <div class="kinetic-card-meta">
+              <span class="tag-dark">EXPEDITION</span>
+              <h3>Norwegian Fjords</h3>
+              <p>7-night glacier corridor sailing</p>
+            </div>
+          </article>
+          <article class="kinetic-card">
+            <img src="https://images.unsplash.com/photo-1763789381177-cd8a04aaa2ef?auto=format&fit=crop&w=900&q=80" onerror="this.onerror=null;this.src='assets/images/service-car.svg'" alt="Luxury Black Sedan" loading="lazy" />
+            <div class="kinetic-card-meta">
+              <span class="tag-dark">DRIVE</span>
+              <h3>Electric &amp; Grand Tourers</h3>
+              <p>Unlimited mileage &amp; full coverage</p>
+            </div>
+          </article>
+          <article class="kinetic-card">
+            <img src="https://images.unsplash.com/photo-1594688690665-cfa8c589a091?auto=format&fit=crop&w=900&q=80" onerror="this.onerror=null;this.src='assets/images/dest-city.svg'" alt="Modern City Harbor" loading="lazy" />
+            <div class="kinetic-card-meta">
+              <span class="tag-dark">BUSINESS</span>
+              <h3>Multi-City Jet Passes</h3>
+              <p>Flexible date changes included</p>
+            </div>
+          </article>
+          <article class="kinetic-card">
+            <img src="https://images.unsplash.com/photo-1526402935402-6659f6844efc?auto=format&fit=crop&w=900&q=80" onerror="this.onerror=null;this.src='assets/images/service-cruise.svg'" alt="Aerial Cruise Ships" loading="lazy" />
+            <div class="kinetic-card-meta">
+              <span class="tag-dark">VOYAGE</span>
+              <h3>All-Inclusive Suites</h3>
+              <p>Dining, Wi-Fi &amp; port transfers</p>
+            </div>
+          </article>
+          <article class="kinetic-card">
+            <img src="https://images.unsplash.com/photo-1759051980916-7ef4987c18ce?auto=format&fit=crop&w=900&q=80" onerror="this.onerror=null;this.src='assets/images/service-car.svg'" alt="Silver Touring SUV" loading="lazy" />
+            <div class="kinetic-card-meta">
+              <span class="tag-dark">SUV FLEET</span>
+              <h3>Scenic Highway SUVs</h3>
+              <p>Airport &amp; cruise terminal delivery</p>
+            </div>
+          </article>
+          <article class="kinetic-card">
+            <img src="https://images.unsplash.com/photo-1575940499359-13c5ff60a5f3?auto=format&fit=crop&w=900&q=80" onerror="this.onerror=null;this.src='assets/images/dest-coast.svg'" alt="Coastal White Architecture" loading="lazy" />
+            <div class="kinetic-card-meta">
+              <span class="tag-dark">BUNDLE</span>
+              <h3>Door-to-Deck Concierge</h3>
+              <p>Save up to 22% on combined bookings</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- STICKY SCROLLYTELLING SHOWCASE (Chapters drive image morph & HUD telemetry) -->
+    <section class="scrolly-section" id="scrolly-showcase">
+      <div class="container scrolly-layout">
+        <div class="scrolly-steps">
+          <div class="scrolly-intro">
+            <span class="section-kicker-light">THREE PILLARS OF TRAVEL</span>
+            <h2>Scroll Through Every Mode of Discovery.</h2>
+          </div>
+
+          <article class="scrolly-step is-active" data-step="0" data-service-jump="flight">
+            <span class="step-index">01 / GLOBAL FLIGHTS</span>
+            <h3>Fly Smarter Across 420+ Carriers</h3>
+            <p>
+              Real-time fare matrix across economy, premium economy, business, and private charter connections. Automatic layover protection syncs directly with your cruise embarkation or car pickup time.
+            </p>
+            <ul class="step-specs">
+              <li>Instant seat &amp; baggage preview</li>
+              <li>24-hour flexible cancellation window</li>
+              <li>Live flight delay auto-rescheduling for car rentals</li>
+            </ul>
+            <div class="step-cta-row">
+              <button type="button" class="btn btn-outline-light step-cta" data-jump="flight">Explore Flights</button>
+              <a href="tel:+18334841616" class="btn btn-primary btn-sm">Call 1 (833) 484-1616</a>
+            </div>
+          </article>
+
+          <article class="scrolly-step" data-step="1" data-service-jump="cruise">
+            <span class="step-index">02 / OCEAN &amp; RIVER CRUISES</span>
+            <h3>Sail Horizon to Horizon in Style</h3>
+            <p>
+              From Mediterranean island hops to Nordic fjord expeditions, filter voyages by ship class, balcony availability, dining credits, and curated shore excursions in one clear interface.
+            </p>
+            <ul class="step-specs">
+              <li>Interactive cabin tier &amp; deck comparison</li>
+              <li>Port-of-call timing aligned with return flights</li>
+              <li>Zero hidden port taxes or surprise surcharges</li>
+            </ul>
+            <div class="step-cta-row">
+              <button type="button" class="btn btn-outline-light step-cta" data-jump="cruise">Explore Cruises</button>
+              <a href="tel:+18334841616" class="btn btn-primary btn-sm">Call 1 (833) 484-1616</a>
+            </div>
+          </article>
+
+          <article class="scrolly-step" data-step="2" data-service-jump="car">
+            <span class="step-index">03 / EXECUTIVE CAR RENTALS</span>
+            <h3>Keys Waiting the Moment You Land</h3>
+            <p>
+              Skip rental counters completely. Choose verified electric sedans, coastal convertibles, or 7-passenger luxury SUVs waiting curbside at airport arrivals and cruise terminals worldwide.
+            </p>
+            <ul class="step-specs">
+              <li>Contactless digital key unlock</li>
+              <li>Transparent zero-deductible insurance options</li>
+              <li>One-way cross-city &amp; port drop-off support</li>
+            </ul>
+            <div class="step-cta-row">
+              <button type="button" class="btn btn-outline-light step-cta" data-jump="car">Explore Car Rentals</button>
+              <a href="tel:+18334841616" class="btn btn-primary btn-sm">Call 1 (833) 484-1616</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="scrolly-visual-col">
+          <div class="scrolly-sticky-frame" id="scrollyStickyFrame">
+            <div class="scrolly-image-stage">
+              <img src="assets/images/hero-flight.jpg" alt="Global Flights" class="scrolly-img is-visible" data-stage-img="0" />
+              <img src="https://images.unsplash.com/photo-1614095672281-10a2496fd69a?auto=format&fit=crop&w=1200&q=85" onerror="this.onerror=null;this.src='assets/images/service-cruise.svg'" alt="Ocean Cruises" class="scrolly-img" data-stage-img="1" />
+              <img src="https://images.unsplash.com/photo-1759002369921-ba54006bff01?auto=format&fit=crop&w=1200&q=85" onerror="this.onerror=null;this.src='assets/images/service-car.svg'" alt="Executive Car Rentals" class="scrolly-img" data-stage-img="2" />
+              <div class="scrolly-img-vignette"></div>
+            </div>
+
+            <!-- Dynamic HUD overlays that update with scroll step -->
+            <div class="scrolly-hud-top">
+              <span class="hud-pill" id="scrollyHudTag">CHAPTER 01 • AVIATION</span>
+              <span class="hud-metric" id="scrollyHudMetric">38,000 FT • 420+ CARRIERS</span>
+            </div>
+
+            <div class="scrolly-hud-bottom">
+              <div class="hud-caption">
+                <strong id="scrollyHudTitle">Direct Routes &amp; Priority Cabins</strong>
+                <p id="scrollyHudSub">Synchronized arrival windows with your cruise &amp; ground fleet.</p>
+              </div>
+              <div class="hud-dots" aria-hidden="true">
+                <span class="hud-dot active" data-dot="0"></span>
+                <span class="hud-dot" data-dot="1"></span>
+                <span class="hud-dot" data-dot="2"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PARALLAX DESTINATION CARDS SECTION -->
+    <section class="destinations-section" id="destinations">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="section-kicker">CURATED HORIZONS</span>
+            <h2>Destinations Built for Multi-Modal Trips</h2>
+          </div>
+          <p class="section-lead">Images shift subtly inside their frames as you scroll. Click any destination to explore matching routes.</p>
+        </div>
+
+        <div class="dest-bento-grid">
+          <article class="dest-card dest-card-tall reveal-on-scroll" data-dest="Mediterranean &amp; Santorini">
+            <div class="dest-img-wrap">
+              <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=1200&q=85" onerror="this.onerror=null;this.src='assets/images/dest-coast.svg'" alt="Mediterranean Coastline" class="parallax-inner-img" loading="lazy" />
+            </div>
+            <div class="dest-card-overlay">
+              <span class="dest-tag">FLIGHT + CRUISE + SUV</span>
+              <h3>Aegean Coastline</h3>
+              <p>Athens Flight • 7-Night Island Cruise • Coastal Transfer</p>
+              <span class="dest-price">From $1,480 / guest</span>
+            </div>
+          </article>
+
+          <article class="dest-card reveal-on-scroll" data-dest="Bergen &amp; Norwegian Fjords">
+            <div class="dest-img-wrap">
+              <img src="assets/images/dest-fjord.jpg" alt="Norwegian Fjords" class="parallax-inner-img" loading="lazy" />
+            </div>
+            <div class="dest-card-overlay">
+              <span class="dest-tag">CRUISE + EV RENTAL</span>
+              <h3>Norwegian Fjords</h3>
+              <p>Oslo Arrival • Glacier Sailing • Electric Grand Tourer</p>
+              <span class="dest-price">From $1,690 / guest</span>
+            </div>
+          </article>
+
+          <article class="dest-card reveal-on-scroll" data-dest="Tokyo &amp; Yokohama">
+            <div class="dest-img-wrap">
+              <img src="https://images.unsplash.com/photo-1757445060456-c2194994d381?auto=format&fit=crop&w=1200&q=85" onerror="this.onerror=null;this.src='assets/images/dest-city.svg'" alt="Metropolitan Harbor Skyline" class="parallax-inner-img" loading="lazy" />
+            </div>
+            <div class="dest-card-overlay">
+              <span class="dest-tag">FLIGHT + EXECUTIVE SEDAN</span>
+              <h3>Pacific Metropolis</h3>
+              <p>Direct Business Jetway • Self-Drive or Chauffeur</p>
+              <span class="dest-price">From $1,240 / guest</span>
+            </div>
+          </article>
+
+          <article class="dest-card dest-card-wide reveal-on-scroll" data-dest="Miami &amp; Western Caribbean">
+            <div class="dest-img-wrap">
+              <img src="https://images.unsplash.com/photo-1526402935402-6659f6844efc?auto=format&fit=crop&w=1400&q=85" onerror="this.onerror=null;this.src='assets/images/service-cruise.svg'" alt="Ocean Cruise Voyage" class="parallax-inner-img" loading="lazy" />
+            </div>
+            <div class="dest-card-overlay">
+              <span class="dest-tag">COMPLETE TRIO</span>
+              <h3>Caribbean Island Circuit</h3>
+              <p>Round-Trip Airfare + Ocean Balcony Suite + Port Convertible Pickup</p>
+              <span class="dest-price">From $1,120 / guest</span>
+            </div>
+          </article>
+
+          <article class="dest-card dest-card-wide reveal-on-scroll" data-dest="Coastal Highway &amp; Hills">
+            <div class="dest-img-wrap">
+              <img src="https://images.unsplash.com/photo-1759051980916-7ef4987c18ce?auto=format&fit=crop&w=1200&q=85" onerror="this.onerror=null;this.src='assets/images/service-car.svg'" alt="Coastal Touring SUV" class="parallax-inner-img" loading="lazy" />
+            </div>
+            <div class="dest-card-overlay">
+              <span class="dest-tag">FLIGHT + SUV ROAD TRIP</span>
+              <h3>Coastal Grand Tour</h3>
+              <p>Arrival Terminal Pickup • Unlimited Scenic Mileage</p>
+              <span class="dest-price">From $790 / guest</span>
+            </div>
+          </article>
+
+          <article class="dest-card reveal-on-scroll" data-dest="Skyline &amp; Harbor Transfer">
+            <div class="dest-img-wrap">
+              <img src="https://images.unsplash.com/photo-1742238861697-b54509120e13?auto=format&fit=crop&w=1200&q=85" onerror="this.onerror=null;this.src='assets/images/hero-flight.jpg'" alt="Above the Clouds Flight" class="parallax-inner-img" loading="lazy" />
+            </div>
+            <div class="dest-card-overlay">
+              <span class="dest-tag">NONSTOP AIRPASS</span>
+              <h3>Transcontinental Express</h3>
+              <p>Flexible Multi-Leg Departures • Priority Lounge Access</p>
+              <span class="dest-price">From $640 / guest</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ANIMATED METRICS & ALL-IN-ONE PILLARS -->
+    <section class="bundle-section" id="travel-pillars">
+      <div class="container">
+        <div class="metrics-strip">
+          <div class="metric-box reveal-on-scroll">
+            <div class="metric-number" data-count-to="98" data-suffix="%">0%</div>
+            <div class="metric-label">On-Time Transfer Sync</div>
+          </div>
+          <div class="metric-box reveal-on-scroll">
+            <div class="metric-number" data-count-to="420" data-suffix="+">0+</div>
+            <div class="metric-label">Global Air Routes</div>
+          </div>
+          <div class="metric-box reveal-on-scroll">
+            <div class="metric-number" data-count-to="185" data-suffix="+">0+</div>
+            <div class="metric-label">Ocean Cruise Ports</div>
+          </div>
+          <div class="metric-box reveal-on-scroll">
+            <div class="metric-number" data-count-to="95" data-suffix="+">0+</div>
+            <div class="metric-label">Rental Countries</div>
+          </div>
+        </div>
+
+        <div class="pillars-showcase reveal-on-scroll">
+          <article class="pillar-card pillar-card-light">
+            <span class="section-kicker">01 • SKY</span>
+            <h3>Global Flights</h3>
+            <p>Long-haul and regional connections spanning economy, premium cabin, and lie-flat suites across 420+ routes.</p>
+            <a href="#searchResultsSection" class="pillar-link" data-nav-service="flight">View Flights →</a>
+          </article>
+
+          <article class="pillar-card pillar-card-dark">
+            <span class="section-kicker-light">02 • SEA</span>
+            <h3>Ocean Cruises</h3>
+            <p>Island voyages, coastal liners, and polar expeditions with veranda staterooms and shore excursion planning.</p>
+            <a href="#searchResultsSection" class="pillar-link pillar-link-light" data-nav-service="cruise">View Cruises →</a>
+          </article>
+
+          <article class="pillar-card pillar-card-blue">
+            <span class="pillar-kicker-white">03 • ROAD</span>
+            <h3>Car Rentals</h3>
+            <p>Executive electric sedans, grand tourers, and all-wheel-drive SUVs waiting curbside at airports and cruise ports.</p>
+            <a href="#searchResultsSection" class="pillar-link pillar-link-light" data-nav-service="car">View Car Rentals →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS / TRUST BAND -->
+    <section class="trust-section">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-kicker">TRUSTED WORLDWIDE</span>
+          <h2>Designed for Effortless Transitions</h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <blockquote class="testimonial-card reveal-on-scroll">
+            <p>“Having our international flight, fjord cruise, and electric SUV pickup organized side by side made the entire trip effortless.”</p>
+            <footer>
+              <strong>Elena Vance</strong>
+              <span>Architectural Director • Zurich</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card reveal-on-scroll">
+            <p>“Seeing air, sea, and road schedules aligned in one unified travel showcase eliminated every transfer headache.”</p>
+            <footer>
+              <strong>Marcus Chen</strong>
+              <span>Product Strategist • San Francisco</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card reveal-on-scroll">
+            <p>“Finally a travel platform that feels crisp, transparent, and modern—no clutter, just real routes, ships, and cars side by side.”</p>
+            <footer>
+              <strong>Claire Moreau</strong>
+              <span>Marine Consultant • Marseille</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ARCHITECTURAL BLACK & BLUE FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-brand-col">
+        <a href="#hero" class="brand brand-footer" aria-label="Airtkt Support LLC Home">
+          <img src="assets/images/airtkt-logo.png" alt="Airtkt Support LLC" class="brand-logo-img" />
+        </a>
+        <p class="footer-tagline">Unified aviation, ocean cruises, and executive car rentals engineered for modern travelers.</p>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Services</h4>
+        <a href="flights.html">Flights Landing Desk</a>
+        <a href="trains.html">Trains Landing Desk</a>
+        <a href="#searchResultsSection" data-nav-service="flight">Global Flights</a>
+        <a href="#searchResultsSection" data-nav-service="cruise">Ocean Cruises</a>
+        <a href="#searchResultsSection" data-nav-service="car">Car Rentals</a>
+        <a href="#travel-pillars">All-in-One Pillars</a>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Site &amp; Legal</h4>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="terms-of-service.html">Terms of Service</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="disclaimer.html">Disclaimer</a>
+      </div>
+
+      <div class="footer-newsletter-col">
+        <h4>Direct Travel Desk</h4>
+        <p>Speak directly with a live specialist for flights, ocean cruises, and executive car rentals.</p>
+        <a href="tel:+18334841616" class="btn btn-primary call-cta-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>Call 1 (833) 484-1616</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© 2026 Airtkt Support LLC. All rights reserved.</span>
+      <span>24/7 Direct Line: <a href="tel:+18334841616">1 (833) 484-1616</a></span>
+    </div>
+  </footer>
+
+  <!-- FLOATING DIRECT CALL PILL -->
+  <a href="tel:+18334841616" class="floating-call-pill" aria-label="Call airtktsupport.com at 1 (833) 484-1616">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    <span>Call 1 (833) 484-1616</span>
+  </a>
+
+  <script src="app.js"></script>
+</body>
+</html>

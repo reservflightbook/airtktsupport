@@ -1,0 +1,2038 @@
+<!DOCTYPE html>
+<html class="h-full antialiased" lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KTBMKM9D"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <title>airtktsupport.com | Affordable Flight Tickets, Airline Deals &amp; Reservations</title>
+  <meta name="description"
+    content="Book affordable flight tickets and domestic &amp; international air travel with airtktsupport.com. 24/7 phone support at 1 (833) 484-1616." />
+  <meta name="author" content="Airtkt Support LLC" />
+  <meta name="theme-color" content="#003882" />
+  <link rel="icon" type="image/png" href="assets/images/airtkt-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    .rounded-4xl {
+      border-radius: 2rem;
+    }
+
+    .pt-18 {
+      padding-top: 4.5rem;
+    }
+
+    .hide-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+
+    .hide-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    .line-clamp-2 {
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    @keyframes ctaImagePulse {
+
+      0%,
+      100% {
+        transform: scale(1) rotate(0deg);
+      }
+
+      25% {
+        transform: scale(1.06) rotate(-8deg);
+      }
+
+      50% {
+        transform: scale(1) rotate(0deg);
+      }
+
+      75% {
+        transform: scale(1.06) rotate(8deg);
+      }
+    }
+
+    .cta-image-pulse {
+      animation: ctaImagePulse 2s ease-in-out infinite;
+      transform-origin: center;
+    }
+
+    @keyframes ctaDotPulse {
+
+      0%,
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+
+      50% {
+        opacity: 0.5;
+        transform: scale(1.3);
+      }
+    }
+
+    .cta-dot-pulse {
+      animation: ctaDotPulse 1.4s ease-in-out infinite;
+    }
+
+    @keyframes planeDrift {
+
+      0%,
+      100% {
+        transform: translateX(0);
+      }
+
+      50% {
+        transform: translateX(4px);
+      }
+    }
+
+    .plane-drift {
+      animation: planeDrift 3s ease-in-out infinite;
+    }
+
+    @keyframes heroFadeUp {
+      0% {
+        opacity: 0;
+        transform: translateY(24px);
+      }
+
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .hero-fade-2 {
+      animation: heroFadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.20s both;
+    }
+
+    .hero-fade-3 {
+      animation: heroFadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.35s both;
+    }
+
+    @keyframes serviceIn {
+      0% {
+        opacity: 0;
+        transform: translateY(16px);
+      }
+
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .service-item {
+      animation: serviceIn 0.6s cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+
+    .service-item:nth-child(1) {
+      animation-delay: 0.25s;
+    }
+
+    .service-item:nth-child(2) {
+      animation-delay: 0.35s;
+    }
+
+    .service-item:nth-child(3) {
+      animation-delay: 0.45s;
+    }
+
+    .service-item:nth-child(4) {
+      animation-delay: 0.55s;
+    }
+
+    @keyframes ctaRingRing {
+
+      0%,
+      100% {
+        transform: rotate(0deg);
+      }
+
+      10% {
+        transform: rotate(-22deg);
+      }
+
+      20% {
+        transform: rotate(18deg);
+      }
+
+      30% {
+        transform: rotate(-14deg);
+      }
+
+      40% {
+        transform: rotate(12deg);
+      }
+
+      50% {
+        transform: rotate(-9deg);
+      }
+
+      60% {
+        transform: rotate(7deg);
+      }
+
+      70% {
+        transform: rotate(-5deg);
+      }
+
+      80% {
+        transform: rotate(3deg);
+      }
+
+      90% {
+        transform: rotate(-2deg);
+      }
+    }
+
+    .cta-ring,
+    .hero-phone,
+    .header-phone-wiggle {
+      animation: ctaRingRing 1.4s ease-in-out infinite;
+      transform-origin: center;
+    }
+
+    @keyframes heroRingRipple {
+      0% {
+        transform: scale(1);
+        opacity: 0.95;
+      }
+
+      70% {
+        opacity: 0.15;
+      }
+
+      100% {
+        transform: scale(1.6);
+        opacity: 0;
+      }
+    }
+
+    .hero-ring {
+      animation: heroRingRipple 1.8s cubic-bezier(0.25, 0.46, 0.45, 0.94) infinite;
+      border: 2.5px solid #ffffff;
+      border-radius: 9999px;
+    }
+
+    .hero-ring-2 {
+      animation-delay: 0.6s;
+    }
+
+    @keyframes shimmer {
+      0% {
+        transform: translateX(-100%);
+      }
+
+      100% {
+        transform: translateX(200%);
+      }
+    }
+
+    .shimmer {
+      animation: shimmer 2.5s ease-in-out infinite;
+    }
+
+    @keyframes ribbonShine {
+      0% {
+        transform: translateX(-120%);
+      }
+
+      60% {
+        transform: translateX(120%);
+      }
+
+      100% {
+        transform: translateX(120%);
+      }
+    }
+
+    .ribbon {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .ribbon-shine {
+      animation: ribbonShine 3.2s ease-in-out infinite;
+    }
+
+    .ribbon:nth-child(2) .ribbon-shine {
+      animation-delay: 0.4s;
+    }
+
+    .ribbon:nth-child(3) .ribbon-shine {
+      animation-delay: 0.8s;
+    }
+
+    .ribbon:nth-child(4) .ribbon-shine {
+      animation-delay: 1.2s;
+    }
+
+    @keyframes arrowSlide {
+
+      0%,
+      100% {
+        transform: translateX(0);
+        opacity: 0.8;
+      }
+
+      50% {
+        transform: translateX(3px);
+        opacity: 1;
+      }
+    }
+
+    .arrow-slide {
+      animation: arrowSlide 1.6s ease-in-out infinite;
+    }
+
+    .faq-chevron {
+      transition: transform 0.3s ease;
+    }
+
+    .faq-chevron.open {
+      transform: rotate(180deg);
+    }
+
+    .policy-content h2 {
+      font-size: 1.25rem;
+      font-weight: 900;
+      color: #003882;
+      margin: 1.5rem 0 0.65rem;
+    }
+
+    .policy-content h3 {
+      font-size: 1rem;
+      font-weight: 800;
+      color: #002244;
+      margin: 1.1rem 0 0.4rem;
+    }
+
+    .policy-content p {
+      margin-bottom: 0.75rem;
+    }
+
+    .policy-content ul,
+    .policy-content ol {
+      padding-left: 1.25rem;
+      margin-bottom: 0.9rem;
+      list-style: disc;
+    }
+
+    .policy-content ol {
+      list-style: decimal;
+    }
+
+    .policy-content li {
+      margin-bottom: 0.3rem;
+    }
+
+    .policy-content table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1rem 0;
+      font-size: 0.82rem;
+    }
+
+    .policy-content th,
+    .policy-content td {
+      border: 1px solid #CBD5E1;
+      padding: 0.55rem 0.7rem;
+      text-align: left;
+    }
+
+    .policy-content th {
+      background: #F1F5F9;
+      font-weight: 800;
+      color: #002244;
+    }
+
+    .callout-box {
+      background: #F8FAFC;
+      border: 1px solid #CBD5E1;
+      border-left: 4px solid #003882;
+      border-radius: 0.75rem;
+      padding: 1rem 1.2rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .toc-container {
+      background: #F8FAFC;
+      border: 1px solid #CBD5E1;
+      border-radius: 0.75rem;
+      padding: 1rem 1.25rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .toc-container h3 {
+      margin-top: 0;
+    }
+
+    .toc-container a {
+      color: #003882;
+      font-weight: 700;
+    }
+
+    .policy-content-scroll::-webkit-scrollbar {
+      width: 8px;
+    }
+
+    .policy-content-scroll::-webkit-scrollbar-track {
+      background: #F1F5F9;
+    }
+
+    .policy-content-scroll::-webkit-scrollbar-thumb {
+      background: #CBD5E1;
+      border-radius: 4px;
+    }
+
+    .policy-content-scroll::-webkit-scrollbar-thumb:hover {
+      background: #94A3B8;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      .hero-fade-2,
+      .hero-fade-3,
+      .service-item,
+      .cta-ring,
+      .hero-phone,
+      .header-phone-wiggle,
+      .hero-ring,
+      .shimmer,
+      .ribbon-shine,
+      .arrow-slide,
+      .cta-image-pulse,
+      .cta-dot-pulse,
+      .plane-drift {
+        animation: none !important;
+      }
+    }
+  </style>
+</head>
+
+<body class="min-h-full bg-white text-black flex flex-col pb-20 min-[550px]:pb-0">
+
+  <!-- DESKTOP HEADER (>= 550px) -->
+  <div class="hidden min-[550px]:block">
+    <header class="fixed top-0 left-0 w-full z-50">
+      <div class="w-full flex items-center justify-center gap-3 overflow-hidden h-11" style="background:#002244">
+        <svg class="plane-drift w-6 h-6 text-[#60A5FA] flex-shrink-0" viewBox="0 0 24 24" fill="currentColor"
+          aria-hidden="true">
+          <path
+            d="M21 16v-2l-8-5V3.5A1.5 1.5 0 0 0 11.5 2 1.5 1.5 0 0 0 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z" />
+        </svg>
+        <span class="text-white tracking-tight text-[14px] md:text-[16px] font-black">airtktsupport.com — Exclusive
+          Flight Deals &amp; Airfare Savings (Up to 30% OFF)</span>
+      </div>
+
+      <div class="w-full bg-white shadow-sm border-b border-black/5">
+        <div class="relative flex items-center justify-between px-4 sm:px-6 md:px-8 lg:px-12 py-2">
+          <a aria-label="Airtkt Support LLC Home" class="flex items-center group cursor-pointer flex-shrink-0 z-10"
+            href="index.html">
+            <img alt="Airtkt Support LLC"
+              class="object-contain transition-transform duration-300 group-hover:scale-105 w-auto"
+              src="assets/images/airtkt-logo.png" style="height:48px;width:auto" />
+          </a>
+
+          <nav
+            class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 hidden md:flex items-center gap-6 lg:gap-9 xl:gap-11">
+            <a class="relative flex items-center text-[12px] lg:text-[13px] xl:text-[14px] tracking-wider py-1 text-[#003882] font-black"
+              href="#routes">
+              FLIGHTS
+              <span class="absolute -bottom-0.5 left-0 right-0 h-0.5" style="background:#003882"></span>
+            </a>
+            <a class="relative flex items-center text-[12px] lg:text-[13px] xl:text-[14px] tracking-wider py-1 text-[#0a1f3d] hover:text-[#003882] font-black transition-colors"
+              href="#deals">DEALS</a>
+            <a class="relative flex items-center text-[12px] lg:text-[13px] xl:text-[14px] tracking-wider py-1 text-[#0a1f3d] hover:text-[#003882] font-black transition-colors"
+              href="tel:+18334841616">LIVE HELP?</a>
+            <a class="relative flex items-center text-[12px] lg:text-[13px] xl:text-[14px] tracking-wider py-1 text-[#0a1f3d] hover:text-[#003882] font-black transition-colors"
+              href="contact.html">CONTACT US</a>
+          </nav>
+
+          <div class="flex items-center flex-shrink-0 z-10">
+            <a aria-label="Call 1 (833) 484-1616"
+              class="group relative flex items-center gap-3 rounded-lg px-3.5 py-1.5 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_10px_24px_-8px_rgba(0,56,130,0.45)]"
+              href="tel:+18334841616" style="border:1.5px solid #CBD5E1;background:#FFFFFF">
+              <span class="relative flex items-center justify-center flex-shrink-0 w-10 h-10 rounded-full"
+                style="background:#003882">
+                <svg class="cta-image-pulse w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2.2"
+                  viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+                <span
+                  class="cta-dot-pulse absolute -top-0.5 -right-0.5 w-3 h-3 rounded-full bg-green-400 border-2 border-white"></span>
+              </span>
+              <span class="relative flex flex-col leading-none text-left">
+                <span class="tracking-tight text-[18px] lg:text-[19px]" style="color:#003882;font-weight:900">1 (833) 484-1616</span>
+                <span class="mt-1 tracking-wide text-[11px]" style="color:#0a1f3d;font-weight:800">Talk to our flight
+                  agent</span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+  </div>
+
+  <!-- MOBILE HEADER (< 550px) — No Menu Option on Right -->
+  <div class="block min-[550px]:hidden">
+    <header class="fixed top-0 left-0 w-full z-[200] bg-white border-b border-black/10 shadow-sm">
+      <div class="flex items-center justify-between gap-2 px-3.5 py-2 max-w-7xl mx-auto w-full">
+        <a aria-label="Airtkt Support LLC Home" class="flex items-center cursor-pointer flex-shrink-0" href="index.html">
+          <img alt="Airtkt Support LLC" class="object-contain" src="assets/images/airtkt-logo.png"
+            style="height:34px;width:auto" />
+        </a>
+        <a aria-label="Call 1 (833) 484-1616"
+          class="flex items-center gap-2 px-3 py-1.5 rounded-lg text-white active:scale-[0.97] transition-transform flex-shrink-0"
+          href="tel:+18334841616" style="background:#003882">
+          <svg aria-hidden="true" class="header-phone-wiggle flex-shrink-0" height="18" viewBox="0 0 24 24" width="18"
+            fill="none" stroke="#ffffff" stroke-width="2.2">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+          </svg>
+          <span class="flex flex-col leading-none text-left">
+            <span class="text-[13px] font-black tracking-tight text-white">1 (833) 484-1616</span>
+            <span class="text-[9.5px] font-bold text-blue-100 mt-0.5">Call 24/7 Toll Free</span>
+          </span>
+        </a>
+      </div>
+    </header>
+  </div>
+
+  <main>
+    <!-- DESKTOP HERO (>= 550px) -->
+    <div class="hidden min-[550px]:block">
+      <section class="relative w-full overflow-hidden bg-white" id="hero">
+        <div class="absolute inset-0 z-0">
+          <img alt="Commercial Jet in Sky" class="object-cover object-center w-full h-full"
+            src="assets/images/hero-flight.jpg" style="opacity:0.22;filter:contrast(1.05)" />
+          <div aria-hidden="true" class="absolute inset-0"
+            style="background:linear-gradient(95deg, rgba(255,255,255,0.96) 0%, rgba(255,255,255,0.88) 48%, rgba(255,255,255,0.22) 100%)">
+          </div>
+          <div aria-hidden="true" class="absolute inset-x-0 bottom-0 h-36 pointer-events-none"
+            style="background:linear-gradient(180deg, rgba(255,255,255,0) 0%, #ffffff 100%)"></div>
+        </div>
+
+        <div class="relative z-10 w-full">
+          <div class="grid lg:grid-cols-[1.05fr_1.1fr] items-center gap-8">
+            <div class="flex flex-col justify-center pl-8 sm:pl-12 lg:pl-16 xl:pl-24 pr-6 pt-36 lg:pt-40 pb-10">
+              <h1 class="leading-[1.05] tracking-tight mb-4 sm:mb-5" style="color:#003882;font-weight:900">
+                <span class="block text-[34px] sm:text-[40px] md:text-[46px] lg:text-[52px]">
+                  <span class="inline-block" style="color:#002244;font-weight:900;font-size:1.12em">24/7</span> Flight
+                </span>
+                <span class="block text-[34px] sm:text-[40px] md:text-[46px] lg:text-[52px]"
+                  style="color:#003882">Reservations &amp;</span>
+                <span class="block text-[34px] sm:text-[40px] md:text-[46px] lg:text-[52px]"
+                  style="color:#002244">Support Desk</span>
+              </h1>
+              <p class="hero-fade-2 text-base sm:text-lg md:text-xl lg:text-2xl mb-7 tracking-tight"
+                style="color:#1e293b;font-weight:800">
+                We'll help you save up to 30% on domestic &amp; international air travel — transparent fares with zero
+                hidden surprises.
+              </p>
+              <a aria-label="Call 1 (833) 484-1616"
+                class="hero-fade-3 group inline-block w-full max-w-[350px] transition-transform duration-300 hover:-translate-y-0.5 active:scale-[0.98]"
+                href="tel:+18334841616">
+                <div
+                  class="relative overflow-hidden flex items-center justify-start gap-3 px-7 py-3.5 rounded-md transition-all duration-300 group-hover:shadow-[0_20px_40px_-12px_rgba(0,56,130,0.65)]"
+                  style="background:#003882;box-shadow:0 12px 28px -10px rgba(0, 56, 130, 0.75);border:2px solid #CBD5E1">
+                  <span
+                    class="relative flex items-center justify-center w-9 h-9 flex-shrink-0 rounded-full bg-white/15">
+                    <svg class="cta-ring w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2.2"
+                      viewBox="0 0 24 24" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                    </svg>
+                  </span>
+                  <span class="relative text-white tracking-tight text-xl md:text-[23px]" style="font-weight:900">1 (833) 484-1616</span>
+                </div>
+                <div class="mt-2.5 px-1">
+                  <span class="text-[13px] tracking-[0.15em] uppercase" style="color:#0a1f3d;font-weight:900">24/7
+                    Support | No Hold Time</span>
+                </div>
+              </a>
+            </div>
+
+            <div class="hidden lg:flex items-center justify-center pr-12 pt-32 pb-6">
+              <div
+                class="relative rounded-3xl overflow-hidden shadow-2xl border-2 border-slate-200 max-w-[640px] w-full">
+                <img alt="Modern Jetliner Above Clouds" class="w-full h-[360px] object-cover"
+                  src="assets/images/hero-flight.jpg" />
+                <div
+                  class="absolute bottom-4 left-4 right-4 bg-white/95 backdrop-blur-sm rounded-xl p-4 flex items-center justify-between border border-slate-200 shadow-lg">
+                  <div>
+                    <span class="text-[10px] font-black uppercase tracking-widest text-[#003882]">LIVE FLIGHT
+                      DESK</span>
+                    <p class="text-sm font-black text-[#002244]">Book • Modify • Cancel • Refund</p>
+                  </div>
+                  <a href="tel:+18334841616" class="px-4 py-2 rounded-lg text-xs font-black text-white"
+                    style="background:#003882">Call Now</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 Service Quick-Call Tiles -->
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 md:px-8 lg:px-10 pt-4 pb-10">
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4">
+            <a aria-label="Call for New Bookings"
+              class="service-item group flex items-center justify-center gap-3 px-4 py-4 rounded-lg transition-all duration-200 hover:shadow-lg hover:-translate-y-0.5"
+              href="tel:+18334841616" style="border:1.5px solid #CBD5E1;background:#ffffff">
+              <span
+                class="w-10 h-10 rounded-full flex items-center justify-center bg-[#003882]/10 text-[#003882] flex-shrink-0">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path
+                    d="M17.8 19.2L16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z" />
+                </svg>
+              </span>
+              <span class="text-[14px] md:text-[15px] tracking-[0.06em] uppercase font-black" style="color:#002244">NEW
+                BOOKINGS</span>
+            </a>
+            <a aria-label="Call for Flight Changes"
+              class="service-item group flex items-center justify-center gap-3 px-4 py-4 rounded-lg transition-all duration-200 hover:shadow-lg hover:-translate-y-0.5"
+              href="tel:+18334841616" style="border:1.5px solid #CBD5E1;background:#ffffff">
+              <span
+                class="w-10 h-10 rounded-full flex items-center justify-center bg-[#003882]/10 text-[#003882] flex-shrink-0">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <polyline points="23 4 23 10 17 10" />
+                  <polyline points="1 20 1 14 7 14" />
+                  <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15" />
+                </svg>
+              </span>
+              <span class="text-[14px] md:text-[15px] tracking-[0.06em] uppercase font-black"
+                style="color:#002244">CHANGES</span>
+            </a>
+            <a aria-label="Call for Cancellations"
+              class="service-item group flex items-center justify-center gap-3 px-4 py-4 rounded-lg transition-all duration-200 hover:shadow-lg hover:-translate-y-0.5"
+              href="tel:+18334841616" style="border:1.5px solid #CBD5E1;background:#ffffff">
+              <span
+                class="w-10 h-10 rounded-full flex items-center justify-center bg-[#003882]/10 text-[#003882] flex-shrink-0">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <circle cx="12" cy="12" r="10" />
+                  <line x1="15" y1="9" x2="9" y2="15" />
+                  <line x1="9" y1="9" x2="15" y2="15" />
+                </svg>
+              </span>
+              <span class="text-[14px] md:text-[15px] tracking-[0.06em] uppercase font-black"
+                style="color:#002244">CANCELLATIONS</span>
+            </a>
+            <a aria-label="Call for Refunds"
+              class="service-item group flex items-center justify-center gap-3 px-4 py-4 rounded-lg transition-all duration-200 hover:shadow-lg hover:-translate-y-0.5"
+              href="tel:+18334841616" style="border:1.5px solid #CBD5E1;background:#ffffff">
+              <span
+                class="w-10 h-10 rounded-full flex items-center justify-center bg-[#003882]/10 text-[#003882] flex-shrink-0">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+                </svg>
+              </span>
+              <span class="text-[14px] md:text-[15px] tracking-[0.06em] uppercase font-black"
+                style="color:#002244">REFUNDS</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- MOBILE HERO (< 550px) -->
+    <div class="block min-[550px]:hidden">
+      <section class="relative w-full bg-white pt-[56px] overflow-x-hidden">
+        <div class="w-full py-2 px-3 flex items-center justify-center" style="background:#002244">
+          <p class="text-white text-[13px] tracking-wide text-center font-black">Book Affordable Flight Tickets -
+            Reservation &amp; Support</p>
+        </div>
+        <div class="relative w-full">
+          <img alt="Modern Jetliner Flight Support" class="w-full h-48 object-cover block"
+            src="assets/images/hero-flight.jpg" />
+        </div>
+        <div class="w-full py-2.5 px-3 text-center" style="background:#002244">
+          <p class="text-white text-[15px] tracking-wide font-black">Flight Booking, Changes &amp; Cancellation</p>
+        </div>
+        <div class="w-full pt-3 pb-1 px-3 text-center bg-white">
+          <p class="text-[#002244] text-[13px] tracking-wide font-black">No Hold – Call Answered In 5 Sec</p>
+        </div>
+        <div class="w-full px-3 pb-4 pt-2.5 bg-white">
+          <a aria-label="Call 1 (833) 484-1616"
+            class="relative flex items-center justify-center gap-3 w-full rounded-lg py-2.5 px-5 text-white active:scale-[0.98] transition-transform overflow-hidden"
+            href="tel:+18334841616"
+            style="background:#003882;box-shadow:0 12px 28px -10px rgba(0, 56, 130, 0.75);border:2px solid #CBD5E1">
+            <span class="shimmer pointer-events-none absolute inset-0 rounded-lg overflow-hidden"><span
+                class="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent"></span></span>
+            <span class="relative z-10 flex items-center justify-center flex-shrink-0 w-9 h-9">
+              <span class="hero-ring absolute inset-0"></span>
+              <span class="hero-ring hero-ring-2 absolute inset-0"></span>
+              <span class="absolute inset-0 rounded-full border-2 border-white"></span>
+              <svg aria-hidden="true" class="hero-phone relative z-10" fill="#ffffff" height="18" viewBox="0 0 24 24"
+                width="18">
+                <path
+                  d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384">
+                </path>
+              </svg>
+            </span>
+            <span class="relative z-10 tracking-tight leading-none truncate text-[17px] font-black text-white">Call Now:
+              1 (833) 484-1616</span>
+          </a>
+        </div>
+        <div class="w-full px-3 pb-4 bg-white">
+          <div class="overflow-hidden rounded-2xl border border-[#003882]/40 shadow-sm">
+            <img alt="Commercial airline view above clouds" class="w-full h-40 object-cover block"
+              src="https://images.unsplash.com/photo-1712965006565-b464fc0357d0?auto=format&fit=crop&w=900&q=80"
+              onerror="this.onerror=null;this.src='assets/images/hero-flight.jpg'" />
+          </div>
+        </div>
+      </section>
+
+      <!-- MOBILE SUPPORT RIBBONS -->
+      <section class="w-full bg-white px-4 pt-2 pb-6">
+        <a aria-label="Call for 24/7 support, no hold times"
+          class="block w-full rounded-lg px-4 py-3 mb-4 active:scale-[0.98] transition-transform"
+          href="tel:+18334841616" style="background:#002244">
+          <div class="flex items-center justify-center gap-3">
+            <svg aria-hidden="true" class="hero-phone flex-shrink-0" fill="none" height="18" stroke="#60A5FA"
+              stroke-width="2" viewBox="0 0 24 24" width="18">
+              <path d="M13 2a9 9 0 0 1 9 9" />
+              <path d="M13 6a5 5 0 0 1 5 5" />
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+            <p class="text-white text-[14px] tracking-tight uppercase leading-none font-black">24/7 Support</p>
+            <span class="w-px h-4 mx-1 bg-[#60A5FA]/60"></span>
+            <p class="text-white text-[14px] tracking-tight uppercase leading-none font-black">No Hold Times</p>
+          </div>
+        </a>
+        <div class="flex flex-col gap-2.5">
+          <a aria-label="Call for New Bookings"
+            class="ribbon flex items-center gap-3 rounded-2xl px-3.5 py-3 active:scale-[0.98] transition-transform"
+            href="tel:+18334841616" style="background:#ffffff;border:1.5px solid #003882">
+            <span aria-hidden="true" class="ribbon-shine pointer-events-none absolute inset-y-0 -left-1/3 w-1/3"
+              style="background:linear-gradient(90deg, transparent, #4cc9f033, transparent)"></span>
+            <span
+              class="w-8 h-8 rounded-full bg-[#003882]/10 text-[#003882] flex items-center justify-center font-black text-xs">01</span>
+            <span class="flex-1 text-[15px] tracking-tight uppercase leading-none font-black" style="color:#0a1f3d">New
+              Bookings</span>
+            <svg class="arrow-slide text-[#003882]" fill="none" height="20" stroke="currentColor" stroke-width="3"
+              viewBox="0 0 24 24" width="20">
+              <path d="m9 18 6-6-6-6" />
+            </svg>
+          </a>
+          <a aria-label="Call for Cancellations"
+            class="ribbon flex items-center gap-3 rounded-2xl px-3.5 py-3 active:scale-[0.98] transition-transform"
+            href="tel:+18334841616" style="background:#ffffff;border:1.5px solid #003882">
+            <span aria-hidden="true" class="ribbon-shine pointer-events-none absolute inset-y-0 -left-1/3 w-1/3"
+              style="background:linear-gradient(90deg, transparent, #4cc9f033, transparent)"></span>
+            <span
+              class="w-8 h-8 rounded-full bg-[#003882]/10 text-[#003882] flex items-center justify-center font-black text-xs">02</span>
+            <span class="flex-1 text-[15px] tracking-tight uppercase leading-none font-black"
+              style="color:#0a1f3d">Cancellations</span>
+            <svg class="arrow-slide text-[#003882]" fill="none" height="20" stroke="currentColor" stroke-width="3"
+              viewBox="0 0 24 24" width="20">
+              <path d="m9 18 6-6-6-6" />
+            </svg>
+          </a>
+          <a aria-label="Call for Changes"
+            class="ribbon flex items-center gap-3 rounded-2xl px-3.5 py-3 active:scale-[0.98] transition-transform"
+            href="tel:+18334841616" style="background:#ffffff;border:1.5px solid #003882">
+            <span aria-hidden="true" class="ribbon-shine pointer-events-none absolute inset-y-0 -left-1/3 w-1/3"
+              style="background:linear-gradient(90deg, transparent, #4cc9f033, transparent)"></span>
+            <span
+              class="w-8 h-8 rounded-full bg-[#003882]/10 text-[#003882] flex items-center justify-center font-black text-xs">03</span>
+            <span class="flex-1 text-[15px] tracking-tight uppercase leading-none font-black"
+              style="color:#0a1f3d">Changes</span>
+            <svg class="arrow-slide text-[#003882]" fill="none" height="20" stroke="currentColor" stroke-width="3"
+              viewBox="0 0 24 24" width="20">
+              <path d="m9 18 6-6-6-6" />
+            </svg>
+          </a>
+          <a aria-label="Call for Refunds"
+            class="ribbon flex items-center gap-3 rounded-2xl px-3.5 py-3 active:scale-[0.98] transition-transform"
+            href="tel:+18334841616" style="background:#ffffff;border:1.5px solid #003882">
+            <span aria-hidden="true" class="ribbon-shine pointer-events-none absolute inset-y-0 -left-1/3 w-1/3"
+              style="background:linear-gradient(90deg, transparent, #4cc9f033, transparent)"></span>
+            <span
+              class="w-8 h-8 rounded-full bg-[#003882]/10 text-[#003882] flex items-center justify-center font-black text-xs">04</span>
+            <span class="flex-1 text-[15px] tracking-tight uppercase leading-none font-black"
+              style="color:#0a1f3d">Refunds</span>
+            <svg class="arrow-slide text-[#003882]" fill="none" height="20" stroke="currentColor" stroke-width="3"
+              viewBox="0 0 24 24" width="20">
+              <path d="m9 18 6-6-6-6" />
+            </svg>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <!-- TRUST STRIP & WHY CHOOSE airtktsupport.com -->
+    <section class="py-10 sm:py-12 lg:py-14 bg-white w-full" id="features">
+      <div class="w-full px-4 sm:px-8 lg:px-12 xl:px-16">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4 mb-10 sm:mb-14">
+          <div class="group flex flex-col items-center text-center rounded-xl p-4 sm:p-5 bg-white"
+            style="border:1.5px solid #CBD5E1">
+            <div
+              class="w-12 h-12 rounded-full flex items-center justify-center mb-3 bg-[#003882]/10 text-[#003882] transition-transform duration-300 group-hover:scale-110">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg>
+            </div>
+            <h3 class="text-[12px] sm:text-sm mb-0.5 uppercase tracking-[0.08em] font-black" style="color:#003882">
+              Official Website</h3>
+            <p class="text-[13px] sm:text-sm mb-0.5 font-black" style="color:#0a1f3d">airtktsupport.com</p>
+            <p class="text-[11px] sm:text-xs leading-snug font-bold opacity-75" style="color:#0a1f3d">24/7 Flight Reservations</p>
+          </div>
+
+          <div class="group flex flex-col items-center text-center rounded-xl p-4 sm:p-5 bg-white"
+            style="border:1.5px solid #CBD5E1">
+            <div
+              class="w-12 h-12 rounded-full flex items-center justify-center mb-3 bg-[#003882]/10 text-[#003882] transition-transform duration-300 group-hover:scale-110">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="10" />
+                <path
+                  d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+              </svg>
+            </div>
+            <h3 class="text-[12px] sm:text-sm mb-0.5 uppercase tracking-[0.08em] font-black" style="color:#003882">
+              Direct Routes</h3>
+            <p class="text-[13px] sm:text-sm mb-0.5 font-black" style="color:#0a1f3d">Nationwide &amp; Global</p>
+            <p class="text-[11px] sm:text-xs leading-snug font-bold opacity-75" style="color:#0a1f3d">Coast-to-Coast
+              Flight Network</p>
+          </div>
+
+          <div class="group flex flex-col items-center text-center rounded-xl p-4 sm:p-5 bg-white"
+            style="border:1.5px solid #CBD5E1">
+            <div
+              class="w-12 h-12 rounded-full flex items-center justify-center mb-3 bg-[#003882]/10 text-[#003882] transition-transform duration-300 group-hover:scale-110">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M9 12l2 2 4-4" />
+                <circle cx="12" cy="12" r="10" />
+              </svg>
+            </div>
+            <h3 class="text-[12px] sm:text-sm mb-0.5 uppercase tracking-[0.08em] font-black" style="color:#003882">
+              Transparent Rates</h3>
+            <p class="text-[13px] sm:text-sm mb-0.5 font-black" style="color:#0a1f3d">Upfront Fare Breakdown</p>
+            <p class="text-[11px] sm:text-xs leading-snug font-bold opacity-75" style="color:#0a1f3d">airtktsupport.com
+            </p>
+          </div>
+
+          <div class="group flex flex-col items-center text-center rounded-xl p-4 sm:p-5 bg-white"
+            style="border:1.5px solid #CBD5E1">
+            <div
+              class="w-12 h-12 rounded-full flex items-center justify-center mb-3 bg-[#003882]/10 text-[#003882] transition-transform duration-300 group-hover:scale-110">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path
+                  d="M17.8 19.2L16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z" />
+              </svg>
+            </div>
+            <h3 class="text-[12px] sm:text-sm mb-0.5 uppercase tracking-[0.08em] font-black" style="color:#003882">
+              Independent</h3>
+            <p class="text-[13px] sm:text-sm mb-0.5 font-black" style="color:#0a1f3d">Flight Agency</p>
+            <p class="text-[11px] sm:text-xs leading-snug font-bold opacity-75" style="color:#0a1f3d">We are not an
+              airline carrier</p>
+          </div>
+        </div>
+
+        <div class="text-center mb-8 sm:mb-10">
+          <h2 class="text-xl sm:text-2xl md:text-3xl lg:text-4xl leading-tight font-black" style="color:#0a1f3d">Why
+            Choose <span style="color:#003882">airtktsupport.com</span>?</h2>
+          <div class="w-12 h-1 rounded-full mt-3 mx-auto" style="background:#003882"></div>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4">
+          <div class="group flex flex-col items-center text-center rounded-xl p-4 sm:p-5 bg-white"
+            style="border:1.5px solid #CBD5E1">
+            <div class="w-12 h-12 rounded-full flex items-center justify-center mb-3 bg-[#002244] text-white">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+              </svg>
+            </div>
+            <h3 class="text-[13px] sm:text-sm mb-1.5 uppercase tracking-[0.08em] font-black" style="color:#002244">
+              Transparent Pricing</h3>
+            <p class="text-[11px] sm:text-xs leading-snug font-bold opacity-75" style="color:#0a1f3d">Compare airfares
+              across leading carriers with taxes disclosed upfront — zero hidden fees.</p>
+          </div>
+
+          <div class="group flex flex-col items-center text-center rounded-xl p-4 sm:p-5 bg-white"
+            style="border:1.5px solid #CBD5E1">
+            <div class="w-12 h-12 rounded-full flex items-center justify-center mb-3 bg-[#003882] text-white">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+            </div>
+            <h3 class="text-[13px] sm:text-sm mb-1.5 uppercase tracking-[0.08em] font-black" style="color:#002244">24/7
+              Flight Assistance</h3>
+            <p class="text-[11px] sm:text-xs leading-snug font-bold opacity-75" style="color:#0a1f3d">Round-the-clock
+              support from real flight specialists for routes, tickets, rebooking, and changes.</p>
+          </div>
+
+          <div class="group flex flex-col items-center text-center rounded-xl p-4 sm:p-5 bg-white"
+            style="border:1.5px solid #CBD5E1">
+            <div class="w-12 h-12 rounded-full flex items-center justify-center mb-3 bg-[#002244] text-white">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <rect x="3" y="4" width="18" height="16" rx="2" />
+                <path d="M3 10h18" />
+              </svg>
+            </div>
+            <h3 class="text-[13px] sm:text-sm mb-1.5 uppercase tracking-[0.08em] font-black" style="color:#002244">
+              Economy &amp; Business Class</h3>
+            <p class="text-[11px] sm:text-xs leading-snug font-bold opacity-75" style="color:#0a1f3d">Choose comfortable
+              economy seating or premium airline cabins with extra legroom and Wi-Fi.</p>
+          </div>
+
+          <div class="group flex flex-col items-center text-center rounded-xl p-4 sm:p-5 bg-white"
+            style="border:1.5px solid #CBD5E1">
+            <div class="w-12 h-12 rounded-full flex items-center justify-center mb-3 bg-[#003882] text-white">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <polygon points="3 11 22 2 13 21 11 13 3 11" />
+              </svg>
+            </div>
+            <h3 class="text-[13px] sm:text-sm mb-1.5 uppercase tracking-[0.08em] font-black" style="color:#003882">
+              Nationwide &amp; Global Routes</h3>
+            <p class="text-[11px] sm:text-xs leading-snug font-bold opacity-75" style="color:#0a1f3d">Direct domestic
+              flights &amp; nonstop international routes connecting major hubs worldwide.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- POPULAR FLIGHT ROUTES CAROUSEL -->
+    <section class="relative py-8 sm:py-10 bg-white w-full overflow-hidden" id="routes">
+      <div class="relative z-10 w-full px-4 sm:px-8 lg:px-12 xl:px-16">
+        <div class="text-center mb-8 sm:mb-10">
+          <h2
+            class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold text-black leading-tight tracking-tight">
+            Popular Flight Routes</h2>
+          <div class="w-16 h-1 bg-[#003882] rounded-full mt-3 mx-auto"></div>
+        </div>
+
+        <div class="relative">
+          <button id="routesScrollLeft" aria-label="Scroll routes left"
+            class="hidden sm:flex absolute left-0 top-1/3 -translate-y-1/2 -translate-x-2 lg:-translate-x-4 z-20 w-11 h-11 rounded-full bg-white shadow-lg border border-gray-200 items-center justify-center hover:bg-blue-50 hover:border-[#003882] transition-all">
+            <svg fill="none" height="20" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" width="20">
+              <path d="m15 18-6-6 6-6" />
+            </svg>
+          </button>
+          <button id="routesScrollRight" aria-label="Scroll routes right"
+            class="hidden sm:flex absolute right-0 top-1/3 -translate-y-1/2 translate-x-2 lg:translate-x-4 z-20 w-11 h-11 rounded-full bg-white shadow-lg border border-gray-200 items-center justify-center hover:bg-blue-50 hover:border-[#003882] transition-all">
+            <svg fill="none" height="20" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" width="20">
+              <path d="m9 18 6-6-6-6" />
+            </svg>
+          </button>
+
+          <div id="routesCarousel" class="flex gap-4 sm:gap-5 overflow-x-auto scroll-smooth pb-6 px-1 hide-scrollbar"
+            style="scroll-snap-type:x mandatory">
+            <div
+              class="group bg-white rounded-4xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-200 flex flex-col flex-shrink-0 w-[260px] lg:w-[275px] p-3"
+              style="scroll-snap-align:start">
+              <div class="relative h-40 overflow-hidden flex-shrink-0 rounded-3xl">
+                <img alt="Boston, MA"
+                  class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  loading="lazy"
+                  src="https://images.unsplash.com/photo-1594688690665-cfa8c589a091?auto=format&fit=crop&w=700&q=80"
+                  onerror="this.onerror=null;this.src='assets/images/hero-flight.jpg'" />
+              </div>
+              <div class="pt-3 flex-1 flex flex-col">
+                <h3 class="text-xl font-extrabold text-black mb-1.5 tracking-tight">Boston, MA</h3>
+                <div class="space-y-1 mb-4">
+                  <p class="text-xs sm:text-sm text-gray-600 font-medium">1h 25m · nonstop flight</p>
+                  <p class="text-xs sm:text-sm text-gray-600 font-medium">Daily Nonstop • Wi-Fi &amp; Carry-On</p>
+                </div>
+                <div class="mt-auto flex items-end justify-between gap-2">
+                  <div>
+                    <p class="text-[10px] uppercase tracking-wider text-gray-400 font-bold">from</p>
+                    <p class="text-xl font-extrabold text-black tracking-tight">$119</p>
+                  </div>
+                  <a href="tel:+18334841616"
+                    class="bg-[#003882] hover:bg-[#002244] text-white text-xs font-bold px-3.5 py-2 rounded-full transition-all shadow-md whitespace-nowrap">Book
+                    Now</a>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="group bg-white rounded-4xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-200 flex flex-col flex-shrink-0 w-[260px] lg:w-[275px] p-3"
+              style="scroll-snap-align:start">
+              <div class="relative h-40 overflow-hidden flex-shrink-0 rounded-3xl">
+                <img alt="Las Vegas, NV"
+                  class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  loading="lazy"
+                  src="https://images.unsplash.com/photo-1712965006565-b464fc0357d0?auto=format&fit=crop&w=700&q=80"
+                  onerror="this.onerror=null;this.src='assets/images/hero-flight.jpg'" />
+              </div>
+              <div class="pt-3 flex-1 flex flex-col">
+                <h3 class="text-xl font-extrabold text-black mb-1.5 tracking-tight">Las Vegas, NV</h3>
+                <div class="space-y-1 mb-4">
+                  <p class="text-xs sm:text-sm text-gray-600 font-medium">1h 15m · nonstop flight</p>
+                  <p class="text-xs sm:text-sm text-gray-600 font-medium">Multiple Daily • Extra Legroom</p>
+                </div>
+                <div class="mt-auto flex items-end justify-between gap-2">
+                  <div>
+                    <p class="text-[10px] uppercase tracking-wider text-gray-400 font-bold">from</p>
+                    <p class="text-xl font-extrabold text-black tracking-tight">$98</p>
+                  </div>
+                  <a href="tel:+18334841616"
+                    class="bg-[#003882] hover:bg-[#002244] text-white text-xs font-bold px-3.5 py-2 rounded-full transition-all shadow-md whitespace-nowrap">Book
+                    Now</a>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="group bg-white rounded-4xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-200 flex flex-col flex-shrink-0 w-[260px] lg:w-[275px] p-3"
+              style="scroll-snap-align:start">
+              <div class="relative h-40 overflow-hidden flex-shrink-0 rounded-3xl">
+                <img alt="Houston, TX"
+                  class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  loading="lazy"
+                  src="https://images.unsplash.com/photo-1757445060456-c2194994d381?auto=format&fit=crop&w=700&q=80"
+                  onerror="this.onerror=null;this.src='assets/images/hero-flight.jpg'" />
+              </div>
+              <div class="pt-3 flex-1 flex flex-col">
+                <h3 class="text-xl font-extrabold text-black mb-1.5 tracking-tight">Houston, TX</h3>
+                <div class="space-y-1 mb-4">
+                  <p class="text-xs sm:text-sm text-gray-600 font-medium">2h 40m · nonstop flight</p>
+                  <p class="text-xs sm:text-sm text-gray-600 font-medium">High-Frequency • Baggage Options</p>
+                </div>
+                <div class="mt-auto flex items-end justify-between gap-2">
+                  <div>
+                    <p class="text-[10px] uppercase tracking-wider text-gray-400 font-bold">from</p>
+                    <p class="text-xl font-extrabold text-black tracking-tight">$165</p>
+                  </div>
+                  <a href="tel:+18334841616"
+                    class="bg-[#003882] hover:bg-[#002244] text-white text-xs font-bold px-3.5 py-2 rounded-full transition-all shadow-md whitespace-nowrap">Book
+                    Now</a>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="group bg-white rounded-4xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-200 flex flex-col flex-shrink-0 w-[260px] lg:w-[275px] p-3"
+              style="scroll-snap-align:start">
+              <div class="relative h-40 overflow-hidden flex-shrink-0 rounded-3xl">
+                <img alt="Miami, FL"
+                  class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  loading="lazy"
+                  src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=700&q=80"
+                  onerror="this.onerror=null;this.src='assets/images/hero-flight.jpg'" />
+              </div>
+              <div class="pt-3 flex-1 flex flex-col">
+                <h3 class="text-xl font-extrabold text-black mb-1.5 tracking-tight">Miami, FL</h3>
+                <div class="space-y-1 mb-4">
+                  <p class="text-xs sm:text-sm text-gray-600 font-medium">3h 05m · nonstop flight</p>
+                  <p class="text-xs sm:text-sm text-gray-600 font-medium">Morning &amp; Evening • Direct Jet</p>
+                </div>
+                <div class="mt-auto flex items-end justify-between gap-2">
+                  <div>
+                    <p class="text-[10px] uppercase tracking-wider text-gray-400 font-bold">from</p>
+                    <p class="text-xl font-extrabold text-black tracking-tight">$149</p>
+                  </div>
+                  <a href="tel:+18334841616"
+                    class="bg-[#003882] hover:bg-[#002244] text-white text-xs font-bold px-3.5 py-2 rounded-full transition-all shadow-md whitespace-nowrap">Book
+                    Now</a>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="group bg-white rounded-4xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-200 flex flex-col flex-shrink-0 w-[260px] lg:w-[275px] p-3"
+              style="scroll-snap-align:start">
+              <div class="relative h-40 overflow-hidden flex-shrink-0 rounded-3xl">
+                <img alt="Detroit, MI"
+                  class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  loading="lazy"
+                  src="https://images.unsplash.com/photo-1742238861697-b54509120e13?auto=format&fit=crop&w=700&q=80"
+                  onerror="this.onerror=null;this.src='assets/images/hero-flight.jpg'" />
+              </div>
+              <div class="pt-3 flex-1 flex flex-col">
+                <h3 class="text-xl font-extrabold text-black mb-1.5 tracking-tight">Detroit, MI</h3>
+                <div class="space-y-1 mb-4">
+                  <p class="text-xs sm:text-sm text-gray-600 font-medium">1h 45m · nonstop flight</p>
+                  <p class="text-xs sm:text-sm text-gray-600 font-medium">Midwest Hub • Guaranteed Seating</p>
+                </div>
+                <div class="mt-auto flex items-end justify-between gap-2">
+                  <div>
+                    <p class="text-[10px] uppercase tracking-wider text-gray-400 font-bold">from</p>
+                    <p class="text-xl font-extrabold text-black tracking-tight">$139</p>
+                  </div>
+                  <a href="tel:+18334841616"
+                    class="bg-[#003882] hover:bg-[#002244] text-white text-xs font-bold px-3.5 py-2 rounded-full transition-all shadow-md whitespace-nowrap">Book
+                    Now</a>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="group bg-white rounded-4xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-200 flex flex-col flex-shrink-0 w-[260px] lg:w-[275px] p-3"
+              style="scroll-snap-align:start">
+              <div class="relative h-40 overflow-hidden flex-shrink-0 rounded-3xl">
+                <img alt="London, UK"
+                  class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  loading="lazy" src="assets/images/hero-flight.jpg" />
+              </div>
+              <div class="pt-3 flex-1 flex flex-col">
+                <h3 class="text-xl font-extrabold text-black mb-1.5 tracking-tight">London, UK</h3>
+                <div class="space-y-1 mb-4">
+                  <p class="text-xs sm:text-sm text-gray-600 font-medium">7h 10m · nonstop flight</p>
+                  <p class="text-xs sm:text-sm text-gray-600 font-medium">Transatlantic • Economy &amp; Business</p>
+                </div>
+                <div class="mt-auto flex items-end justify-between gap-2">
+                  <div>
+                    <p class="text-[10px] uppercase tracking-wider text-gray-400 font-bold">from</p>
+                    <p class="text-xl font-extrabold text-black tracking-tight">$485</p>
+                  </div>
+                  <a href="tel:+18334841616"
+                    class="bg-[#003882] hover:bg-[#002244] text-white text-xs font-bold px-3.5 py-2 rounded-full transition-all shadow-md whitespace-nowrap">Book
+                    Now</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 STEPS TO BOOKED (HOW IT WORKS) -->
+    <section class="w-full bg-white px-4 sm:px-8 lg:px-12 xl:px-16 py-8" id="how-it-works">
+      <div class="text-center mb-6">
+        <span class="inline-block text-[10px] uppercase tracking-widest px-3 py-1 rounded-full mb-2 font-black"
+          style="color:#003882;background:#00388214">3 Steps to Booked</span>
+        <h2 class="text-2xl sm:text-3xl font-black" style="color:#0a1f3d">How It Works</h2>
+      </div>
+      <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-4">
+        <a aria-label="Call Our Flight Desk"
+          class="flex items-start gap-3.5 rounded-2xl p-4 bg-white transition-all hover:shadow-md"
+          href="tel:+18334841616" style="border:1.5px solid #003882">
+          <span class="w-9 h-9 rounded-full flex items-center justify-center flex-shrink-0 text-white font-black"
+            style="background:#003882">1</span>
+          <div>
+            <h3 class="text-[15px] font-black mb-1" style="color:#0a1f3d">Call Our Flight Desk</h3>
+            <p class="text-xs leading-snug font-semibold text-slate-600">Speak with a live flight reservation agent in
+              under 5 seconds — no hold, no bots.</p>
+          </div>
+        </a>
+        <a aria-label="Pick Your Route and Time"
+          class="flex items-start gap-3.5 rounded-2xl p-4 bg-white transition-all hover:shadow-md"
+          href="tel:+18334841616" style="border:1.5px solid #003882">
+          <span class="w-9 h-9 rounded-full flex items-center justify-center flex-shrink-0 text-white font-black"
+            style="background:#003882">2</span>
+          <div>
+            <h3 class="text-[15px] font-black mb-1" style="color:#0a1f3d">Pick Your Route &amp; Time</h3>
+            <p class="text-xs leading-snug font-semibold text-slate-600">Compare nonstop routes, schedules, and flexible
+              standard or premium airfares.</p>
+          </div>
+        </a>
+        <a aria-label="Confirm and Board Your Flight"
+          class="flex items-start gap-3.5 rounded-2xl p-4 bg-white transition-all hover:shadow-md"
+          href="tel:+18334841616" style="border:1.5px solid #003882">
+          <span class="w-9 h-9 rounded-full flex items-center justify-center flex-shrink-0 text-white font-black"
+            style="background:#003882">3</span>
+          <div>
+            <h3 class="text-[15px] font-black mb-1" style="color:#0a1f3d">Confirm &amp; Board Your Flight</h3>
+            <p class="text-xs leading-snug font-semibold text-slate-600">Full airfare shown upfront with zero hidden
+              fees. Lock in your seat with one call.</p>
+          </div>
+        </a>
+      </div>
+      <div class="max-w-sm mx-auto mt-5">
+        <a aria-label="Call 1 (833) 484-1616"
+          class="relative flex items-center justify-center gap-3 w-full rounded-lg py-3 px-5 text-white overflow-hidden"
+          href="tel:+18334841616" style="background:#003882;border:2px solid #CBD5E1">
+          <svg class="cta-ring w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2.2"
+            viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+          </svg>
+          <span class="font-black text-[16px]">Call Now: 1 (833) 484-1616</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- EXCLUSIVE FLIGHT TRAVEL DEALS CAROUSEL -->
+    <section class="w-full bg-white py-6" id="deals">
+      <div class="w-full px-4 sm:px-8 lg:px-12 xl:px-16">
+        <div class="relative rounded-3xl overflow-hidden w-full bg-white" style="border:1.5px solid #CBD5E1">
+          <div class="px-5 sm:px-8 lg:px-10 pt-6 pb-4">
+            <div class="flex items-center justify-between mb-5 gap-3">
+              <h2 class="text-xl sm:text-3xl md:text-4xl tracking-tight font-black" style="color:#0a1f3d">Exclusive
+                Flight Travel Deals</h2>
+              <div class="flex items-center gap-2">
+                <button id="dealsScrollLeft" aria-label="Scroll deals left"
+                  class="w-9 h-9 rounded-full flex items-center justify-center bg-white hover:scale-105 transition-transform"
+                  style="border:1.5px solid #CBD5E1">
+                  <svg fill="none" height="18" stroke="currentColor" stroke-width="3" style="color:#003882"
+                    viewBox="0 0 24 24" width="18">
+                    <path d="m15 18-6-6 6-6" />
+                  </svg>
+                </button>
+                <button id="dealsScrollRight" aria-label="Scroll deals right"
+                  class="w-9 h-9 rounded-full flex items-center justify-center bg-white hover:scale-105 transition-transform"
+                  style="border:1.5px solid #CBD5E1">
+                  <svg fill="none" height="18" stroke="currentColor" stroke-width="3" style="color:#003882"
+                    viewBox="0 0 24 24" width="18">
+                    <path d="m9 18 6-6-6-6" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="flex items-center gap-2 overflow-x-auto hide-scrollbar pb-1" id="dealFilterBar">
+              <button class="deal-tab px-4 py-1.5 rounded-full whitespace-nowrap font-black text-xs transition-all"
+                data-deal-filter="all" style="background:#003882;border:1.5px solid #003882;color:#ffffff">All
+                Deals</button>
+              <button class="deal-tab px-4 py-1.5 rounded-full whitespace-nowrap font-black text-xs transition-all"
+                data-deal-filter="domestic" style="background:#ffffff;border:1.5px solid #CBD5E1;color:#0a1f3d">Domestic
+                Flight</button>
+              <button class="deal-tab px-4 py-1.5 rounded-full whitespace-nowrap font-black text-xs transition-all"
+                data-deal-filter="international"
+                style="background:#ffffff;border:1.5px solid #CBD5E1;color:#0a1f3d">International</button>
+              <button class="deal-tab px-4 py-1.5 rounded-full whitespace-nowrap font-black text-xs transition-all"
+                data-deal-filter="roundtrip"
+                style="background:#ffffff;border:1.5px solid #CBD5E1;color:#0a1f3d">Round-Trip</button>
+              <button class="deal-tab px-4 py-1.5 rounded-full whitespace-nowrap font-black text-xs transition-all"
+                data-deal-filter="group" style="background:#ffffff;border:1.5px solid #CBD5E1;color:#0a1f3d">Group
+                Travel</button>
+              <button class="deal-tab px-4 py-1.5 rounded-full whitespace-nowrap font-black text-xs transition-all"
+                data-deal-filter="lastminute"
+                style="background:#ffffff;border:1.5px solid #CBD5E1;color:#0a1f3d">Last-Minute</button>
+            </div>
+          </div>
+
+          <div id="dealsCarousel"
+            class="flex gap-5 overflow-x-auto scroll-smooth px-5 sm:px-8 lg:px-10 pb-6 hide-scrollbar"
+            style="scroll-snap-type:x mandatory">
+            <div
+              class="deal-card group rounded-2xl overflow-hidden flex flex-shrink-0 w-[330px] sm:w-[490px] h-[200px] bg-white transition-all duration-300 hover:shadow-md"
+              data-deal-cat="domestic" style="border:1.5px solid #CBD5E1;scroll-snap-align:start">
+              <div class="relative w-[130px] sm:w-[190px] h-full flex-shrink-0 overflow-hidden">
+                <img alt="Up to 30% OFF" class="absolute inset-0 w-full h-full object-cover" loading="lazy"
+                  src="https://images.unsplash.com/photo-1712965006565-b464fc0357d0?auto=format&fit=crop&w=600&q=80"
+                  onerror="this.onerror=null;this.src='assets/images/hero-flight.jpg'" />
+                <div class="absolute top-0 right-0 h-full w-10 rounded-l-full bg-white"></div>
+              </div>
+              <div class="flex-1 p-4 sm:p-5 flex flex-col justify-between min-w-0">
+                <div>
+                  <span
+                    class="inline-block px-2.5 py-1 rounded-md text-[10px] uppercase tracking-wider font-black text-white mb-2"
+                    style="background:#003882">FLASH SALE</span>
+                  <h3 class="text-lg sm:text-xl font-black tracking-tight truncate" style="color:#0a1f3d">Up to 30% OFF*
+                  </h3>
+                  <p class="text-xs sm:text-sm font-black truncate" style="color:#0a1f3d">Advance Airline Flight Tickets
+                  </p>
+                </div>
+                <p class="text-[11px] leading-snug line-clamp-2 font-semibold text-slate-500">*Save up to 30% on advance
+                  domestic &amp; international flight bookings.</p>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2.5 py-1 rounded-md font-black text-[11px]"
+                    style="background:#FFF9DB;color:#B45309;border:1px solid #FDE047">FLIGHT30OFF</span>
+                  <a href="tel:+18334841616" class="text-xs underline font-black" style="color:#003882">Call to
+                    Claim</a>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="deal-card group rounded-2xl overflow-hidden flex flex-shrink-0 w-[330px] sm:w-[490px] h-[200px] bg-white transition-all duration-300 hover:shadow-md"
+              data-deal-cat="domestic" style="border:1.5px solid #CBD5E1;scroll-snap-align:start">
+              <div class="relative w-[130px] sm:w-[190px] h-full flex-shrink-0 overflow-hidden">
+                <img alt="NYC to Boston Flight Deal" class="absolute inset-0 w-full h-full object-cover" loading="lazy"
+                  src="https://images.unsplash.com/photo-1594688690665-cfa8c589a091?auto=format&fit=crop&w=600&q=80"
+                  onerror="this.onerror=null;this.src='assets/images/hero-flight.jpg'" />
+                <div class="absolute top-0 right-0 h-full w-10 rounded-l-full bg-white"></div>
+              </div>
+              <div class="flex-1 p-4 sm:p-5 flex flex-col justify-between min-w-0">
+                <div>
+                  <span
+                    class="inline-block px-2.5 py-1 rounded-md text-[10px] uppercase tracking-wider font-black text-white mb-2"
+                    style="background:#003882">DIRECT CORRIDOR</span>
+                  <h3 class="text-lg sm:text-xl font-black tracking-tight truncate" style="color:#0a1f3d">Save Up to
+                    $40*</h3>
+                  <p class="text-xs sm:text-sm font-black truncate" style="color:#0a1f3d">NYC ⇄ Boston Nonstop Flight
+                  </p>
+                </div>
+                <p class="text-[11px] leading-snug line-clamp-2 font-semibold text-slate-500">*Direct flight with
+                  onboard Wi-Fi, carry-on allowance &amp; flexible seat options.</p>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2.5 py-1 rounded-md font-black text-[11px]"
+                    style="background:#FFF9DB;color:#B45309;border:1px solid #FDE047">FLIGHT40OFF</span>
+                  <a href="tel:+18334841616" class="text-xs underline font-black" style="color:#003882">Call to
+                    Claim</a>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="deal-card group rounded-2xl overflow-hidden flex flex-shrink-0 w-[330px] sm:w-[490px] h-[200px] bg-white transition-all duration-300 hover:shadow-md"
+              data-deal-cat="international" style="border:1.5px solid #CBD5E1;scroll-snap-align:start">
+              <div class="relative w-[130px] sm:w-[190px] h-full flex-shrink-0 overflow-hidden">
+                <img alt="Business and First Class Deal" class="absolute inset-0 w-full h-full object-cover"
+                  loading="lazy" src="assets/images/hero-flight.jpg" />
+                <div class="absolute top-0 right-0 h-full w-10 rounded-l-full bg-white"></div>
+              </div>
+              <div class="flex-1 p-4 sm:p-5 flex flex-col justify-between min-w-0">
+                <div>
+                  <span
+                    class="inline-block px-2.5 py-1 rounded-md text-[10px] uppercase tracking-wider font-black text-white mb-2"
+                    style="background:#003882">BUSINESS / FIRST CLASS</span>
+                  <h3 class="text-lg sm:text-xl font-black tracking-tight truncate" style="color:#0a1f3d">Save
+                    $120/Ticket*</h3>
+                  <p class="text-xs sm:text-sm font-black truncate" style="color:#0a1f3d">Premium &amp; Transatlantic
+                    Cabins</p>
+                </div>
+                <p class="text-[11px] leading-snug line-clamp-2 font-semibold text-slate-500">*Daily departures with
+                  priority boarding, lounge access &amp; extra legroom.</p>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2.5 py-1 rounded-md font-black text-[11px]"
+                    style="background:#FFF9DB;color:#B45309;border:1px solid #FDE047">CABIN120</span>
+                  <a href="tel:+18334841616" class="text-xs underline font-black" style="color:#003882">Call to
+                    Claim</a>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="deal-card group rounded-2xl overflow-hidden flex flex-shrink-0 w-[330px] sm:w-[490px] h-[200px] bg-white transition-all duration-300 hover:shadow-md"
+              data-deal-cat="group" style="border:1.5px solid #CBD5E1;scroll-snap-align:start">
+              <div class="relative w-[130px] sm:w-[190px] h-full flex-shrink-0 overflow-hidden">
+                <img alt="Group Flight Bookings" class="absolute inset-0 w-full h-full object-cover" loading="lazy"
+                  src="https://images.unsplash.com/photo-1742238861697-b54509120e13?auto=format&fit=crop&w=600&q=80"
+                  onerror="this.onerror=null;this.src='assets/images/hero-flight.jpg'" />
+                <div class="absolute top-0 right-0 h-full w-10 rounded-l-full bg-white"></div>
+              </div>
+              <div class="flex-1 p-4 sm:p-5 flex flex-col justify-between min-w-0">
+                <div>
+                  <span
+                    class="inline-block px-2.5 py-1 rounded-md text-[10px] uppercase tracking-wider font-black text-white mb-2"
+                    style="background:#003882">GROUP BOOKING</span>
+                  <h3 class="text-lg sm:text-xl font-black tracking-tight truncate" style="color:#0a1f3d">Up to 15% OFF*
+                  </h3>
+                  <p class="text-xs sm:text-sm font-black truncate" style="color:#0a1f3d">On Group Flight Bookings (4+)
+                  </p>
+                </div>
+                <p class="text-[11px] leading-snug line-clamp-2 font-semibold text-slate-500">*Special group airfares
+                  for families, students, and corporate teams.</p>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2.5 py-1 rounded-md font-black text-[11px]"
+                    style="background:#FFF9DB;color:#B45309;border:1px solid #FDE047">FLYGROUP15</span>
+                  <a href="tel:+18334841616" class="text-xs underline font-black" style="color:#003882">Call to
+                    Claim</a>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="deal-card group rounded-2xl overflow-hidden flex flex-shrink-0 w-[330px] sm:w-[490px] h-[200px] bg-white transition-all duration-300 hover:shadow-md"
+              data-deal-cat="roundtrip" style="border:1.5px solid #CBD5E1;scroll-snap-align:start">
+              <div class="relative w-[130px] sm:w-[190px] h-full flex-shrink-0 overflow-hidden">
+                <img alt="Round Trip Flight Savings" class="absolute inset-0 w-full h-full object-cover" loading="lazy"
+                  src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=600&q=80"
+                  onerror="this.onerror=null;this.src='assets/images/hero-flight.jpg'" />
+                <div class="absolute top-0 right-0 h-full w-10 rounded-l-full bg-white"></div>
+              </div>
+              <div class="flex-1 p-4 sm:p-5 flex flex-col justify-between min-w-0">
+                <div>
+                  <span
+                    class="inline-block px-2.5 py-1 rounded-md text-[10px] uppercase tracking-wider font-black text-white mb-2"
+                    style="background:#003882">EARLY BIRD</span>
+                  <h3 class="text-lg sm:text-xl font-black tracking-tight truncate" style="color:#0a1f3d">Save Up to
+                    $60*</h3>
+                  <p class="text-xs sm:text-sm font-black truncate" style="color:#0a1f3d">On Round-Trip Flight Bookings
+                  </p>
+                </div>
+                <p class="text-[11px] leading-snug line-clamp-2 font-semibold text-slate-500">*Book round-trip flight
+                  tickets on major routes to save up to $60.</p>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2.5 py-1 rounded-md font-black text-[11px]"
+                    style="background:#FFF9DB;color:#B45309;border:1px solid #FDE047">ROUNDTRIP60</span>
+                  <a href="tel:+18334841616" class="text-xs underline font-black" style="color:#003882">Call to
+                    Claim</a>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="deal-card group rounded-2xl overflow-hidden flex flex-shrink-0 w-[330px] sm:w-[490px] h-[200px] bg-white transition-all duration-300 hover:shadow-md"
+              data-deal-cat="lastminute" style="border:1.5px solid #CBD5E1;scroll-snap-align:start">
+              <div class="relative w-[130px] sm:w-[190px] h-full flex-shrink-0 overflow-hidden">
+                <img alt="Last Minute Flight Deals" class="absolute inset-0 w-full h-full object-cover" loading="lazy"
+                  src="https://images.unsplash.com/photo-1757445060456-c2194994d381?auto=format&fit=crop&w=600&q=80"
+                  onerror="this.onerror=null;this.src='assets/images/hero-flight.jpg'" />
+                <div class="absolute top-0 right-0 h-full w-10 rounded-l-full bg-white"></div>
+              </div>
+              <div class="flex-1 p-4 sm:p-5 flex flex-col justify-between min-w-0">
+                <div>
+                  <span
+                    class="inline-block px-2.5 py-1 rounded-md text-[10px] uppercase tracking-wider font-black text-white mb-2"
+                    style="background:#003882">LAST-MINUTE</span>
+                  <h3 class="text-lg sm:text-xl font-black tracking-tight truncate" style="color:#0a1f3d">Save Up to
+                    $50*</h3>
+                  <p class="text-xs sm:text-sm font-black truncate" style="color:#0a1f3d">Same-Week Domestic &amp;
+                    Global Fares</p>
+                </div>
+                <p class="text-[11px] leading-snug line-clamp-2 font-semibold text-slate-500">*Frequent daily departures
+                  with flexible rebooking and baggage allowance.</p>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2.5 py-1 rounded-md font-black text-[11px]"
+                    style="background:#FFF9DB;color:#B45309;border:1px solid #FDE047">FLY50NOW</span>
+                  <a href="tel:+18334841616" class="text-xs underline font-black" style="color:#003882">Call to
+                    Claim</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHO WE ARE & WHY PAY MORE -->
+    <section class="py-10 sm:py-14 w-full bg-white" id="about">
+      <div class="w-full px-5 sm:px-8 lg:px-12 xl:px-16 space-y-10">
+        <div class="max-w-5xl mx-auto">
+          <div class="text-center mb-6">
+            <h2 class="text-2xl sm:text-3xl font-black" style="color:#002244">Who We Are</h2>
+            <div class="w-12 h-1 rounded-full mt-2 mx-auto" style="background:#003882"></div>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="p-5 rounded-2xl bg-[#F8FAFC] border border-slate-200">
+              <h3 class="text-base font-black mb-1" style="color:#0a1f3d">airtktsupport.com</h3>
+              <p class="text-sm leading-relaxed font-semibold text-slate-600">Was created with a simple objective: make
+                domestic and international flight booking easier, more transparent, and more reliable for travelers.</p>
+            </div>
+            <div class="p-5 rounded-2xl bg-[#F8FAFC] border border-slate-200">
+              <h3 class="text-base font-black mb-1" style="color:#0a1f3d">The Challenge</h3>
+              <p class="text-sm leading-relaxed font-semibold text-slate-600">Comparing flight tickets across multiple
+                carriers, checking schedules, reviewing baggage limits, and finding promo savings can feel complex.</p>
+            </div>
+            <div class="p-5 rounded-2xl bg-[#F8FAFC] border border-slate-200">
+              <h3 class="text-base font-black mb-1" style="color:#0a1f3d">Our Solution</h3>
+              <p class="text-sm leading-relaxed font-semibold text-slate-600">Our platform brings flight routes, cabin
+                schedules, and savings up to 30% off together with 24/7 live phone support from real flight specialists.
+              </p>
+            </div>
+            <div class="p-5 rounded-2xl bg-[#F8FAFC] border border-slate-200">
+              <h3 class="text-base font-black mb-1" style="color:#0a1f3d">The Company</h3>
+              <p class="text-sm leading-relaxed font-semibold text-slate-600"><strong>Airtkt Support LLC</strong> (<strong>airtktsupport.com</strong>) operates as an independent flight booking platform, combining technology,
+                route expertise, and 24/7 customer care.</p>
+            </div>
+          </div>
+          <div class="mt-6 pt-4 border-t-2 border-[#003882]">
+            <p class="text-sm italic text-center font-black" style="color:#003882">"Making flight booking easier and
+              more affordable — one journey at a time."</p>
+          </div>
+        </div>
+
+        <div class="max-w-5xl mx-auto">
+          <div class="mb-5">
+            <h2 class="text-2xl sm:text-4xl leading-tight tracking-tight font-black" style="color:#003882">Why Pay More?
+              Book Flight Tickets with airtktsupport.com</h2>
+            <div class="w-16 h-1 rounded-full mt-3" style="background:#003882"></div>
+          </div>
+          <div class="space-y-4 text-sm sm:text-base leading-relaxed font-semibold text-[#0a1f3d]">
+            <p>Booking flight travel is convenient until it comes to sorting through cabin classes, schedules, and
+              departure dates. Finding competitive fares on domestic and international flights is straightforward with
+              <strong>airtktsupport.com</strong>,.</p>
+            <p>Whether you are planning a quick regional hop, a coast-to-coast route, or an overseas getaway, our
+              dedicated flight booking desk helps you reserve economy or premium cabin seats in minutes with transparent
+              pricing and 24/7 human support.</p>
+            <p class="pt-1 font-black" style="color:#003882">Reserve your next flight with confidence at
+              airtktsupport.com — call 1 (833) 484-1616 anytime.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10-STEP BOOKING PROCESS + IMPORTANT INFORMATION -->
+    <section class="w-full bg-[#F8FAFC] px-5 sm:px-8 lg:px-12 xl:px-16 py-10 border-t border-slate-200" id="process">
+      <div class="max-w-5xl mx-auto">
+        <div class="text-center mb-8">
+          <h2 class="text-2xl sm:text-3xl font-black" style="color:#002244">How the Booking Process Works</h2>
+          <div class="w-12 h-1 rounded-full mt-2 mx-auto" style="background:#003882"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+          <div class="p-5 rounded-xl bg-white border border-slate-200">
+            <h3 class="text-sm font-black mb-1 text-[#003882]">Step 1: Search or Request Assistance</h3>
+            <p class="text-xs sm:text-sm text-slate-600 font-medium">Explore routes on airtktsupport.com or call 1 (833) 484-1616 for help comparing nonstop and connecting flights.</p>
+          </div>
+          <div class="p-5 rounded-xl bg-white border border-slate-200">
+            <h3 class="text-sm font-black mb-1 text-[#003882]">Step 2: Explore and Compare Options</h3>
+            <p class="text-xs sm:text-sm text-slate-600 font-medium">Compare domestic and international departures
+              across Economy, Premium Economy, and Business Class.</p>
+          </div>
+          <div class="p-5 rounded-xl bg-white border border-slate-200">
+            <h3 class="text-sm font-black mb-1 text-[#003882]">Step 3: Select Travel Itinerary</h3>
+            <p class="text-xs sm:text-sm text-slate-600 font-medium">Once your preferred route, departure airport,
+              travel times, and seat preferences are chosen, lock in that itinerary.</p>
+          </div>
+          <div class="p-5 rounded-xl bg-white border border-slate-200">
+            <h3 class="text-sm font-black mb-1 text-[#003882]">Step 4: Review Pricing Details</h3>
+            <p class="text-xs sm:text-sm text-slate-600 font-medium">Base airfare, seat selections, mandatory government
+              taxes, and any assisted booking fees are shown clearly upfront.</p>
+          </div>
+          <div class="p-5 rounded-xl bg-white border border-slate-200">
+            <h3 class="text-sm font-black mb-1 text-[#003882]">Step 5: Payment Processing</h3>
+            <p class="text-xs sm:text-sm text-slate-600 font-medium">Payment is securely processed by airtktsupport.com
+              using authorized payment systems.</p>
+          </div>
+          <div class="p-5 rounded-xl bg-white border border-slate-200">
+            <h3 class="text-sm font-black mb-1 text-[#003882]">Step 6: Booking Submission</h3>
+            <p class="text-xs sm:text-sm text-slate-600 font-medium">After payment clears, your flight request is
+              submitted for real-time seat allocation and ticketing.</p>
+          </div>
+          <div class="p-5 rounded-xl bg-white border border-slate-200">
+            <h3 class="text-sm font-black mb-1 text-[#003882]">Step 7: Confirmation of Booking</h3>
+            <p class="text-xs sm:text-sm text-slate-600 font-medium">Receive your flight reservation code (PNR),
+              schedule, airport terminal details, and passenger summary.</p>
+          </div>
+          <div class="p-5 rounded-xl bg-white border border-slate-200">
+            <h3 class="text-sm font-black mb-1 text-[#003882]">Step 8: Ticket Delivery Timeline</h3>
+            <p class="text-xs sm:text-sm text-slate-600 font-medium">E-ticket confirmations and check-in instructions
+              are delivered promptly by email after processing.</p>
+          </div>
+          <div class="p-5 rounded-xl bg-white border border-slate-200">
+            <h3 class="text-sm font-black mb-1 text-[#003882]">Step 9: Verification with Carrier</h3>
+            <p class="text-xs sm:text-sm text-slate-600 font-medium">Verify your reservation anytime before departure
+              using the confirmation number (PNR) provided.</p>
+          </div>
+          <div class="p-5 rounded-xl bg-white border border-slate-200">
+            <h3 class="text-sm font-black mb-1 text-[#003882]">Step 10: Post-Booking Assistance</h3>
+            <p class="text-xs sm:text-sm text-slate-600 font-medium">Contact our 24/7 desk for date changes, cabin
+              upgrades, seat preferences, baggage queries, or cancellations.</p>
+          </div>
+        </div>
+
+        <div class="my-8 border-t-2 border-[#003882]"></div>
+
+        <div class="bg-white rounded-2xl p-6 border border-slate-200">
+          <div class="text-center mb-5">
+            <h2 class="text-2xl font-black" style="color:#002244">Important Information</h2>
+            <div class="w-12 h-1 rounded-full mt-2 mx-auto" style="background:#003882"></div>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm font-bold text-[#0a1f3d]">
+            <p class="flex items-start gap-2"><span class="text-green-600 font-black">✓</span><span>airtktsupport.com is
+                an independent travel platform and is not affiliated with any specific airline
+                carrier.</span></p>
+            <p class="flex items-start gap-2"><span class="text-green-600 font-black">✓</span><span>All flight bookings
+                are subject to seat availability, schedule adjustments, and carrier fare rules.</span></p>
+            <p class="flex items-start gap-2"><span class="text-green-600 font-black">✓</span><span>Prices may change
+                based on real-time carrier inventory and seasonal travel demand.</span></p>
+            <p class="flex items-start gap-2"><span class="text-green-600 font-black">✓</span><span>Service or
+                processing fees may apply in assisted booking cases; all charges are disclosed clearly before payment
+                confirmation.</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQS SECTION -->
+    <section class="w-full bg-white px-5 sm:px-8 lg:px-12 xl:px-16 py-10" id="faqs">
+      <div class="max-w-4xl mx-auto">
+        <div class="text-center mb-7">
+          <h2 class="text-2xl sm:text-3xl font-black" style="color:#003882">FAQs</h2>
+          <div class="w-12 h-1 rounded-full mt-2 mx-auto" style="background:#003882"></div>
+        </div>
+        <div class="flex flex-col gap-3">
+          <div class="faq-card relative rounded-md overflow-hidden bg-white" style="border:1.5px solid #CBD5E1">
+            <button aria-controls="faq-answer-1" aria-expanded="false"
+              class="w-full flex items-center gap-3 px-4 py-3 text-left">
+              <span
+                class="flex items-center justify-center w-7 h-7 rounded-full flex-shrink-0 text-white text-[11px] font-black"
+                style="background:#003882">01</span>
+              <span class="flex-1 text-sm font-black" style="color:#002244">Are you an airline operator?</span>
+              <span
+                class="flex items-center justify-center w-7 h-7 rounded-full flex-shrink-0 bg-[#FFF9DB] text-[#003882]"><svg
+                  class="faq-chevron" fill="none" height="16" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"
+                  width="16">
+                  <path d="m6 9 6 6 6-6" />
+                </svg></span>
+            </button>
+            <div class="overflow-hidden transition-all duration-300 max-h-0 opacity-0" id="faq-answer-1">
+              <div class="pl-14 pr-4 pb-4">
+                <p class="text-xs sm:text-sm leading-relaxed font-semibold text-slate-600">No, airtktsupport.com is not
+                  an airline carrier or operator. We are an independent flight travel platform
+                  that helps travelers compare schedules, find discounts, and book flights across multiple carriers.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-card relative rounded-md overflow-hidden bg-white" style="border:1.5px solid #CBD5E1">
+            <button aria-controls="faq-answer-2" aria-expanded="false"
+              class="w-full flex items-center gap-3 px-4 py-3 text-left">
+              <span
+                class="flex items-center justify-center w-7 h-7 rounded-full flex-shrink-0 text-white text-[11px] font-black"
+                style="background:#003882">02</span>
+              <span class="flex-1 text-sm font-black" style="color:#002244">What flight routes can I book?</span>
+              <span
+                class="flex items-center justify-center w-7 h-7 rounded-full flex-shrink-0 bg-[#FFF9DB] text-[#003882]"><svg
+                  class="faq-chevron" fill="none" height="16" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"
+                  width="16">
+                  <path d="m6 9 6 6 6-6" />
+                </svg></span>
+            </button>
+            <div class="overflow-hidden transition-all duration-300 max-h-0 opacity-0" id="faq-answer-2">
+              <div class="pl-14 pr-4 pb-4">
+                <p class="text-xs sm:text-sm leading-relaxed font-semibold text-slate-600">You can arrange one-way,
+                  round-trip, and multi-city flights across the United States and international routes including New
+                  York, Boston, Miami, Chicago, Houston, Los Angeles, London, Tokyo, and Athens.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-card relative rounded-md overflow-hidden bg-white" style="border:1.5px solid #CBD5E1">
+            <button aria-controls="faq-answer-3" aria-expanded="false"
+              class="w-full flex items-center gap-3 px-4 py-3 text-left">
+              <span
+                class="flex items-center justify-center w-7 h-7 rounded-full flex-shrink-0 text-white text-[11px] font-black"
+                style="background:#003882">03</span>
+              <span class="flex-1 text-sm font-black" style="color:#002244">Who operates this website?</span>
+              <span
+                class="flex items-center justify-center w-7 h-7 rounded-full flex-shrink-0 bg-[#FFF9DB] text-[#003882]"><svg
+                  class="faq-chevron" fill="none" height="16" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"
+                  width="16">
+                  <path d="m6 9 6 6 6-6" />
+                </svg></span>
+            </button>
+            <div class="overflow-hidden transition-all duration-300 max-h-0 opacity-0" id="faq-answer-3">
+              <div class="pl-14 pr-4 pb-4">
+                <p class="text-xs sm:text-sm leading-relaxed font-semibold text-slate-600">airtktsupport.com is an independent travel platform combining modern
+                  technology, route expertise, and 24/7 customer support.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-card relative rounded-md overflow-hidden bg-white" style="border:1.5px solid #CBD5E1">
+            <button aria-controls="faq-answer-4" aria-expanded="false"
+              class="w-full flex items-center gap-3 px-4 py-3 text-left">
+              <span
+                class="flex items-center justify-center w-7 h-7 rounded-full flex-shrink-0 text-white text-[11px] font-black"
+                style="background:#003882">04</span>
+              <span class="flex-1 text-sm font-black" style="color:#002244">Are all taxes and fees shown before
+                payment?</span>
+              <span
+                class="flex items-center justify-center w-7 h-7 rounded-full flex-shrink-0 bg-[#FFF9DB] text-[#003882]"><svg
+                  class="faq-chevron" fill="none" height="16" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"
+                  width="16">
+                  <path d="m6 9 6 6 6-6" />
+                </svg></span>
+            </button>
+            <div class="overflow-hidden transition-all duration-300 max-h-0 opacity-0" id="faq-answer-4">
+              <div class="pl-14 pr-4 pb-4">
+                <p class="text-xs sm:text-sm leading-relaxed font-semibold text-slate-600">Yes, all charges—including
+                  base airfare, mandatory taxes, seat selections, and any applicable agency service fees—are fully
+                  disclosed upfront before payment confirmation.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-card relative rounded-md overflow-hidden bg-white" style="border:1.5px solid #CBD5E1">
+            <button aria-controls="faq-answer-5" aria-expanded="false"
+              class="w-full flex items-center gap-3 px-4 py-3 text-left">
+              <span
+                class="flex items-center justify-center w-7 h-7 rounded-full flex-shrink-0 text-white text-[11px] font-black"
+                style="background:#003882">05</span>
+              <span class="flex-1 text-sm font-black" style="color:#002244">Can I change dates, upgrade seats, or cancel
+                my flight?</span>
+              <span
+                class="flex items-center justify-center w-7 h-7 rounded-full flex-shrink-0 bg-[#FFF9DB] text-[#003882]"><svg
+                  class="faq-chevron" fill="none" height="16" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"
+                  width="16">
+                  <path d="m6 9 6 6 6-6" />
+                </svg></span>
+            </button>
+            <div class="overflow-hidden transition-all duration-300 max-h-0 opacity-0" id="faq-answer-5">
+              <div class="pl-14 pr-4 pb-4">
+                <p class="text-xs sm:text-sm leading-relaxed font-semibold text-slate-600">Yes. Call our 24/7 flight
+                  desk at 1 (833) 484-1616 for post-booking date changes, upgrades, cancellations, or refund requests,
+                  subject to carrier fare rules.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-card relative rounded-md overflow-hidden bg-white" style="border:1.5px solid #CBD5E1">
+            <button aria-controls="faq-answer-6" aria-expanded="false"
+              class="w-full flex items-center gap-3 px-4 py-3 text-left">
+              <span
+                class="flex items-center justify-center w-7 h-7 rounded-full flex-shrink-0 text-white text-[11px] font-black"
+                style="background:#003882">06</span>
+              <span class="flex-1 text-sm font-black" style="color:#002244">Is flight customer support available 24/7
+                with no extra call fee?</span>
+              <span
+                class="flex items-center justify-center w-7 h-7 rounded-full flex-shrink-0 bg-[#FFF9DB] text-[#003882]"><svg
+                  class="faq-chevron" fill="none" height="16" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"
+                  width="16">
+                  <path d="m6 9 6 6 6-6" />
+                </svg></span>
+            </button>
+            <div class="overflow-hidden transition-all duration-300 max-h-0 opacity-0" id="faq-answer-6">
+              <div class="pl-14 pr-4 pb-4">
+                <p class="text-xs sm:text-sm leading-relaxed font-semibold text-slate-600">Yes, our toll-free flight
+                  support line (1 (833) 484-1616) is available 24/7/365 and carries no extra call fee from us.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MASTER FOOTER -->
+  <footer class="w-full bg-white border-t border-gray-200 mt-auto pt-12 pb-10" id="footer" style="border-color:#CBD5E1">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 mb-10">
+        <!-- Col 1: Brand & Contact -->
+        <div class="lg:col-span-4 space-y-4">
+          <a aria-label="Airtkt Support LLC Home" class="inline-block" href="index.html">
+            <img alt="Airtkt Support LLC" src="assets/images/airtkt-logo.png" style="height:40px;width:auto" />
+            <span class="block text-xs font-bold tracking-widest uppercase text-gray-500 mt-1">airtktsupport.com</span>
+          </a>
+          <p class="text-sm text-gray-600 leading-relaxed font-medium">
+            <strong class="text-[#002244]">airtktsupport.com</strong> is an independent online travel agency providing flight
+            reservations, schedule assistance, and 24/7 customer support.
+          </p>
+          <div class="space-y-2 pt-1 text-sm text-[#002244] font-bold">
+            <div class="flex items-center gap-2.5">
+              <svg class="w-4 h-4 text-[#003882] flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2"
+                viewBox="0 0 24 24">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+              <a class="hover:text-[#003882] transition-colors"
+                href="mailto:support@airtktsupport.com">support@airtktsupport.com</a>
+            </div>
+            <div class="flex items-center gap-2.5">
+              <svg class="w-4 h-4 text-[#003882] flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2"
+                viewBox="0 0 24 24">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+              <a class="hover:text-[#003882] transition-colors font-black" href="tel:+18334841616"
+                style="color:#003882">1 (833) 484-1616 (24/7 Toll Free Support)</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Col 2: Quick Links -->
+        <div class="lg:col-span-2">
+          <h3 class="text-sm font-black uppercase tracking-wider text-[#003882] mb-4 pb-2 border-b"
+            style="border-color:#CBD5E1">Quick Links</h3>
+          <ul class="space-y-2.5 text-sm font-bold text-[#002244]">
+            <li><a class="hover:text-[#003882] transition-colors flex items-center gap-2" href="index.html"><span
+                  class="w-1.5 h-1.5 rounded-full bg-[#003882]"></span>All-in-One Home</a></li>
+            <li><a class="hover:text-[#003882] transition-colors flex items-center gap-2" href="trains.html"><span
+                  class="w-1.5 h-1.5 rounded-full bg-[#003882]"></span>Train Travel Desk</a></li>
+            <li><a class="hover:text-[#003882] transition-colors flex items-center gap-2" href="about.html"><span
+                  class="w-1.5 h-1.5 rounded-full bg-[#003882]"></span>About Us</a></li>
+            <li><a class="hover:text-[#003882] transition-colors flex items-center gap-2" href="contact.html"><span
+                  class="w-1.5 h-1.5 rounded-full bg-[#003882]"></span>Contact Us</a></li>
+            <li><a class="hover:text-[#003882] transition-colors flex items-center gap-2" href="disclaimer.html"><span
+                  class="w-1.5 h-1.5 rounded-full bg-[#003882]"></span>Disclaimer</a></li>
+            <li><a class="hover:text-[#003882] transition-colors flex items-center gap-2" href="#faqs"><span
+                  class="w-1.5 h-1.5 rounded-full bg-[#003882]"></span>Help Desk</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Legal & Privacy -->
+        <div class="lg:col-span-3">
+          <h3 class="text-sm font-black uppercase tracking-wider text-[#003882] mb-4 pb-2 border-b"
+            style="border-color:#CBD5E1">Legal &amp; Privacy</h3>
+          <ul class="space-y-2 text-sm font-bold text-[#002244]">
+            <li><a class="hover:text-[#003882] transition-colors flex items-center gap-2"
+                href="terms-of-service.html"><span class="w-1.5 h-1.5 rounded-full bg-[#CBD5E1]"></span>Terms &amp;
+                Conditions</a></li>
+            <li><a class="hover:text-[#003882] transition-colors flex items-center gap-2"
+                href="privacy-policy.html"><span class="w-1.5 h-1.5 rounded-full bg-[#CBD5E1]"></span>Privacy Policy</a>
+            </li>
+            <li><a class="hover:text-[#003882] transition-colors flex items-center gap-2 cursor-pointer"
+                data-policy="cookie" href="#"><span class="w-1.5 h-1.5 rounded-full bg-[#CBD5E1]"></span>Cookie
+                Policy</a></li>
+            <li><a class="hover:text-[#003882] transition-colors flex items-center gap-2 cursor-pointer"
+                data-policy="cookies_pref" href="#"><span class="w-1.5 h-1.5 rounded-full bg-[#CBD5E1]"></span>Cookies
+                Preferences</a></li>
+            <li><a class="hover:text-[#003882] transition-colors flex items-center gap-2 cursor-pointer"
+                data-policy="advertiser" href="#"><span class="w-1.5 h-1.5 rounded-full bg-[#CBD5E1]"></span>Advertiser
+                Disclosure</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Ticketing Policies -->
+        <div class="lg:col-span-3">
+          <h3 class="text-sm font-black uppercase tracking-wider text-[#003882] mb-4 pb-2 border-b"
+            style="border-color:#CBD5E1">Ticketing Policies</h3>
+          <ul class="space-y-2 text-sm font-bold text-[#002244]">
+            <li><a class="hover:text-[#003882] transition-colors flex items-center gap-2 cursor-pointer"
+                data-policy="cancellation" href="#"><span
+                  class="w-1.5 h-1.5 rounded-full bg-[#CBD5E1]"></span>Cancellation &amp; Refund Policy</a></li>
+            <li><a class="hover:text-[#003882] transition-colors flex items-center gap-2 cursor-pointer"
+                data-policy="fare" href="#"><span class="w-1.5 h-1.5 rounded-full bg-[#CBD5E1]"></span>Fare Disclosure
+                Policy</a></li>
+            <li><a class="hover:text-[#003882] transition-colors flex items-center gap-2 cursor-pointer"
+                data-policy="taxes" href="#"><span class="w-1.5 h-1.5 rounded-full bg-[#CBD5E1]"></span>Taxes &amp; Fees
+                Policy</a></li>
+            <li><a class="hover:text-[#003882] transition-colors flex items-center gap-2 cursor-pointer"
+                data-policy="fees" href="#"><span class="w-1.5 h-1.5 rounded-full bg-[#CBD5E1]"></span>Post-Ticketing
+                Service Fees</a></li>
+            <li><a class="hover:text-[#003882] transition-colors flex items-center gap-2 cursor-pointer"
+                data-policy="price_match" href="#"><span class="w-1.5 h-1.5 rounded-full bg-[#CBD5E1]"></span>Price
+                Match Policy</a></li>
+            <li><a class="hover:text-[#003882] transition-colors flex items-center gap-2 cursor-pointer"
+                data-policy="fulfillment" href="#"><span
+                  class="w-1.5 h-1.5 rounded-full bg-[#CBD5E1]"></span>Fulfillment Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Agency Disclaimer Box -->
+      <div class="rounded-xl p-5 mb-8 bg-[#F8FAFC] border" style="border-color:#CBD5E1">
+        <div class="flex items-start gap-3">
+          <svg class="flex-shrink-0 mt-0.5" fill="none" height="20" stroke="#003882" stroke-width="2.5"
+            viewBox="0 0 24 24" width="20">
+            <circle cx="12" cy="12" r="10" />
+            <line x1="12" x2="12" y1="8" y2="12" />
+            <line x1="12" x2="12.01" y1="16" y2="16" />
+          </svg>
+          <p class="text-xs sm:text-[13px] leading-relaxed text-[#002244] font-medium">
+            <span class="text-[#003882] font-black uppercase tracking-wide">Agency Disclaimer:</span> <strong>Airtkt Support LLC</strong> (<strong>airtktsupport.com</strong>) ("we," "us," or "our") is an independent online travel platform and is not an airline operator or carrier. We are not directly affiliated with, owned by, or operated
+            by any specific airline or flight carrier. Our role is to assist travelers with itinerary comparison,
+            reservation coordination, ticketing support, schedule changes, and promotional fare access.
+          </p>
+        </div>
+      </div>
+
+      <div
+        class="border-t pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-bold text-gray-500"
+        style="border-color:#E2E8F0">
+        <p>© 2026 Airtkt Support LLC. All rights reserved.</p>
+        <div class="flex items-center gap-3 flex-wrap justify-center">
+          <a class="hover:text-[#003882]" href="about.html">About</a><span>•</span>
+          <a class="hover:text-[#003882]" href="privacy-policy.html">Privacy</a><span>•</span>
+          <a class="hover:text-[#003882]" href="terms-of-service.html">Terms</a><span>•</span>
+          <a class="hover:text-[#003882]" href="disclaimer.html">Disclaimer</a><span>•</span>
+          <a class="hover:text-[#003882]" href="contact.html">Contact</a><span>•</span>
+          <a class="hover:text-[#003882] font-black" href="tel:+18334841616" style="color:#003882">1 (833) 484-1616</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MOBILE FULL-WIDTH STICKY BOTTOM CALL BAR (< 550px) -->
+  <a href="tel:+18334841616"
+    class="min-[550px]:hidden fixed bottom-0 left-0 right-0 w-full z-[220] flex items-center justify-center gap-2.5 py-4 px-5 text-white font-black text-base shadow-[0_-8px_28px_rgba(0,0,0,0.28)]"
+    style="background:#003882">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+      aria-hidden="true">
+      <path stroke-linecap="round" stroke-linejoin="round"
+        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+    </svg>
+    <span>Call 1 (833) 484-1616</span>
+  </a>
+
+  <!-- INTERACTIVE POLICY MODAL -->
+  <div aria-labelledby="modalPolicyTitle" aria-modal="true"
+    class="fixed inset-0 z-[9999] hidden items-center justify-center p-3 sm:p-6 bg-black/60 backdrop-blur-sm"
+    id="policyModal" role="dialog">
+    <div
+      class="relative w-full max-w-4xl max-h-[90vh] bg-white rounded-2xl shadow-2xl flex flex-col overflow-hidden border border-slate-200">
+      <div class="flex items-center justify-between px-6 py-4 border-b border-slate-200 bg-slate-50 flex-shrink-0">
+        <div>
+          <h3 class="text-xl font-black text-[#003882] tracking-tight" id="modalPolicyTitle">Policy Information</h3>
+          <p class="text-xs font-bold text-[#002244] opacity-75">airtktsupport.com • Official Information &amp; Policies
+          </p>
+        </div>
+        <button aria-label="Close dialog"
+          class="w-9 h-9 rounded-full bg-slate-200 hover:bg-slate-300 flex items-center justify-center text-slate-700"
+          id="closePolicyModal">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path d="M6 18L18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" />
+          </svg>
+        </button>
+      </div>
+      <div
+        class="flex-1 overflow-y-auto p-6 sm:p-8 text-sm leading-relaxed text-[#0a1f3d] policy-content policy-content-scroll"
+        id="modalPolicyContent"></div>
+      <div class="px-6 py-3.5 border-t border-slate-200 bg-slate-50 flex items-center justify-between flex-shrink-0">
+        <span class="text-xs font-bold text-slate-500">on airtktsupport.com</span>
+        <button
+          class="px-5 py-2 bg-[#003882] hover:bg-[#002244] text-white text-xs font-black uppercase tracking-wider rounded-lg"
+          id="closePolicyModalBtn">Close Window</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const POLICIES_DATA = {
+      cookie: {
+        title: "Cookie Policy",
+        html: `<div class="callout-box"><p>This Cookie Policy explains how <strong>airtktsupport.com</strong>, uses cookies and similar technologies across its Website and digital interfaces.</p></div>
+        <h2>1. What Are Cookies?</h2><p>Cookies are small files stored on your device to maintain secure sessions, improve site functionality, understand visitor traffic, and prevent fraud.</p>
+        <h2>2. Cookie Categories</h2>
+        <table><thead><tr><th>Category</th><th>Typical Purpose</th><th>Required?</th><th>Retention</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Strictly Necessary</strong></td><td>Security, session continuity, fraud prevention</td><td>Yes</td><td>Session / short operational</td></tr>
+          <tr><td><strong>Functional</strong></td><td>Preferences and user interface state</td><td>No</td><td>Short to medium</td></tr>
+          <tr><td><strong>Analytics</strong></td><td>Traffic analysis and UX improvement</td><td>No</td><td>Short to medium</td></tr>
+          <tr><td><strong>Advertising</strong></td><td>Campaign measurement and frequency control</td><td>No</td><td>Medium</td></tr>
+        </tbody></table>`
+      },
+      cookies_pref: {
+        title: "Cookies Preferences",
+        html: `<div class="callout-box"><p>Manage how <strong>airtktsupport.com</strong> uses optional cookies via your browser privacy settings at any time.</p></div>
+        <h2>Managing Preferences</h2><p>You may block or clear cookies through your browser settings. Note that disabling strictly necessary cookies may affect core site features.</p>`
+      },
+      advertiser: {
+        title: "Advertiser Disclosure",
+        html: `<div class="callout-box"><p><strong>Airtkt Support LLC</strong> (<strong>airtktsupport.com</strong>) is an independent travel platform and is not an airline carrier, hotel operator, or airport authority.</p></div>
+        <h2>Commercial Relationships</h2><p>airtktsupport.com may display promotional fares or partner placements and receive referral or placement compensation. All travel options remain subject to carrier pricing and availability.</p>`
+      },
+      cancellation: {
+        title: "Cancellation & Refund Policy",
+        html: `<div class="callout-box"><p><strong>airtktsupport.com</strong> operates independently. Airline tickets, schedules, fare restrictions, and refund eligibility are governed primarily by applicable carrier fare rules.</p></div>
+        <h2>24-Hour &amp; Voluntary Cancellations</h2><p>Direct-carrier 24-hour refund rules do not automatically apply to agency reservations. Refundable vs. non-refundable eligibility depends on the ticket's fare family and cancellation timing.</p>
+        <p>Call our 24/7 desk at <a href="tel:+18334841616" class="font-bold text-[#003882]">1 (833) 484-1616</a> or email <a href="mailto:support@airtktsupport.com" class="font-bold text-[#003882]">support@airtktsupport.com</a> with your PNR reference.</p>`
+      },
+      fare: {
+        title: "Fare Disclosure Policy",
+        html: `<div class="callout-box"><p>This Fare Disclosure explains how pricing is presented on <strong>airtktsupport.com</strong>.</p></div>
+        <h2>Fare Components</h2><p>An airfare may include base fare, carrier surcharges, government taxes, airport facility charges, applicable agency service fees, and optional extras (seats, bags). All mandatory charges are disclosed prior to payment confirmation.</p>`
+      },
+      taxes: {
+        title: "Taxes & Fees Policy",
+        html: `<div class="callout-box"><p><strong>airtktsupport.com</strong> distinguishes clearly between government taxes, airport fees, carrier charges, and service fees.</p></div>
+        <h2>Transaction &amp; Government Charges</h2><p>Applicable excise taxes, segment taxes, security fees, passenger facility charges, and any disclosed assisted-booking fees are shown in full before payment authorization.</p>`
+      },
+      fees: {
+        title: "Post-Ticketing Service Fees",
+        html: `<div class="callout-box"><p>Post-ticketing agency service fees charged by <strong>airtktsupport.com</strong> are separate from airline change penalties, fare differences, and taxes.</p></div>
+        <h2>Post-Sale Support</h2><p>Voluntary exchanges, refunds, name corrections, and special-assistance coordination are quoted transparently before action is taken. Payment of an agency fee compensates for processing work and remains subject to carrier fare rules.</p>`
+      },
+      price_match: {
+        title: "Price Match Policy",
+        html: `<div class="callout-box"><p><strong>airtktsupport.com</strong> reviews qualifying like-for-like public airfare comparisons submitted within 24 hours of booking and prior to departure.</p></div>
+        <h2>Verification</h2><p>Compared itineraries must match on carrier, route, dates, cabin class, passenger count, and mandatory charges. Dynamic or member-only fares are excluded.</p>`
+      },
+      fulfillment: {
+        title: "Fulfillment Policy",
+        html: `<div class="callout-box"><p><strong>airtktsupport.com</strong> fulfills reservations by transmitting requests to travel distribution systems, verifying payment, and delivering confirmation PNR details.</p></div>
+        <h2>When Is a Booking Final?</h2><p>A booking is final once payment settles, the carrier confirms inventory, and your confirmation code / ticket number is issued.</p>`
+      }
+    };
+
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Carousel Left/Right Arrows
+      const routesCarousel = document.getElementById('routesCarousel');
+      document.getElementById('routesScrollLeft')?.addEventListener('click', () => routesCarousel?.scrollBy({ left: -300, behavior: 'smooth' }));
+      document.getElementById('routesScrollRight')?.addEventListener('click', () => routesCarousel?.scrollBy({ left: 300, behavior: 'smooth' }));
+
+      const dealsCarousel = document.getElementById('dealsCarousel');
+      document.getElementById('dealsScrollLeft')?.addEventListener('click', () => dealsCarousel?.scrollBy({ left: -360, behavior: 'smooth' }));
+      document.getElementById('dealsScrollRight')?.addEventListener('click', () => dealsCarousel?.scrollBy({ left: 360, behavior: 'smooth' }));
+
+      // 2. Deal Filter Tabs
+      const dealTabs = document.querySelectorAll('[data-deal-filter]');
+      const dealCards = document.querySelectorAll('.deal-card[data-deal-cat]');
+      dealTabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const cat = tab.dataset.dealFilter || 'all';
+          dealTabs.forEach((t) => {
+            const active = t === tab;
+            t.style.background = active ? '#003882' : '#ffffff';
+            t.style.borderColor = active ? '#003882' : '#CBD5E1';
+            t.style.color = active ? '#ffffff' : '#0a1f3d';
+          });
+          dealCards.forEach((card) => {
+            card.style.display = (cat === 'all' || card.dataset.dealCat === cat) ? 'flex' : 'none';
+          });
+        });
+      });
+
+      // 3. FAQ Accordion
+      const faqButtons = document.querySelectorAll('button[aria-controls^="faq-answer-"]');
+      faqButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const targetId = btn.getAttribute('aria-controls');
+          const answerEl = document.getElementById(targetId);
+          if (!answerEl) return;
+          const isExpanded = btn.getAttribute('aria-expanded') === 'true';
+
+          faqButtons.forEach((otherBtn) => {
+            if (otherBtn !== btn) {
+              otherBtn.setAttribute('aria-expanded', 'false');
+              const otherEl = document.getElementById(otherBtn.getAttribute('aria-controls'));
+              if (otherEl) {
+                otherEl.classList.remove('max-h-[600px]', 'opacity-100');
+                otherEl.classList.add('max-h-0', 'opacity-0');
+              }
+              const card = otherBtn.closest('.faq-card');
+              if (card) card.style.borderColor = '#CBD5E1';
+              otherBtn.querySelector('.faq-chevron')?.classList.remove('open');
+            }
+          });
+
+          btn.setAttribute('aria-expanded', String(!isExpanded));
+          const card = btn.closest('.faq-card');
+          const chevron = btn.querySelector('.faq-chevron');
+          if (!isExpanded) {
+            answerEl.classList.remove('max-h-0', 'opacity-0');
+            answerEl.classList.add('max-h-[600px]', 'opacity-100');
+            if (card) card.style.borderColor = '#003882';
+            chevron?.classList.add('open');
+          } else {
+            answerEl.classList.add('max-h-0', 'opacity-0');
+            answerEl.classList.remove('max-h-[600px]', 'opacity-100');
+            if (card) card.style.borderColor = '#CBD5E1';
+            chevron?.classList.remove('open');
+          }
+        });
+      });
+
+      // 4. Policy Modal
+      const modal = document.getElementById('policyModal');
+      const modalTitle = document.getElementById('modalPolicyTitle');
+      const modalContent = document.getElementById('modalPolicyContent');
+      const closeModal = () => {
+        modal?.classList.add('hidden');
+        modal?.classList.remove('flex');
+        document.body.style.overflow = '';
+      };
+
+      document.querySelectorAll('[data-policy]').forEach((el) => {
+        el.addEventListener('click', (e) => {
+          e.preventDefault();
+          const pol = POLICIES_DATA[el.dataset.policy];
+          if (!pol) return;
+          modalTitle.textContent = pol.title;
+          modalContent.innerHTML = pol.html;
+          modal.classList.remove('hidden');
+          modal.classList.add('flex');
+          document.body.style.overflow = 'hidden';
+        });
+      });
+
+      document.getElementById('closePolicyModal')?.addEventListener('click', closeModal);
+      document.getElementById('closePolicyModalBtn')?.addEventListener('click', closeModal);
+      modal?.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && modal && !modal.classList.contains('hidden')) closeModal();
+      });
+    });
+  </script>
+</body>
+
+</html>

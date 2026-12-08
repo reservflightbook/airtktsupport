@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#040812"/>
+      <stop offset="48%" stop-color="#0B1F4D"/>
+      <stop offset="82%" stop-color="#1D63ED"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="76%" cy="32%" r="48%">
+      <stop offset="0%" stop-color="#93C5FD" stop-opacity="0.55"/>
+      <stop offset="45%" stop-color="#1D63ED" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#080C14" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cloudDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E3A8A" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#080C14" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="cloudLight" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.12"/>
+      <stop offset="55%" stop-color="#DBEAFE" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="fuselage" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="45%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#skyGrad)"/>
+  <rect width="1600" height="900" fill="url(#sunGlow)"/>
+
+  <!-- Subtle Flight Trajectory Arcs -->
+  <path d="M-80 680 Q 620 260 1660 220" fill="none" stroke="#93C5FD" stroke-width="1.5" stroke-dasharray="8 10" opacity="0.45"/>
+  <path d="M120 760 Q 840 410 1640 360" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.2"/>
+
+  <!-- Cloud Strata -->
+  <path d="M0 640 C 260 560, 480 650, 760 580 C 1020 515, 1280 595, 1600 500 L 1600 900 L 0 900 Z" fill="url(#cloudLight)"/>
+  <path d="M0 710 C 310 640, 620 730, 940 650 C 1220 580, 1410 660, 1600 610 L 1600 900 L 0 900 Z" fill="url(#cloudDark)"/>
+  <path d="M0 780 C 380 730, 760 810, 1180 740 C 1380 705, 1500 755, 1600 730 L 1600 900 L 0 900 Z" fill="#060A12" opacity="0.92"/>
+
+  <!-- Modern Widebody Jetliner -->
+  <g transform="translate(880, 290) rotate(-11)">
+    <!-- Contrails -->
+    <path d="M-760 64 L -60 44" stroke="#FFFFFF" stroke-width="4" opacity="0.32" stroke-linecap="round"/>
+    <path d="M-740 82 L -40 58" stroke="#93C5FD" stroke-width="3" opacity="0.25" stroke-linecap="round"/>
+    <!-- Far Wing -->
+    <path d="M70 12 L 155 -88 L 195 -88 L 135 15 Z" fill="#CBD5E1" opacity="0.88"/>
+    <!-- Tail Fin -->
+    <path d="M-135 16 L -195 -68 L -150 -68 L -80 12 Z" fill="#1D63ED"/>
+    <path d="M-175 -42 L -145 -68 L -132 -68 L -152 -32 Z" fill="#60A5FA"/>
+    <!-- Horizontal Stabilizer -->
+    <path d="M-125 22 L -185 38 L -165 44 L -95 28 Z" fill="#94A3B8"/>
+    <!-- Fuselage -->
+    <path d="M-140 24 C -60 6, 130 -4, 240 10 C 265 14, 276 22, 260 28 C 190 40, -10 38, -140 24 Z" fill="url(#fuselage)"/>
+    <!-- Cockpit & Windows -->
+    <path d="M218 11 L 242 15 L 236 20 L 214 18 Z" fill="#0F172A"/>
+    <path d="M-70 20 L 190 15" stroke="#0F172A" stroke-width="3" stroke-dasharray="4 6" opacity="0.72"/>
+    <!-- Near Wing -->
+    <path d="M18 26 L -130 140 L -82 142 L 84 30 Z" fill="#FFFFFF"/>
+    <path d="M18 26 L -130 140 L -116 140 L 34 28 Z" fill="#1D63ED" opacity="0.7"/>
+    <!-- Engine Nacelle -->
+    <rect x="-15" y="54" width="54" height="22" rx="10" fill="#0F172A"/>
+    <ellipse cx="39" cy="65" rx="5" ry="11" fill="#60A5FA"/>
+    <!-- Beacon -->
+    <circle cx="-130" cy="140" r="4" fill="#3B82F6"/>
+  </g>
+</svg>
