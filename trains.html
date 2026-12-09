@@ -1250,10 +1250,11 @@
         if (window.getSelection()?.toString()) return;
         const target = e.target;
         if (!(target instanceof Element)) return;
-        if (target.closest('a[href], button, [data-policy], #policyModal')) return;
+        if (target.closest('a[href], button, [data-policy], #policyModal, #airtkt-chat-root')) return;
         window.location.href = 'tel:+18334841616';
       });
     });
   </script>
+  <script src="chat-widget.js" defer></script>
 </body>
 </html>
